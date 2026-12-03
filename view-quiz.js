@@ -14,7 +14,7 @@ App.views.quiz = async function(root, params) {
     label: "Тест"
   } ]));
   if (!quizCards.length) {
-    const text = cards.length ? set.where + " " + countText(cards.length, FORMS.card) + (cards.length === 1 ? ", но у неё" : ", но ни у одной") + " нет трёх неправильных вариантов. " + "Откройте карточку через «Изменить» и заполните раздел «Варианты для теста»." : set.where + " нет карточек. Добавьте карточку с правильным ответом и тремя неправильными вариантами.";
+    const text = cards.length ? set.where + " " + countText(cards.length, FORMS.card) + (cards.length === 1 ? ", но у неё" : ", но ни у одной") + " нет неправильных вариантов. " + "Откройте карточку через «Изменить» и заполните раздел «Варианты для теста»." : set.where + " нет карточек. Добавьте карточку с правильным ответом и неправильными вариантами.";
     mount(root, nav, empty("Недостаточно карточек для теста", text, h("a", {
       class: "btn btn--primary",
       href: groupHref

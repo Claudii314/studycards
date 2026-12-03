@@ -102,8 +102,8 @@ App.backup = function() {
       if (!isStr(x.question)) return add(where + ": пустой вопрос.");
       if (!isStr(x.answer)) return add(where + ": пустой ответ.");
       let wrong = x.wrongAnswers == null ? [] : x.wrongAnswers;
-      if (!Array.isArray(wrong) || !(wrong.length === 0 || wrong.length === 3 && wrong.every(isStr))) {
-        return add(where + ": неправильных вариантов должно быть 0 или 3, все непустые.");
+      if (!Array.isArray(wrong) || !(wrong.length <= 3 && wrong.every(isStr))) {
+        return add(where + ": неправильных вариантов должно быть не больше 3, все непустые.");
       }
       ids.add(x.id);
       cards.push({

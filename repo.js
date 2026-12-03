@@ -159,7 +159,7 @@ App.repo = function() {
     return String(card.answer || "").split(/\r?\n/).filter(l => l.trim()).length >= 2;
   }
   function isQuizCard(card) {
-    return Array.isArray(card.wrongAnswers) && card.wrongAnswers.length === 3 && card.wrongAnswers.every(w => normalizeText(w) !== "");
+    return Array.isArray(card.wrongAnswers) && card.wrongAnswers.length >= 1 && card.wrongAnswers.length <= 3 && card.wrongAnswers.every(w => normalizeText(w) !== "");
   }
   function validateCard(input) {
     const errors = {};
@@ -170,14 +170,10 @@ App.repo = function() {
     if (!question) errors.question = "Введите вопрос."; else if (question.length > LIMITS.text) errors.question = "Вопрос слишком длинный (максимум " + LIMITS.text + " символов).";
     if (!answer) errors.answer = "Введите ответ."; else if (answer.length > LIMITS.text) errors.answer = "Ответ слишком длинный (максимум " + LIMITS.text + " символов).";
     const filled = wrong.filter(w => w !== "").length;
-    if (filled > 0 && filled < 3) {
-      wrong.forEach((w, i) => {
-        if (!w) errors["wrong" + i] = "Заполните все три варианта или оставьте их пустыми.";
-      });
-    }
-    if (filled === 3) {
+    if (filled > 0) {
       const lower = x => x.toLocaleLowerCase("ru");
       wrong.forEach((w, i) => {
+        if (!w) return;
         if (w.length > LIMITS.text) errors["wrong" + i] = "Вариант слишком длинный."; else if (answer && lower(w) === lower(answer)) errors["wrong" + i] = "Неправильный вариант совпадает с правильным ответом."; else if (wrong.findIndex(x => lower(x) === lower(w)) !== i) errors["wrong" + i] = "Варианты не должны повторяться.";
       });
     }
@@ -192,7 +188,7 @@ App.repo = function() {
       data: Object.assign({
         question: question,
         answer: answer,
-        wrongAnswers: filled === 3 ? wrong : []
+        wrongAnswers: wrong.filter(w => w !== "")
       }, extra)
     };
   }

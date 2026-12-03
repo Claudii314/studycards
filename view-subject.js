@@ -83,7 +83,7 @@ App.views.subject = async function(root, params) {
       class: "mode__title"
     }, "Тест по всему предмету"), h("div", {
       class: "mode__text"
-    }, quizTotal ? "Вопросы из всех групп вперемешку: " + countText(quizTotal, FORMS.question) + "." : "Нужна хотя бы одна карточка с тремя неправильными вариантами."), btn("Пройти тест", () => App.router.go("#/subject/" + sid + "/quiz"), "btn--primary", {
+    }, quizTotal ? "Вопросы из всех групп вперемешку: " + countText(quizTotal, FORMS.question) + "." : "Нужна хотя бы одна карточка с неправильными вариантами."), btn("Пройти тест", () => App.router.go("#/subject/" + sid + "/quiz"), "btn--primary", {
       disabled: !quizTotal
     })), subject.options && subject.options.randomQuiz && quizTotal > subject.options.randomQuiz ? h("div", {
       class: "mode"

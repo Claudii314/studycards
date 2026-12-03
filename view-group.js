@@ -75,7 +75,7 @@ App.views.group = async function(root, params) {
     class: "mode__title"
   }, "Тест"), h("div", {
     class: "mode__text"
-  }, quizCount ? "Четыре варианта ответа. Подходит " + countText(quizCount, FORMS.card) + " из " + cards.length + "." : "Нужна хотя бы одна карточка с тремя неправильными вариантами."), btn("Пройти тест", () => App.router.go("#/group/" + gid + "/quiz"), "btn--primary", {
+  }, quizCount ? "Варианты ответа. Подходит " + countText(quizCount, FORMS.card) + " из " + cards.length + "." : "Нужна хотя бы одна карточка с неправильными вариантами."), btn("Пройти тест", () => App.router.go("#/group/" + gid + "/quiz"), "btn--primary", {
     disabled: !quizCount
   })), examCount ? h("div", {
     class: "mode"
@@ -128,7 +128,7 @@ function truncate(s, n) {
 App.views.cardForm = function({title: title, card: card, submitText: submitText, save: save}) {
   const {h: h, dialog: dialog} = App.ui;
   const max = String(App.repo.LIMITS.text);
-  const wrong = card && card.wrongAnswers && card.wrongAnswers.length === 3 ? card.wrongAnswers : [ "", "", "" ];
+  const wrong = (card && card.wrongAnswers || []).concat([ "", "", "" ]).slice(0, 3);
   function field(name, label, value, opts) {
     const control = opts.multiline ? h("textarea", {
       class: "textarea",
@@ -189,7 +189,7 @@ App.views.cardForm = function({title: title, card: card, submitText: submitText,
     class: "fieldset__legend"
   }, "Варианты для теста"), h("p", {
     class: "fieldset__hint"
-  }, "Необязательно. Заполните все три, чтобы карточка появилась в тесте."), w.map(x => x.node)), h("fieldset", {
+  }, "Необязательно. Заполните хотя бы один, чтобы карточка появилась в тесте."), w.map(x => x.node)), h("fieldset", {
     class: "fieldset"
   }, h("legend", {
     class: "fieldset__legend"

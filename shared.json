@@ -1,7 +1,7 @@
 {
   "format": "studycards-shared",
   "version": 1,
-  "publishedAt": "2026-11-21T23:40:11.000Z",
+  "publishedAt": "2026-12-03T22:28:22.093Z",
   "subjects": [
     {
       "id": "f99d15d1-281a-4a70-b8bd-3e8ce0fcec4c",
@@ -17,7 +17,10 @@
       "id": "3d5a73a0-cbc5-410d-997b-48984a1e0cae",
       "name": "LDI – Letiská a dopravná infraštruktúra",
       "createdAt": 1792400000000,
-      "updatedAt": 1792400000000
+      "updatedAt": 1796336902093,
+      "options": {
+        "randomQuiz": 20
+      }
     },
     {
       "id": "75b2cd75-2d75-4578-8f41-ab6207b1e050",
@@ -40,6 +43,15 @@
       "name": "Organizácia leteckej dopravy",
       "createdAt": 1794926721556,
       "updatedAt": 1794926721556
+    },
+    {
+      "id": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Ekonomika",
+      "createdAt": 1796336902093,
+      "updatedAt": 1796336902093,
+      "options": {
+        "randomQuiz": 30
+      }
     }
   ],
   "groups": [
@@ -74,9 +86,9 @@
     {
       "id": "d59d5541-782e-4700-9830-971dd64517fe",
       "subjectId": "3d5a73a0-cbc5-410d-997b-48984a1e0cae",
-      "name": "Testové otázky z minulých rokov",
+      "name": "Testové otázky z minulých rokov (s variantmi)",
       "createdAt": 1792400000002,
-      "updatedAt": 1792400000002
+      "updatedAt": 1796336902093
     },
     {
       "id": "10948b9d-76d7-420d-ad57-d0173854013d",
@@ -189,6 +201,20 @@
       "name": "Blok 8 – Bezpečnosť, trestné právo a kriminológia (8.1–8.25)",
       "createdAt": 1795304411556,
       "updatedAt": 1795304411556
+    },
+    {
+      "id": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "subjectId": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Testové otázky 1–24",
+      "createdAt": 1796336902200,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "subjectId": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Testové otázky 25–47",
+      "createdAt": 1796336902225,
+      "updatedAt": 1796336902093
     }
   ],
   "cards": [
@@ -1634,1062 +1660,6 @@
       "note": "",
       "createdAt": 1792400000049,
       "updatedAt": 1792400000049
-    },
-    {
-      "id": "24ad1b4f-4308-4599-a2c0-5454da0ef5d5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ako sa označujú tri paralelné RWY (zľava doprava pri pohľade zo smeru priblíženia)?",
-      "answer": "Písmenami L, C, R.",
-      "wrongAnswers": [],
-      "questionRu": "Как обозначаются три параллельные ВПП (слева направо со стороны захода)?",
-      "answerRu": "Буквами L, C, R.",
-      "note": "",
-      "createdAt": 1792400000050,
-      "updatedAt": 1792400000050
-    },
-    {
-      "id": "f5461911-c85f-42b1-8a36-eea1c9c5acf5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Do akej vzdialenosti od prahu sa zriaďujú svetelné návestidlá dotykového pásma na RWY presného priblíženia II. a III. kategórie?",
-      "answer": "Do vzdialenosti 900 m od prahu RWY.",
-      "wrongAnswers": [],
-      "questionRu": "До какого расстояния от порога устанавливаются огни зоны приземления на ВПП точного захода II и III категории?",
-      "answerRu": "До 900 м от порога ВПП.",
-      "note": "",
-      "createdAt": 1792400000051,
-      "updatedAt": 1792400000051
-    },
-    {
-      "id": "3a11370c-9a28-4d77-96b0-27e5a9bb20db",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Za akým účelom má byť konštruovaný povrch rolovacích dráh?",
-      "answer": "Aby zabezpečoval dobré trecie charakteristiky aj za mokra.",
-      "wrongAnswers": [],
-      "questionRu": "С какой целью должна быть сконструирована поверхность РД?",
-      "answerRu": "Чтобы обеспечивать хорошее сцепление и в мокром состоянии.",
-      "note": "В одном из списков был ответ «снижение трения при мокрой поверхности» — это ошибка, правильно «хорошее сцепление».",
-      "createdAt": 1792400000052,
-      "updatedAt": 1792400000052
-    },
-    {
-      "id": "52e054da-9da8-4222-8691-75916948f21c",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Akou farbou je vždy označené denné značenie RWY a TWY?",
-      "answer": "RWY vždy bielou (na svetlom povrchu s čiernym lemovaním), TWY vždy žltou.",
-      "wrongAnswers": [],
-      "questionRu": "Каким цветом всегда выполнена дневная маркировка ВПП и РД?",
-      "answerRu": "ВПП – всегда белая (на светлом покрытии с чёрной окантовкой), РД – всегда жёлтая.",
-      "note": "",
-      "createdAt": 1792400000053,
-      "updatedAt": 1792400000053
-    },
-    {
-      "id": "ed3f5bab-90c1-4749-9793-b04270fe1332",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké druhy rolovacích dráh zahŕňa pojem TWY?",
-      "answer": "Rolovaciu dráhu k stojisku lietadla, rolovaciu dráhu na odbavovacej ploche a rolovaciu dráhu na rýchle odbočenie.",
-      "wrongAnswers": [],
-      "questionRu": "Какие виды РД включает понятие TWY?",
-      "answerRu": "РД к стоянке, РД на перроне и скоростную РД.",
-      "note": "",
-      "createdAt": 1792400000054,
-      "updatedAt": 1792400000054
-    },
-    {
-      "id": "097ba46a-0a1f-4162-89ec-3ef8db4f14e7",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je odbavovacia plocha?",
-      "answer": "Vymedzená plocha na pozemnom letisku určená na umiestnenie lietadiel, nastupovanie a vystupovanie cestujúcich, nakladanie a vykladanie pošty a nákladu, doplňovanie paliva, parkovanie alebo údržbu.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое перрон?",
-      "answerRu": "Выделенная площадь на аэродроме для размещения ВС, посадки и высадки пассажиров, погрузки и выгрузки почты и груза, заправки, стоянки или обслуживания.",
-      "note": "",
-      "createdAt": 1792400000055,
-      "updatedAt": 1792400000055
-    },
-    {
-      "id": "e191e5b5-70db-4ec4-9af4-7c1d857f2737",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ktorý zákon je zákonom o civilnom letectve?",
-      "answer": "Zákon č. 143/1998 Z. z. (letecký zákon).",
-      "wrongAnswers": [],
-      "questionRu": "Какой закон является законом о гражданской авиации?",
-      "answerRu": "Закон № 143/1998 (воздушный закон).",
-      "note": "",
-      "createdAt": 1792400000056,
-      "updatedAt": 1792400000056
-    },
-    {
-      "id": "b964eae7-a3ba-4388-ae55-98c66defd9e1",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo slúži rolovacia dráha?",
-      "answer": "Na pohyb leteckej a zabezpečujúcej techniky, techniky údržby a kontroly letiskových plôch – spája jednotlivé časti letiska.",
-      "wrongAnswers": [],
-      "questionRu": "Для чего служит РД?",
-      "answerRu": "Для движения авиационной и обеспечивающей техники, техники обслуживания и контроля аэродромных площадей – соединяет части аэродрома.",
-      "note": "",
-      "createdAt": 1792400000057,
-      "updatedAt": 1792400000057
-    },
-    {
-      "id": "0fef5c8a-c940-4ec4-8c06-67464643f5d6",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Definujte pojem rolovacia dráha.",
-      "answer": "Vymedzená dráha na rolovanie lietadiel na pozemnom letisku určená na spojenie jednej časti letiska s druhou.",
-      "wrongAnswers": [],
-      "questionRu": "Дайте определение РД.",
-      "answerRu": "Выделенная дорожка для руления ВС на аэродроме, соединяющая одну часть аэродрома с другой.",
-      "note": "",
-      "createdAt": 1792400000058,
-      "updatedAt": 1792400000058
-    },
-    {
-      "id": "fb7f392b-acbf-47a5-9066-046e136ff162",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké záblesky vydávajú prahové poznávacie svetelné návestidlá?",
-      "answer": "Biele záblesky s frekvenciou 60 až 120 za minútu, viditeľné len zo smeru priblíženia.",
-      "wrongAnswers": [],
-      "questionRu": "Какие вспышки дают опознавательные огни порога?",
-      "answerRu": "Белые вспышки с частотой 60–120 в минуту, видимые только со стороны захода.",
-      "note": "",
-      "createdAt": 1792400000059,
-      "updatedAt": 1792400000059
-    },
-    {
-      "id": "44b3144f-badb-47c3-bcd9-73c298d4f765",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je hlavným cieľom vymedzenia prekážkových rovín?",
-      "answer": "Vymedziť vzdušný priestor okolo letiska tak, aby bol bez prekážok a bola zaistená bezpečná prevádzka lietadiel.",
-      "wrongAnswers": [],
-      "questionRu": "Какова главная цель установления поверхностей ограничения препятствий?",
-      "answerRu": "Определить воздушное пространство вокруг аэродрома так, чтобы оно было свободно от препятствий и полёты были безопасны.",
-      "note": "",
-      "createdAt": 1792400000060,
-      "updatedAt": 1792400000060
-    },
-    {
-      "id": "119734c1-5e86-4ebb-84a6-d17600283b74",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aký počet RWY sa má stanoviť – prevádzková využiteľnosť nemá byť menšia ako…?",
-      "answer": "95 %.",
-      "wrongAnswers": [],
-      "questionRu": "Какое число ВПП нужно предусмотреть – коэффициент использования должен быть не менее…?",
-      "answerRu": "95 %.",
-      "note": "",
-      "createdAt": 1792400000061,
-      "updatedAt": 1792400000061
-    },
-    {
-      "id": "d926e8dc-173c-4038-8887-509ff15294f5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Kde je umiestnený prah dráhy?",
-      "answer": "Na začiatku RWY, ak prevádzkové podmienky nevyžadujú zvoliť inú polohu.",
-      "wrongAnswers": [],
-      "questionRu": "Где расположен порог ВПП?",
-      "answerRu": "В начале ВПП, если условия эксплуатации не требуют другого положения.",
-      "note": "",
-      "createdAt": 1792400000062,
-      "updatedAt": 1792400000062
-    },
-    {
-      "id": "60db39e3-74fb-43e8-8fa1-8d17f87a8c76",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo patrí do pohybovej plochy letiska?",
-      "answer": "RWY + TWY + APN (prevádzková plocha a odbavovacie plochy).",
-      "wrongAnswers": [],
-      "questionRu": "Что входит в площадь движения аэродрома?",
-      "answerRu": "ВПП + РД + перрон (рабочая площадь и перроны).",
-      "note": "",
-      "createdAt": 1792400000063,
-      "updatedAt": 1792400000063
-    },
-    {
-      "id": "0bff7565-c468-4b4a-a7e2-51474b942ca2",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je prevádzková plocha (manoeuvring area)?",
-      "answer": "Časť letiska určená na vzlety, pristátia a rolovanie lietadiel, s výnimkou odbavovacích plôch.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое рабочая площадь (manoeuvring area)?",
-      "answerRu": "Часть аэродрома для взлётов, посадок и руления ВС, кроме перронов.",
-      "note": "",
-      "createdAt": 1792400000064,
-      "updatedAt": 1792400000064
-    },
-    {
-      "id": "7787b79b-6db8-44d2-81b0-465d3a78cc9a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Vysvetlite vyhlásenú dĺžku TODA.",
-      "answer": "Použiteľná dĺžka vzletu = TORA + predpolie.",
-      "wrongAnswers": [],
-      "questionRu": "Объясните объявленную дистанцию TODA.",
-      "answerRu": "Располагаемая взлётная дистанция = TORA + clearway.",
-      "note": "",
-      "createdAt": 1792400000065,
-      "updatedAt": 1792400000065
-    },
-    {
-      "id": "141fdba8-4ed3-412d-953d-dd8c72216c38",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Vysvetlite vyhlásenú dĺžku LDA.",
-      "answer": "Použiteľná dĺžka pristátia.",
-      "wrongAnswers": [],
-      "questionRu": "Объясните объявленную дистанцию LDA.",
-      "answerRu": "Располагаемая посадочная дистанция.",
-      "note": "",
-      "createdAt": 1792400000066,
-      "updatedAt": 1792400000066
-    },
-    {
-      "id": "a45a7994-4d87-451b-a1ec-f0c25c3634b5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Kde má byť zriadené predpolie (clearway)?",
-      "answer": "Na konci použiteľnej dĺžky rozjazdu (TORA).",
-      "wrongAnswers": [],
-      "questionRu": "Где должна располагаться полоса, свободная от препятствий (clearway)?",
-      "answerRu": "В конце располагаемой длины разбега (TORA).",
-      "note": "",
-      "createdAt": 1792400000067,
-      "updatedAt": 1792400000067
-    },
-    {
-      "id": "023edc11-880a-48f4-b9f7-e5b82af47302",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ako je definované predpolie?",
-      "answer": "Stanovená pravouhlá plocha na zemi alebo na vode, vybraná alebo upravená ako vhodná plocha, nad ktorou lietadlo môže vykonať časť počiatočného stúpania do stanovenej výšky.",
-      "wrongAnswers": [],
-      "questionRu": "Как определяется clearway (предполье)?",
-      "answerRu": "Прямоугольная площадь на суше или воде, над которой ВС может выполнить часть начального набора высоты до установленной высоты.",
-      "note": "",
-      "createdAt": 1792400000068,
-      "updatedAt": 1792400000068
-    },
-    {
-      "id": "08651452-afa3-4c88-9dad-af6a60c00f9a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo je určená dojazdová dráha (stopway)?",
-      "answer": "Pravouhlá plocha na konci použiteľnej dĺžky rozjazdu, na ktorej lietadlo môže bezpečne zastaviť pri prerušenom vzlete (dojazd za koncom RWY).",
-      "wrongAnswers": [],
-      "questionRu": "Для чего предназначена концевая полоса торможения (stopway)?",
-      "answerRu": "Прямоугольная площадь в конце TORA, на которой ВС может безопасно остановиться при прерванном взлёте.",
-      "note": "",
-      "createdAt": 1792400000069,
-      "updatedAt": 1792400000069
-    },
-    {
-      "id": "f77d97f3-8f6c-4050-a7f7-affb2b1696e8",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké ornitologické pásma poznáme?",
-      "answer": "Vnútorné a vonkajšie.",
-      "wrongAnswers": [],
-      "questionRu": "Какие бывают орнитологические зоны?",
-      "answerRu": "Внутренняя и внешняя.",
-      "note": "",
-      "createdAt": 1792400000070,
-      "updatedAt": 1792400000070
-    },
-    {
-      "id": "c4b1cf07-f959-443c-a397-185af0411ee1",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je vnútorná vodorovná rovina?",
-      "answer": "Horizontálna rovina nad letiskom a jeho okolím.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое внутренняя горизонтальная поверхность?",
-      "answerRu": "Горизонтальная плоскость над аэродромом и его окрестностями.",
-      "note": "",
-      "createdAt": 1792400000071,
-      "updatedAt": 1792400000071
-    },
-    {
-      "id": "ff6796df-6482-4c0f-9a24-1ecc779bd021",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo znamenajú skratky TWY a APN?",
-      "answer": "Rolovacia dráha a odbavovacia plocha.",
-      "wrongAnswers": [],
-      "questionRu": "Что означают сокращения TWY и APN?",
-      "answerRu": "Рулёжная дорожка и перрон.",
-      "note": "",
-      "createdAt": 1792400000072,
-      "updatedAt": 1792400000072
-    },
-    {
-      "id": "e4451f6e-72ec-47c7-a85c-25de3f59ef6b",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo znamená únosnosť vozovky 55/F/C/W/T?",
-      "answer": "Netuhá vozovka, nízka únosnosť podložia, tlak v pneumatikách bez obmedzenia, technické hodnotenie.",
-      "wrongAnswers": [],
-      "questionRu": "Что означает PCN 55/F/C/W/T?",
-      "answerRu": "Нежёсткое покрытие, низкая прочность основания, давление в шинах без ограничения, техническая оценка.",
-      "note": "",
-      "createdAt": 1792400000073,
-      "updatedAt": 1792400000073
-    },
-    {
-      "id": "8956d351-7bec-40f6-b9ab-6e6b28f79eba",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Je pravdivé: objekty, ktoré nepresahujú približovaciu rovinu, ale nepriaznivo ovplyvňujú umiestnenie alebo výkon vizuálnych či nevizuálnych prostriedkov, nemusia byť odstránené?",
-      "answer": "Nie, tvrdenie nie je pravdivé – takéto objekty sa majú odstrániť.",
-      "wrongAnswers": [],
-      "questionRu": "Верно ли: объекты, не выступающие за поверхность захода, но мешающие визуальным или невизуальным средствам, можно не удалять?",
-      "answerRu": "Нет, неверно – такие объекты должны быть удалены.",
-      "note": "",
-      "createdAt": 1792400000074,
-      "updatedAt": 1792400000074
-    },
-    {
-      "id": "2b4191bc-eccb-46e3-8c8c-205183a82654",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aká má byť únosnosť TWY?",
-      "answer": "Najmenej taká ako únosnosť RWY, ktorej slúži.",
-      "wrongAnswers": [],
-      "questionRu": "Какой должна быть прочность РД?",
-      "answerRu": "Не меньше прочности ВПП, которую она обслуживает.",
-      "note": "",
-      "createdAt": 1792400000075,
-      "updatedAt": 1792400000075
-    },
-    {
-      "id": "f7c447eb-75a0-4ae4-b79a-f41f6d7718cd",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Definujte ACN.",
-      "answer": "Číslo, ktoré vyjadruje relatívny účinok lietadla na vozovku pre určitú štandardnú kategóriu únosnosti podložia.",
-      "wrongAnswers": [],
-      "questionRu": "Дайте определение ACN.",
-      "answerRu": "Число, выражающее относительное воздействие ВС на покрытие для определённой стандартной категории прочности основания.",
-      "note": "",
-      "createdAt": 1792400000076,
-      "updatedAt": 1792400000076
-    },
-    {
-      "id": "86a5f1da-3d95-4517-8aad-b02e37b4effc",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Definujte PCN.",
-      "answer": "Číslo, ktoré vyjadruje únosnosť vozovky na prevádzku bez obmedzenia.",
-      "wrongAnswers": [],
-      "questionRu": "Дайте определение PCN.",
-      "answerRu": "Число, выражающее несущую способность покрытия для эксплуатации без ограничений.",
-      "note": "",
-      "createdAt": 1792400000077,
-      "updatedAt": 1792400000077
-    },
-    {
-      "id": "8da983f0-9a7f-462f-89ef-37e119a139eb",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Platí pravidlo, že hodnota PCN má byť vyššia ako ACN?",
-      "answer": "Áno (PCN ≥ ACN).",
-      "wrongAnswers": [],
-      "questionRu": "Верно ли правило, что PCN должно быть больше ACN?",
-      "answerRu": "Да (PCN ≥ ACN).",
-      "note": "",
-      "createdAt": 1792400000078,
-      "updatedAt": 1792400000078
-    },
-    {
-      "id": "e9af1202-86d6-462b-a8cf-64e89c9a57ec",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo slúži odbavovacia plocha?",
-      "answer": "Na bezpečné, plynulé a rýchle odbavenie lietadiel.",
-      "wrongAnswers": [],
-      "questionRu": "Для чего служит перрон?",
-      "answerRu": "Для безопасного, плавного и быстрого обслуживания ВС.",
-      "note": "",
-      "createdAt": 1792400000079,
-      "updatedAt": 1792400000079
-    },
-    {
-      "id": "04dfe52c-1e29-4d70-8e18-f6033fbe5df4",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Je pravdivé: súčasťou odbavovacej plochy sú aj stojiská lietadiel?",
-      "answer": "Áno.",
-      "wrongAnswers": [],
-      "questionRu": "Верно ли: стоянки ВС являются частью перрона?",
-      "answerRu": "Да.",
-      "note": "",
-      "createdAt": 1792400000080,
-      "updatedAt": 1792400000080
-    },
-    {
-      "id": "8dff25de-607f-455c-933b-011f17c6f2ed",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Definujte RESA a na čo je určená.",
-      "answer": "Runway End Safety Area – koncová bezpečnostná plocha; znižuje nebezpečenstvo poškodenia lietadla pri predčasnom dosadnutí alebo vybehnutí za koniec RWY.",
-      "wrongAnswers": [],
-      "questionRu": "Дайте определение RESA и её назначение.",
-      "answerRu": "Концевая зона безопасности ВПП; уменьшает риск повреждения ВС при приземлении до порога или выкатывании за конец ВПП.",
-      "note": "",
-      "createdAt": 1792400000081,
-      "updatedAt": 1792400000081
-    },
-    {
-      "id": "9e8a1233-e798-4133-a137-ebb4fe32f236",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké svetelné návestidlá poznáme (podľa konštrukcie)?",
-      "answer": "Nadzemné, zapustené vo vozovke a prekážkové.",
-      "wrongAnswers": [],
-      "questionRu": "Какие бывают огни (по конструкции)?",
-      "answerRu": "Надземные, утопленные в покрытие и заградительные.",
-      "note": "",
-      "createdAt": 1792400000082,
-      "updatedAt": 1792400000082
-    },
-    {
-      "id": "3fb8568f-271e-4aaf-866d-709901569bad",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ktoré je základné ochranné pásmo letiska?",
-      "answer": "Ochranné pásmo vzletového a približovacieho priestoru letiska.",
-      "wrongAnswers": [],
-      "questionRu": "Какая основная охранная зона аэродрома?",
-      "answerRu": "Охранная зона взлёта и захода на посадку.",
-      "note": "",
-      "createdAt": 1792400000083,
-      "updatedAt": 1792400000083
-    },
-    {
-      "id": "ba977ce9-1ea2-4f13-bb6e-aa4ba71845e3",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aká je základná definícia letiska?",
-      "answer": "Letisko je osobitne upravená inžiniersko-dopravná stavba zabezpečujúca leteckú prevádzku.",
-      "wrongAnswers": [],
-      "questionRu": "Каково основное определение аэродрома?",
-      "answerRu": "Аэродром — специально оборудованное инженерно-транспортное сооружение, обеспечивающее полёты.",
-      "note": "",
-      "createdAt": 1792400000084,
-      "updatedAt": 1792400000084
-    },
-    {
-      "id": "1e48f7be-23ff-4870-b735-a89357d99f53",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké sú základné časti letiska?",
-      "answer": "Letová časť (Airside) a hospodársko-sociálna časť (Landside).",
-      "wrongAnswers": [],
-      "questionRu": "Каковы основные части аэродрома?",
-      "answerRu": "Лётная часть (Airside) и хозяйственно-социальная часть (Landside).",
-      "note": "",
-      "createdAt": 1792400000085,
-      "updatedAt": 1792400000085
-    },
-    {
-      "id": "3f0401d4-8cc4-403b-9270-10123d4d0727",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo vidí pilot na PAPI, ak je na zostupovej rovine?",
-      "answer": "Dve návestidlá najbližšie k RWY červené a dve vzdialenejšie biele.",
-      "wrongAnswers": [],
-      "questionRu": "Что видит пилот на PAPI на глиссаде?",
-      "answerRu": "Два ближних к ВПП огня красные, два дальних белые.",
-      "note": "",
-      "createdAt": 1792400000086,
-      "updatedAt": 1792400000086
-    },
-    {
-      "id": "2734d85b-5397-4348-bc95-40e8daafecd9",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo vidí pilot na PAPI nad a pod zostupovou rovinou?",
-      "answer": "Nad rovinou: 1 červené a 3 biele (vyššie všetky biele). Pod rovinou: 3 červené a 1 biele (nižšie všetky červené).",
-      "wrongAnswers": [],
-      "questionRu": "Что видит пилот на PAPI выше и ниже глиссады?",
-      "answerRu": "Выше: 1 красный и 3 белых (ещё выше все белые). Ниже: 3 красных и 1 белый (ещё ниже все красные).",
-      "note": "",
-      "createdAt": 1792400000087,
-      "updatedAt": 1792400000087
-    },
-    {
-      "id": "29f8c2ea-d3c8-4856-a22e-68a5827c1199",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "O čom sa uvažuje, ak klesá využiteľnosť RWY kvôli rapídnemu rastu letovej prevádzky?",
-      "answer": "O zriadení TWY na rýchle odbočenie z RWY.",
-      "wrongAnswers": [],
-      "questionRu": "Что рассматривают, если пропускная способность ВПП падает из-за роста движения?",
-      "answerRu": "Строительство скоростной РД.",
-      "note": "",
-      "createdAt": 1792400000088,
-      "updatedAt": 1792400000088
-    },
-    {
-      "id": "2c7e5707-2a24-45bf-99e4-421f5cb72d9e",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aký ideálny uhol má mať TWY na rýchle odbočenie?",
-      "answer": "30° (prípustne 25° až 45°).",
-      "wrongAnswers": [],
-      "questionRu": "Какой идеальный угол у скоростной РД?",
-      "answerRu": "30° (допустимо 25°–45°).",
-      "note": "",
-      "createdAt": 1792400000089,
-      "updatedAt": 1792400000089
-    },
-    {
-      "id": "56ef9743-5629-46e5-b366-86b1f04356ec",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho pozostáva značenie dotykového pásma?",
-      "answer": "Z dvojíc obdĺžnikových značiek umiestnených súmerne s osou RWY.",
-      "wrongAnswers": [],
-      "questionRu": "Из чего состоит маркировка зоны приземления?",
-      "answerRu": "Из пар прямоугольных знаков симметрично оси ВПП.",
-      "note": "",
-      "createdAt": 1792400000090,
-      "updatedAt": 1792400000090
-    },
-    {
-      "id": "9e1a3ac3-a9a7-43f5-8271-2c5b6c225e67",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ktoré kódové značenie je správne pre 3C?",
-      "answer": "Dĺžka RWY 1200–1800 m, rozpätie krídel 24–36 m (podľa starších tabuliek aj rozchod hlavného podvozku 6–9 m).",
-      "wrongAnswers": [],
-      "questionRu": "Какое кодовое обозначение верно для 3C?",
-      "answerRu": "Длина ВПП 1200–1800 м, размах крыла 24–36 м (по старым таблицам ещё колея шасси 6–9 м).",
-      "note": "",
-      "createdAt": 1792400000091,
-      "updatedAt": 1792400000091
-    },
-    {
-      "id": "68af10fe-c210-4adf-8032-64fd4c3c5b27",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké svetlo majú vydávať svetelné návestidlá pre let na okruhu?",
-      "answer": "Stále svetlo bielej farby alebo plynové výbojkové svetlo bielej farby.",
-      "wrongAnswers": [],
-      "questionRu": "Какой свет должны давать огни для полёта по кругу?",
-      "answerRu": "Постоянный белый свет или белый газоразрядный.",
-      "note": "",
-      "createdAt": 1792400000092,
-      "updatedAt": 1792400000092
-    },
-    {
-      "id": "1fad6000-2d57-48c8-81fb-12d29046cb9e",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké prekážkové roviny a plochy musia byť zriadené pre neprístrojovú RWY?",
-      "answer": "Vnútorná vodorovná rovina, kužeľová plocha, približovacia rovina a prechodové plochy.",
-      "wrongAnswers": [],
-      "questionRu": "Какие поверхности ограничения препятствий нужны для неприборной ВПП?",
-      "answerRu": "Внутренняя горизонтальная, коническая, поверхность захода и переходные.",
-      "note": "",
-      "createdAt": 1792400000093,
-      "updatedAt": 1792400000093
-    },
-    {
-      "id": "e78ab6a6-910c-4269-aa6c-8d8c53009efb",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo slúži vyčkávacia plocha?",
-      "answer": "Vymedzená plocha, na ktorej môžu lietadlá vyčkávať alebo byť obídené kvôli plynulému pozemnému pohybu (napr. poradie pre vzlet pri hustej prevádzke).",
-      "wrongAnswers": [],
-      "questionRu": "Для чего служит площадка ожидания?",
-      "answerRu": "Площадь, где ВС могут ожидать или быть обойдены для плавного наземного движения (например, очередь на взлёт).",
-      "note": "",
-      "createdAt": 1792400000094,
-      "updatedAt": 1792400000094
-    },
-    {
-      "id": "2481bccc-b4f4-4bd2-bb1a-7f34dfc70069",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo sa používa AFFF?",
-      "answer": "Pena tvoriaca vodný film (Aqueous Film Forming Foam) – na hasenie rozliateho paliva.",
-      "wrongAnswers": [],
-      "questionRu": "Для чего используется AFFF?",
-      "answerRu": "Пленкообразующая пена – для тушения разлитого топлива.",
-      "note": "",
-      "createdAt": 1792400000095,
-      "updatedAt": 1792400000095
-    },
-    {
-      "id": "1cc5f5ce-a4da-4cf2-b7cd-bd2d0e26e483",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké sú hlavné hasiace látky na letisku?",
-      "answer": "Pena s minimálnou úrovňou účinnosti A alebo B, alebo ich kombinácia; pre letiská kategórie 1–3 by mala byť, ak je to možné, úrovne B.",
-      "wrongAnswers": [],
-      "questionRu": "Какие основные огнетушащие вещества на аэродроме?",
-      "answerRu": "Пена уровня эффективности A или B, или их сочетание; для категорий 1–3 по возможности уровня B.",
-      "note": "",
-      "createdAt": 1792400000096,
-      "updatedAt": 1792400000096
-    },
-    {
-      "id": "408d1216-4a95-4e10-8bb3-022d32b2d15a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aká má byť hodnota textúry povrchu RWY?",
-      "answer": "Priemerná hĺbka textúry nového povrchu najmenej 1,0 mm.",
-      "wrongAnswers": [],
-      "questionRu": "Какой должна быть текстура покрытия ВПП?",
-      "answerRu": "Средняя глубина текстуры нового покрытия не менее 1,0 мм.",
-      "note": "",
-      "createdAt": 1792400000097,
-      "updatedAt": 1792400000097
-    },
-    {
-      "id": "83b28b9b-a401-4401-8cd9-237e9d307c0a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čím sa zisťujú charakteristiky trenia na RWY?",
-      "answer": "Meračom brzdných účinkov (zariadením na meranie trenia).",
-      "wrongAnswers": [],
-      "questionRu": "Чем определяются характеристики сцепления на ВПП?",
-      "answerRu": "Измерителем коэффициента сцепления.",
-      "note": "",
-      "createdAt": 1792400000098,
-      "updatedAt": 1792400000098
-    },
-    {
-      "id": "05fe1774-adc3-4079-b243-6a98a74fce14",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je helidek?",
-      "answer": "Heliport umiestnený na plávajúcej alebo pevnej (ukotvenej) konštrukcii na vode.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое хелидек?",
-      "answerRu": "Вертодром на плавучей или стационарной (закреплённой) конструкции на воде.",
-      "note": "",
-      "createdAt": 1792400000099,
-      "updatedAt": 1792400000099
-    },
-    {
-      "id": "6e28d641-3b2e-4dc1-bc4c-e7f06447c923",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Definujte heliport.",
-      "answer": "Letisko alebo stanovená plocha na konštrukcii určená úplne alebo čiastočne na prílety, odlety a pozemné pohyby vrtuľníkov.",
-      "wrongAnswers": [],
-      "questionRu": "Дайте определение вертодрома.",
-      "answerRu": "Аэродром или площадка на сооружении, полностью или частично предназначенная для прилёта, вылета и наземного движения вертолётов.",
-      "note": "",
-      "createdAt": 1792400000100,
-      "updatedAt": 1792400000100
-    },
-    {
-      "id": "7526b493-6c7c-42e3-a72a-920e1f49e248",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Akou skratkou sa označuje nosná plocha na dosadnutie vrtuľníka?",
-      "answer": "TLOF.",
-      "wrongAnswers": [],
-      "questionRu": "Как обозначается несущая площадка для посадки вертолёта?",
-      "answerRu": "TLOF.",
-      "note": "",
-      "createdAt": 1792400000101,
-      "updatedAt": 1792400000101
-    },
-    {
-      "id": "0f9808db-cdee-4e31-9f84-bf8b0cc67fe5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Akou skratkou je definovaná použiteľná dĺžka na pristátie vrtuľníka?",
-      "answer": "LDAH (Landing Distance Available – Helicopter).",
-      "wrongAnswers": [],
-      "questionRu": "Как обозначается располагаемая посадочная дистанция вертолёта?",
-      "answerRu": "LDAH.",
-      "note": "",
-      "createdAt": 1792400000102,
-      "updatedAt": 1792400000102
-    },
-    {
-      "id": "65d88863-9045-4e78-85e5-4b154089be6e",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké sú hlavné vizuálne prostriedky heliportov?",
-      "answer": "Ukazovateľ smeru vetra, identifikačná značka heliportu a značenie plôch (TLOF, FATO).",
-      "wrongAnswers": [],
-      "questionRu": "Каковы основные визуальные средства вертодромов?",
-      "answerRu": "Указатель направления ветра, опознавательный знак вертодрома и маркировка площадок (TLOF, FATO).",
-      "note": "В тестовых материалах ответ был обрезан после «опознавательного знака».",
-      "createdAt": 1792400000103,
-      "updatedAt": 1792400000103
-    },
-    {
-      "id": "c1b38d72-07a7-4d4f-8744-64b4464c0622",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na čo slúžia rolovacie dráhy na rolovanie vo vzduchu (air taxi)?",
-      "answer": "Umožniť pohyb vrtuľníkov vo výške s využitím prízemného efektu, rýchlosťou menšou ako 37 km/h.",
-      "wrongAnswers": [],
-      "questionRu": "Для чего служат РД для руления по воздуху?",
-      "answerRu": "Для движения вертолётов в зоне влияния земли со скоростью менее 37 км/ч.",
-      "note": "",
-      "createdAt": 1792400000104,
-      "updatedAt": 1792400000104
-    },
-    {
-      "id": "168861e3-44a1-4cff-877a-5cd3d97bab4e",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho majú pozostávať štandardné zostupové svetelné sústavy pre vrtuľníky?",
-      "answer": "PAPI, APAPI a HAPI.",
-      "wrongAnswers": [],
-      "questionRu": "Из чего состоят стандартные системы индикации глиссады для вертолётов?",
-      "answerRu": "PAPI, APAPI и HAPI.",
-      "note": "",
-      "createdAt": 1792400000105,
-      "updatedAt": 1792400000105
-    },
-    {
-      "id": "a85d72f7-2a29-499a-bb13-526de131dcb6",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ako je definovaný postranný pás (krajnica) RWY?",
-      "answer": "Plocha nadväzujúca na okraj spevneného povrchu, upravená ako prechod medzi spevneným povrchom a priľahlým terénom.",
-      "wrongAnswers": [],
-      "questionRu": "Как определяется обочина ВПП?",
-      "answerRu": "Площадь, примыкающая к краю покрытия, подготовленная как переход между покрытием и прилегающим грунтом.",
-      "note": "",
-      "createdAt": 1792400000106,
-      "updatedAt": 1792400000106
-    },
-    {
-      "id": "af126635-1561-4e81-a3a8-1c47fa2b3379",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké farby má informačná značka (miesto)?",
-      "answer": "Žltý nápis na čiernom pozadí.",
-      "wrongAnswers": [],
-      "questionRu": "Какие цвета у информационного знака местоположения?",
-      "answerRu": "Жёлтая надпись на чёрном фоне.",
-      "note": "",
-      "createdAt": 1792400000107,
-      "updatedAt": 1792400000107
-    },
-    {
-      "id": "de9c4a31-5e82-4d04-821f-eae1d4b7ac09",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Je pravdivé: na väčších letiskách s viacerými dráhami sa zriaďuje hlavná a vedľajšia RWY?",
-      "answer": "Áno.",
-      "wrongAnswers": [],
-      "questionRu": "Верно ли: на крупных аэродромах с несколькими ВПП бывают основная и вспомогательная ВПП?",
-      "answerRu": "Да.",
-      "note": "",
-      "createdAt": 1792400000108,
-      "updatedAt": 1792400000108
-    },
-    {
-      "id": "c6fed906-9b60-4c85-a9f4-64e2fe1f9c60",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho pozostáva jednoduchá približovacia svetelná sústava?",
-      "answer": "Z radu svetelných návestidiel na predĺženej osi RWY do vzdialenosti najmenej 420 m pred prahom.",
-      "wrongAnswers": [],
-      "questionRu": "Из чего состоит простая система огней приближения?",
-      "answerRu": "Из ряда огней на продолжении оси ВПП не менее 420 м до порога.",
-      "note": "",
-      "createdAt": 1792400000109,
-      "updatedAt": 1792400000109
-    },
-    {
-      "id": "44f847cd-cadf-4f8d-8be5-90def889d89b",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho pozostáva približovacia svetelná sústava II. a III. kategórie?",
-      "answer": "Z radu svetelných návestidiel na predĺženej osi RWY do vzdialenosti 900 m od prahu (a postranných radov v posledných 270 m).",
-      "wrongAnswers": [],
-      "questionRu": "Из чего состоит система огней приближения II и III категории?",
-      "answerRu": "Из ряда огней на продолжении оси ВПП до 900 м от порога (и боковых рядов на последних 270 м).",
-      "note": "",
-      "createdAt": 1792400000110,
-      "updatedAt": 1792400000110
-    },
-    {
-      "id": "fec6b0eb-90ca-421c-af81-4801ab5e7064",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Kto riadi letiská na úrovni štátu?",
-      "answer": "Dopravný úrad, divízia civilného letectva.",
-      "wrongAnswers": [],
-      "questionRu": "Кто управляет аэродромами на государственном уровне?",
-      "answerRu": "Dopravný úrad (Транспортное управление), отдел гражданской авиации.",
-      "note": "",
-      "createdAt": 1792400000111,
-      "updatedAt": 1792400000111
-    },
-    {
-      "id": "72ff785e-95fa-4dbc-9449-f04c8138cdc1",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ktorý predpis upravuje letiská na Slovensku?",
-      "answer": "Predpis L14.",
-      "wrongAnswers": [],
-      "questionRu": "Какой документ регулирует аэродромы в Словакии?",
-      "answerRu": "Правила L14.",
-      "note": "",
-      "createdAt": 1792400000112,
-      "updatedAt": 1792400000112
-    },
-    {
-      "id": "9ff5beaa-e340-4967-bf68-f2c615e64cf6",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Môže priečny sklon RWY presiahnuť 4 % pri akejkoľvek kategórii letiska?",
-      "answer": "Nie, nesmie presiahnuť 2 %.",
-      "wrongAnswers": [],
-      "questionRu": "Может ли поперечный уклон ВПП превышать 4 % для любой категории аэродрома?",
-      "answerRu": "Нет, не более 2 %.",
-      "note": "",
-      "createdAt": 1792400000113,
-      "updatedAt": 1792400000113
-    },
-    {
-      "id": "65c1be9a-19d9-483e-a641-31e4dbae72e5",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo musí byť zriadené na letisku s kódovým písmenom D, E alebo F, ak koniec RWY nie je napojený na TWY?",
-      "answer": "Plocha na otáčanie, ktorá umožní lietadlám otočenie o 180°.",
-      "wrongAnswers": [],
-      "questionRu": "Что нужно устроить на аэродроме с кодовой буквой D, E или F, если конец ВПП не соединён с РД?",
-      "answerRu": "Разворотную площадку для разворота ВС на 180°.",
-      "note": "",
-      "createdAt": 1792400000114,
-      "updatedAt": 1792400000114
-    },
-    {
-      "id": "f6634313-b9a5-4943-981a-aad527cfa813",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aká je podmienka pre osové značenie RWY (pásy a medzery)?",
-      "answer": "Dĺžka pásu spolu s medzerou nesmie byť menšia ako 50 m ani väčšia ako 75 m.",
-      "wrongAnswers": [],
-      "questionRu": "Какое условие для осевой маркировки ВПП (полосы и промежутки)?",
-      "answerRu": "Длина полосы вместе с промежутком не меньше 50 м и не больше 75 м.",
-      "note": "В тестовом списке ответ обрезан («…менее 50 м»); дописано по L14 / Annex 14.",
-      "createdAt": 1792400000115,
-      "updatedAt": 1792400000115
-    },
-    {
-      "id": "85c9a748-92de-4891-8e0a-5474e3fcbf5c",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na akých RWY sa majú použiť svetelné indikátory TWY na rýchle odbočenie?",
-      "answer": "Na RWY určených na prevádzku pri dráhovej dohľadnosti menšej ako 350 m (a/alebo pri veľkej hustote prevádzky).",
-      "wrongAnswers": [],
-      "questionRu": "На каких ВПП применяются световые указатели скоростной РД?",
-      "answerRu": "На ВПП для полётов при дальности видимости на ВПП менее 350 м (и/или при большой интенсивности движения).",
-      "note": "",
-      "createdAt": 1792400000116,
-      "updatedAt": 1792400000116
-    },
-    {
-      "id": "97a82792-bafd-4f35-9e81-5b39f61c43f7",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aký tvar má ukazovateľ smeru pristátia?",
-      "answer": "Tvar písmena T.",
-      "wrongAnswers": [],
-      "questionRu": "Какую форму имеет указатель направления посадки?",
-      "answerRu": "Форму буквы T.",
-      "note": "",
-      "createdAt": 1792400000117,
-      "updatedAt": 1792400000117
-    },
-    {
-      "id": "c63b3dfd-cd25-44d1-bdb8-2b5b7770aa96",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké požiadavky platia pre ukazovateľ smeru vetra?",
-      "answer": "Musí byť na každom letisku, viditeľný z lietadiel za letu aj na pohybovej ploche; kužeľ dĺžky najmenej 3,6 m s priemerom širšieho konca 0,9 m.",
-      "wrongAnswers": [],
-      "questionRu": "Какие требования к указателю направления ветра?",
-      "answerRu": "Должен быть на каждом аэродроме, виден с ВС в полёте и на площади движения; конус длиной не менее 3,6 м, диаметр широкого конца 0,9 м.",
-      "note": "",
-      "createdAt": 1792400000118,
-      "updatedAt": 1792400000118
-    },
-    {
-      "id": "ea8acad3-cc47-4c87-9092-56919b7b4990",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ako sa vykonáva úprava výšky trávy?",
-      "answer": "Kosením alebo mulčovaním.",
-      "wrongAnswers": [],
-      "questionRu": "Как поддерживается высота травы?",
-      "answerRu": "Кошением или мульчированием.",
-      "note": "",
-      "createdAt": 1792400000119,
-      "updatedAt": 1792400000119
-    },
-    {
-      "id": "e854d4f7-1010-4d0b-8397-2f5f79515986",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké typy (spôsoby) stojísk poznáme?",
-      "answer": "Predkom dovnútra (nose-in), pod uhlom predkom dovnútra, predkom von, pod uhlom predkom von, rovnobežne.",
-      "wrongAnswers": [],
-      "questionRu": "Какие бывают способы установки ВС на стоянке?",
-      "answerRu": "Носом внутрь (nose-in), под углом носом внутрь, носом наружу, под углом носом наружу, параллельно.",
-      "note": "",
-      "createdAt": 1792400000120,
-      "updatedAt": 1792400000120
-    },
-    {
-      "id": "fa77d380-2f3e-4016-9278-3152f930b098",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na aké kategórie sa delí RWY pre prístrojové priblíženie?",
-      "answer": "Nepresné priblíženie, presné priblíženie I., II. a III. kategórie (III A, B, C).",
-      "wrongAnswers": [],
-      "questionRu": "На какие категории делятся ВПП для захода по приборам?",
-      "answerRu": "Неточный заход, точный заход I, II и III категории (III A, B, C).",
-      "note": "",
-      "createdAt": 1792400000121,
-      "updatedAt": 1792400000121
-    },
-    {
-      "id": "43531e19-8854-4347-8d41-ae71d674c35d",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké minimá umožňuje RWY presného priblíženia I. kategórie?",
-      "answer": "Výška rozhodnutia nie menšia ako 60 m (200 ft) a dohľadnosť nie menšia ako 800 m alebo dráhová dohľadnosť nie menšia ako 550 m.",
-      "wrongAnswers": [],
-      "questionRu": "Какие минимумы допускает ВПП точного захода I категории?",
-      "answerRu": "Высота принятия решения не менее 60 м (200 ft) и видимость не менее 800 м или RVR не менее 550 м.",
-      "note": "",
-      "createdAt": 1792400000122,
-      "updatedAt": 1792400000122
-    },
-    {
-      "id": "18a5b0a5-66f2-4378-98bf-c274d3cb0658",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké minimá umožňuje RWY presného priblíženia II. kategórie?",
-      "answer": "Výška rozhodnutia menšia ako 60 m, ale nie menšia ako 30 m (100 ft), a dráhová dohľadnosť nie menšia ako 300 m.",
-      "wrongAnswers": [],
-      "questionRu": "Какие минимумы допускает ВПП точного захода II категории?",
-      "answerRu": "Высота решения менее 60 м, но не менее 30 м (100 ft), и RVR не менее 300 м.",
-      "note": "",
-      "createdAt": 1792400000123,
-      "updatedAt": 1792400000123
-    },
-    {
-      "id": "af35b50c-944d-40ae-8772-fc6310f029b1",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké minimá umožňuje RWY presného priblíženia III. kategórie (A, B, C)?",
-      "answer": "A: výška rozhodnutia pod 30 m alebo bez nej, RVR najmenej 200 m; B: pod 15 m alebo bez nej, RVR pod 200 m, ale najmenej 50 m; C: bez výšky rozhodnutia a bez obmedzenia dráhovej dohľadnosti.",
-      "wrongAnswers": [],
-      "questionRu": "Какие минимумы допускает ВПП точного захода III категории (A, B, C)?",
-      "answerRu": "A: высота решения ниже 30 м или без неё, RVR не менее 200 м; B: ниже 15 м или без неё, RVR менее 200 м, но не менее 50 м; C: без высоты решения и без ограничения RVR.",
-      "note": "Значения — по конспекту L14 из материалов (в новых изданиях ИКАО для III A стоит 175 м).",
-      "createdAt": 1792400000124,
-      "updatedAt": 1792400000124
-    },
-    {
-      "id": "3e889774-c32c-40c5-920c-09457387db57",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ktorý činiteľ mal podstatný vplyv na rozvoj letísk?",
-      "answer": "Zavedenie dopravných lietadiel s prúdovými motormi.",
-      "wrongAnswers": [],
-      "questionRu": "Какой фактор существенно повлиял на развитие аэродромов?",
-      "answerRu": "Внедрение реактивных пассажирских самолётов.",
-      "note": "",
-      "createdAt": 1792400000125,
-      "updatedAt": 1792400000125
-    },
-    {
-      "id": "a7bc61c6-054b-4bcc-8987-77cf2140c070",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "V ktorej časti lietadla dochádza najčastejšie k stretu so zvieratami?",
-      "answer": "Motory.",
-      "wrongAnswers": [],
-      "questionRu": "Какая часть ВС чаще всего страдает при столкновении с животными?",
-      "answerRu": "Двигатели.",
-      "note": "",
-      "createdAt": 1792400000126,
-      "updatedAt": 1792400000126
-    },
-    {
-      "id": "a154b0df-25ec-4cc0-acfc-8398ea1425cb",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké sú priority údržby letiskových plôch v zimnom období?",
-      "answer": "Najprv vzletová a pristávacia dráha (potom TWY a odbavovacie plochy).",
-      "wrongAnswers": [],
-      "questionRu": "Каковы приоритеты содержания аэродрома зимой?",
-      "answerRu": "Сначала ВПП (затем РД и перроны).",
-      "note": "",
-      "createdAt": 1792400000127,
-      "updatedAt": 1792400000127
-    },
-    {
-      "id": "2aadb0b4-969b-49b3-b49f-77156f44da72",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho pozostávajú základné prostriedky zimnej údržby letísk?",
-      "answer": "Snehové pluhy (radlice), snehové frézy, zametacie stroje (rotačné kefy) a rozmetadlá posypových a chemických prostriedkov.",
-      "wrongAnswers": [],
-      "questionRu": "Из чего состоят основные средства зимнего содержания аэродромов?",
-      "answerRu": "Снегоочистители (отвалы), роторные снегоочистители, подметальные машины (щётки) и распределители реагентов.",
-      "note": "В тестовом списке ответ обрезан после «снегоочистители»; остальное дописано.",
-      "createdAt": 1792400000128,
-      "updatedAt": 1792400000128
-    },
-    {
-      "id": "b35c3551-5693-4ce3-ad7b-4be71fb3324a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je SNOWTAM?",
-      "answer": "Špeciálny NOTAM (správa) o stave povrchu pohybovej plochy – sneh, ľad, kaša, voda a ich odstraňovanie.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое SNOWTAM?",
-      "answerRu": "Специальный NOTAM о состоянии поверхности площади движения – снег, лёд, слякоть, вода и их удаление.",
-      "note": "",
-      "createdAt": 1792400000129,
-      "updatedAt": 1792400000129
-    },
-    {
-      "id": "d1c59d3d-ab34-457c-9814-53ecc2db7cf0",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Na základe čoho sa môže vodič vozidla pohybovať po letisku?",
-      "answer": "Na prevádzkovej ploche len na základe povolenia letiskovej riadiacej veže, na odbavovacej ploche na základe povolenia prevádzkovateľa letiska.",
-      "wrongAnswers": [],
-      "questionRu": "На каком основании водитель может двигаться по аэродрому?",
-      "answerRu": "На рабочей площади – только с разрешения вышки, на перроне – с разрешения оператора аэродрома.",
-      "note": "",
-      "createdAt": 1792400000130,
-      "updatedAt": 1792400000130
-    },
-    {
-      "id": "5a379ee2-3d60-4932-a689-149dcfa8066c",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Z čoho hlavne vychádza požiadavka na biologickú ochranu letísk?",
-      "answer": "Z ICAO Annex 14 (u nás predpis L14).",
-      "wrongAnswers": [],
-      "questionRu": "На чём в основном основаны требования к биологической защите аэродромов?",
-      "answerRu": "На ICAO Annex 14 (в Словакии – L14).",
-      "note": "",
-      "createdAt": 1792400000131,
-      "updatedAt": 1792400000131
-    },
-    {
-      "id": "b628ebe5-a4fe-4274-bede-3a5d77b06734",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Ako sa vykonáva zistenie, sumarizácia a vyhodnotenie porúch letiskových plôch?",
-      "answer": "Inventarizáciou stavu letiskových plôch.",
-      "wrongAnswers": [],
-      "questionRu": "Как выполняется выявление, сводка и оценка дефектов аэродромных покрытий?",
-      "answerRu": "Инвентаризацией состояния аэродромных площадей.",
-      "note": "",
-      "createdAt": 1792400000132,
-      "updatedAt": 1792400000132
-    },
-    {
-      "id": "4b9c0f9d-2b7b-4e6a-874d-8664b47a695a",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké je základné rozdelenie leteckej dopravy?",
-      "answer": "Riadenie letovej prevádzky, letecké spoločnosti, letiskové spoločnosti.",
-      "wrongAnswers": [],
-      "questionRu": "Каково основное деление воздушного транспорта?",
-      "answerRu": "Управление воздушным движением, авиакомпании, аэропортовые компании.",
-      "note": "",
-      "createdAt": 1792400000133,
-      "updatedAt": 1792400000133
-    },
-    {
-      "id": "026f62ac-4570-48f1-b0ef-73f361eeadb0",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Aké požiadavky platia na nadzemné svetelné návestidlá?",
-      "answer": "Musia byť krehké (s výnimkou častí približovacej sústavy viac ako 300 m pred prahom, kde je konštrukcia vyššia ako 12 m – krehkých musí byť horných 12 m).",
-      "wrongAnswers": [],
-      "questionRu": "Какие требования к надземным огням?",
-      "answerRu": "Должны быть ломкими (кроме частей системы приближения дальше 300 м от порога, где опора выше 12 м – ломкими должны быть верхние 12 м).",
-      "note": "",
-      "createdAt": 1792400000134,
-      "updatedAt": 1792400000134
-    },
-    {
-      "id": "3f8be13d-6b28-4c82-be02-bf5c8fa6e037",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Kedy musia byť na letisku k dispozícii núdzové svetelné návestidlá?",
-      "answer": "Ak má RWY svetelný systém, ale letisko nemá náhradný zdroj elektrickej energie – aspoň pre hlavnú RWY.",
-      "wrongAnswers": [],
-      "questionRu": "Когда на аэродроме нужны аварийные огни?",
-      "answerRu": "Если ВПП оборудована огнями, а резервного электропитания нет – как минимум для основной ВПП.",
-      "note": "",
-      "createdAt": 1792400000135,
-      "updatedAt": 1792400000135
-    },
-    {
-      "id": "3bb9b412-d8ee-45fd-a830-b2f0cd473c42",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je stojisko lietadla?",
-      "answer": "Vymedzená plocha na odbavovacej ploche určená na státie lietadla.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое стоянка ВС?",
-      "answerRu": "Выделенное место на перроне для стоянки ВС.",
-      "note": "",
-      "createdAt": 1792400000136,
-      "updatedAt": 1792400000136
-    },
-    {
-      "id": "374229bf-0d52-4491-9baf-9990ddffba38",
-      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
-      "question": "Čo je hlavná RWY?",
-      "answer": "RWY používaná prednostne pred ostatnými, kedykoľvek to podmienky dovoľujú.",
-      "wrongAnswers": [],
-      "questionRu": "Что такое основная ВПП?",
-      "answerRu": "ВПП, используемая в первую очередь, когда позволяют условия.",
-      "note": "",
-      "createdAt": 1792400000137,
-      "updatedAt": 1792400000137
     },
     {
       "id": "08f2cafa-8744-4904-833c-c37348b53657",
@@ -7547,6 +6517,2352 @@
       ],
       "createdAt": 1795304411581,
       "updatedAt": 1795304411581
+    },
+    {
+      "id": "baeaf7d0-2880-42cb-9043-dc70fb746bf7",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čím definujeme skratku TWY a APN",
+      "answer": "Rolovaciu dráhu a odbavovaciu plochu",
+      "wrongAnswers": [
+        "Stojisko a vzletovo-pristávaciu dráhu",
+        "Rolovaciu dráhu a vzletovo-pristávaciu dráhu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902093,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f8d15812-d644-488e-aac0-c8a7b27fb109",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelné návestidlá dotykového pásma musia byť zriadené v dotykovom pásme RWY na presné priblíženie II. a III. kategórie a v tomto prípade musia byť zriadené ...",
+      "answer": "do vzdialenosti 900 m od prahu RWY. V prípade RWY kratších ako 1 800 m nesmú zasahovať za polovicu dĺžky RWY.",
+      "wrongAnswers": [
+        "do vzdialenosti 800 m od prahu RWY. V prípade RWY kratších ako 1 800 m nesmú zasahovať za polovicu dĺžky RWY.",
+        "do vzdialenosti 700 m od prahu RWY. V prípade RWY kratších ako 1 800 m nesmú zasahovať za polovicu dĺžky RWY."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902094,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5bf2292f-91af-48ba-8781-5f1ab35bf717",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem PCN",
+      "answer": "Číslo, ktoré vyjadruje únosnosť vozovky na prevádzku bez obmedzenia",
+      "wrongAnswers": [
+        "Číslo, ktoré vyjadruje relatívny účinok lietadla na vozovku pre určitú štandardnú kategóriu únosnosti podložia",
+        "Číslo určujúce nosnosť pohybovej plochy na letisku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902095,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "63e4f217-9758-4e5b-b8fe-d0d62d348347",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem ACN",
+      "answer": "Číslo, ktoré vyjadruje relatívny účinok lietadla na vozovku pre určitú štandardnú kategóriu únosnosti podložia",
+      "wrongAnswers": [
+        "Symboly alebo skupiny symbolov rozmiestnené na povrchu pohybovej plochy za účelom poskytovania leteckých informácií",
+        "Číslo, ktoré vyjadruje únosnosť vozovky na prevádzku bez obmedzenia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902096,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "39f64ad6-470d-48c7-9b07-ff6c29ae466b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ak sú paralelné neprístrojové RWY určené na súčasné použitie, minimálna vzdialenosť medzi ich osami pri kódovom značení 2 musí byť",
+      "answer": "150 m",
+      "wrongAnswers": [
+        "300 m",
+        "450 m"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902097,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7624bbd1-2b4a-43ef-bdf8-f08199ebb08e",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelné návestidlá pre let na okruhu by mali vydávať ...",
+      "answer": "stále svetlo bielej farby alebo plynové výbojkové svetlo bielej farby alebo by mali byť použité zábleskové svetelné návestidlá bielej farby so svietivosťou a rozsahom svetelného zväzku primeraným podmienkam dohľadnosti a okolitému osvetleniu",
+      "wrongAnswers": [
+        "stále svetlo červenej farby alebo plynové výbojkové svetlo červenej farby, alebo by mali byť použité zábleskové svetelné návestidlá červenej farby so svietivosťou a rozsahom svetelného zväzku primeraným podmienkam dohľadnosti a okolitému osvetleniu",
+        "stále svetlo zelenej farby alebo plynové výbojkové svetlo zelenej farby alebo by mali byť použité zábleskové svetelné návestidlá zelenej farby so svietivosťou a rozsahom svetelného zväzku primeraným podmienkam dohľadnosti a okolitému osvetleniu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902098,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "e6045e29-e849-4895-af15-3108da94d862",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Použiteľná dĺžka na pristátie vrtuľníka je definovaná skratkou",
+      "answer": "LDAH – Landing distance available",
+      "wrongAnswers": [
+        "HAPI – Helicopter Approach Path Indicator",
+        "RTODAH – Rejected Take-Off Distance Available Helicopter"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902099,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "80c4c1d2-afc8-4d53-9643-24c3267bf1ca",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ak klesá využiteľnosť RWY z dôvodu rapídneho rastu letovej prevádzky pri jednej RWY, uvažuje sa o zriadení TWY typu",
+      "answer": "TWY pre rýchle odbočenie z RWY",
+      "wrongAnswers": [
+        "TWY pozdĺž RWY",
+        "TWY kolmej na RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902100,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "119920dc-30dd-4471-a7fd-d45d1c1824a2",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Informačná značka musí pozostávať z ...",
+      "answer": "žltého nápisu na čiernom pozadí, ak nahrádza alebo dopĺňa znak miesta, a z čierneho nápisu na žltom pozadí, ak nahrádza alebo dopĺňa smerový znak alebo znak miesta určenia",
+      "wrongAnswers": [
+        "oranžového nápisu na čiernom pozadí, ak nahrádza alebo dopĺňa znak miesta, a z čierneho nápisu na oranžovom pozadí, ak nahrádza alebo dopĺňa smerový znak alebo znak miesta určenia",
+        "zeleného nápisu na bielom pozadí, ak nahrádza alebo dopĺňa znak miesta, a z bieleho nápisu na zelenom pozadí, ak nahrádza alebo dopĺňa smerový znak alebo znak miesta určenia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902101,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5ff278c9-70d4-43ab-9231-d6099acc2050",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Denné značenie prevádzkových plôch RWY a TWY je vždy označené:",
+      "answer": "RWY vždy len bielou farbou (na svetlom povrchu s čiernym lemovaním), TWY vždy len žltou farbou",
+      "wrongAnswers": [
+        "RWY zvyčajne bielou farbou (na svetlom povrchu s čiernym lemovaním), TWY vždy len modrá farba",
+        "RWY vždy len biela farba (na svetlom povrchu bez čierneho lemovania), TWY vždy len žltá farba"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902102,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3a8d45ea-35f2-41c7-8d11-8011aa50ddaa",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Požiadavka na zabezpečenie bezpečnosti leteckej dopravy z pohľadu biologickej ochrany letísk vychádza hlavne z:",
+      "answer": "ICAO Annex 14, Hlava 9, ods. 9.4 – Opatrenia na obmedzenie nebezpečenstva zrážok lietadiel s vtákmi",
+      "wrongAnswers": [
+        "ICAO Annex 13, Hlava 9, ods. 9.4 – Opatrenia na obmedzenie nebezpečenstva zrážok lietadiel s vtákmi",
+        "ICAO Annex 12, Hlava 9, ods. 9.4 – Opatrenia na obmedzenie nebezpečenstva zrážok lietadiel s vtákmi"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902103,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "1224eb6c-46ab-4780-9bb5-66ca1bd6cbeb",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Je tvrdenie správne: Zriaďuje sa na väčších letiskách s viacerými dráhami dráha RWY hlavná a vedľajšia?",
+      "answer": "Áno",
+      "wrongAnswers": [
+        "Nie",
+        "Je to možné po rozhodnutí prevádzkovateľa letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902104,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "03388ecc-3278-40d9-8a51-6c78b1d7840c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo je hlavným cieľom definície a vymedzenia pojmu prekážkové roviny",
+      "answer": "vymedzenie vzdušného priestoru v okolí letiska tak, aby bol priestor bez prekážok a aby bola zaistená bezpečná prevádzka lietadiel na letiskách",
+      "wrongAnswers": [
+        "vymedzenie pozemného priestoru v okolí letiska tak, aby bol priestor bez prekážok a aby bola zaistená bezpečná prevádzka lietadiel na letiskách",
+        "vymedzenie vzdušného priestoru v okolí letiska tak, aby bol zabezpečený čo najmenší počet prekážok v dráhe letu, ktoré pilot pri presnom priblížení dokáže obletieť v súlade s pravidlami lietania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902105,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "937ac4fa-c8d0-4b13-bdc6-468de24e1feb",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "AFFF (Aqueous Film Forming Foam)",
+      "answer": "je veľmi účinný vodný film vytvárajúci penu na hasenie rozliateho paliva",
+      "wrongAnswers": [
+        "je veľmi účinný vodný film vytvárajúci penu na hasenie gumených materiálov",
+        "je veľmi účinný vodný film vytvárajúci penu na hasenie horiacich elektroinštalácií"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902106,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f991570b-a176-408b-9b28-bc931194ba08",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vnútorné ornitologické ochranné pásmo ...",
+      "answer": "má tvar obdĺžnika s pozdĺžnou osou rovnobežnou s osou vzletovej a pristávacej dráhy o celkovej šírke 1000 m a dĺžke presahujúcej 1000 m za každý koniec vzletovej a pristávacej dráhy",
+      "wrongAnswers": [
+        "má tvar štvorca s pozdĺžnou osou rovnobežnou s osou vzletovej a pristávacej dráhy o celkovej šírke 1000 m a dĺžke presahujúcej 1000 m za každý koniec vzletovej a pristávacej dráhy",
+        "má tvar obdĺžnika s pozdĺžnou osou rovnobežnou s osou vzletovej a pristávacej dráhy o celkovej šírke 500 m a dĺžke presahujúcej 500 m za každý koniec vzletovej a pristávacej dráhy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902107,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "550370f6-d5bd-4be6-a825-b7941f9f3063",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Nosná plocha na dosadnutie a odpútanie vrtuľníka je definovaná skratkou",
+      "answer": "TLOF",
+      "wrongAnswers": [
+        "HAPI",
+        "FATO"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902108,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ad2e956a-7117-45d4-801e-fa17c58a5edc",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelný maják v prípade zlej viditeľnosti a obťažnej identifikácie následkom okolitých svetiel",
+      "answer": "je potrebné inštalovať",
+      "wrongAnswers": [
+        "nie je potrebné inštalovať",
+        "po konzultácii s kompetentnými úradmi je možné ho úplne vynechať"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902109,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "269cf4d2-5bea-437e-94a1-fba72bcc839a",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Je tvrdenie ohľadom únosnosti vozovky správne = 55 / F / C / W / T",
+      "answer": "Netuhá vozovka, nízka únosnosť, hustenie pneumatík vysoké bez obmedzenia a spôsob hodnotenia je technické hodnotenie",
+      "wrongAnswers": [
+        "Tuhá vozovka, únosnosť stredná, hustenie pneumatík veľmi nízke a spôsob hodnotenia podľa skúseností",
+        "Tuhá vozovka, únosnosť vysoká, hustenie pneumatík vysoké bez obmedzenia a spôsob hodnotenia podľa skúseností"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902110,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "620ea755-0df1-4bf4-8fcd-d9784e3cfcd2",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Zistené poruchy letiskovej vozovky sa:",
+      "answer": "kvalifikujú, kvantifikujú, klasifikujú a vyjadruje sa miera intenzity ich výskytu",
+      "wrongAnswers": [
+        "zaznamenávajú kamerami na ich skríning a spracovanie ako podklad k rozpočtu letiskovej spoločnosti",
+        "opravujú v rámci bežných, denných a generálnych opráv v priebehu výluky letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902111,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "390f5463-8814-4dee-a947-131d2216d617",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vnútorná vodorovná rovina je",
+      "answer": "horizontálna rovina nad letiskom a jeho okolím",
+      "wrongAnswers": [
+        "vertikálna a horizontálna rovina nad letiskom a jeho okolím",
+        "vertikálna rovina nad letiskom a jeho okolím"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902112,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "815e2803-448b-4fca-beaa-5fbb4ce5ceb9",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo patrí do pohybovej plochy letiska (Pozor, niekedy je menej viac)",
+      "answer": "RWY + TWY + APN",
+      "wrongAnswers": [
+        "RWY + TWY + APN + RESA",
+        "RWY + TWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902113,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "6beae4df-8f12-4817-9bc0-b4652e784a6c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyvýšený heliport (napríklad na budove) musí mať FATO v minimálnom počte",
+      "answer": "1",
+      "wrongAnswers": [
+        "2",
+        "5"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902114,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "39a6fa6a-599e-4414-acd2-a53955ec659c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Zistenie, sumarizácia a vyhodnotenie jednotlivých druhov porúch letiskových plôch sa vykonáva:",
+      "answer": "Inventarizáciou stavu letiskových plôch a zariadení",
+      "wrongAnswers": [
+        "Inventúrou spevnených plôch a denného značenia letísk",
+        "Vyhodnotením opráv a rekonštrukcií plôch a zariadení s dôrazom na ich rozsah"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902115,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "10d0c6e8-c035-42e9-8d79-06c906a66ef0",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelné indikátory rolovacej dráhy na rýchle odbočenie by mali byť použité na dráhach určených na prevádzku za podmienok dráhovej dohľadnosti",
+      "answer": "menšej ako 350 m a/alebo tam, kde je vysoká hustota prevádzky",
+      "wrongAnswers": [
+        "menšej ako 450 m a/alebo tam, kde je vysoká hustota prevádzky",
+        "menšej ako 650 m a/alebo tam, kde je vysoká hustota prevádzky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902116,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "e48914b5-eab2-4992-a057-df32b8c1beaf",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Značenie odpútacej a dosadacej plochy TLOF",
+      "answer": "neprerušovaná biela čiara so šírkou najmenej 30 cm",
+      "wrongAnswers": [
+        "prerušovaná biela čiara so šírkou najmenej 30 cm",
+        "neprerušovaná a prerušovaná čiara žltej farby so šírkou najmenej 30 cm"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902117,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2bb7e131-5678-4b27-b745-1285319a819c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Postupy na vykonávanie údržby letísk sa týkajú:",
+      "answer": "spevnených a nespevnených plôch letiska, vizuálnych navigačných prostriedkov, zariadení letiska a odvodňovacích systémov letiska",
+      "wrongAnswers": [
+        "prevádzkovej techniky a technickej údržby kontrolných a monitorovacích systémov prevádzky letiska",
+        "budov a terminálov letísk, energetických zariadení a skladov letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902118,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "d6ca07b5-5f77-453c-ad5e-5b5b3f4dbad6",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Pri prevádzke letiskových vozidiel musí vodič plniť všetky príkazy, a to ...",
+      "answer": "na prevádzkovej ploche len na základe povolenia letiskovej riadiacej veže",
+      "wrongAnswers": [
+        "na prevádzkovej ploche, ak to vyžaduje kritická situácia, môže konať aj bez povolenia",
+        "na prevádzkovej ploche len na základe povolenia prevádzkovateľa letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902119,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7db9207d-3b70-4264-9ee1-058727f198f4",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Značenie dotykového pásma musí pozostávať z ...",
+      "answer": "dvojíc obdĺžnikových značiek, umiestnených súmerne s osou RWY",
+      "wrongAnswers": [
+        "dvojíc štvorcových značiek, umiestnených súmerne s osou RWY",
+        "trojíc obdĺžnikových značiek, umiestnených súmerne s osou RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902120,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8bfc9a1c-ff8a-4808-b419-d988b2af9ece",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Nadzemné svetelné návestidlá a ich nosné konštrukcie musia byť krehké, s výnimkou časti približovacieho svetelného systému, ktorý sa nachádza vo vzdialenosti väčšej ako 300 m pred prahom. V prípade ...",
+      "answer": "kde je nosná konštrukcia vyššia ako 12 m, vtedy sa musia požiadavky na krehkosť aplikovať na vrchných 12 m konštrukcie",
+      "wrongAnswers": [
+        "kde je nosná konštrukcia vyššia ako 10 m, vtedy sa musia požiadavky na krehkosť aplikovať na vrchných 10 m konštrukcie",
+        "kde je nosná konštrukcia vyššia ako 20 m, vtedy sa musia požiadavky na krehkosť aplikovať na vrchných 20 m konštrukcie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902121,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "96c51d42-2bb4-4ff5-9bb7-5d4762b0116c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Kde je umiestnený prah dráhy",
+      "answer": "Na začiatku VPD, ak prevádzkové podmienky nevyžadujú zvoliť inú polohu",
+      "wrongAnswers": [
+        "Na konci VPD, ak prevádzkové podmienky nevyžadujú zvoliť inú polohu",
+        "Po celej dĺžke VPD až po zónu RESA, ak prevádzkové podmienky nevyžadujú zvoliť inú polohu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902122,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f74981c3-eec7-4c80-949b-d08ff2d3a3a0",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo znamená skratka FATO",
+      "answer": "Plocha konečného priblíženia a vzletu",
+      "wrongAnswers": [
+        "Skratka pre vrtuľníkové stojisko",
+        "Predpolie heliportu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902123,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "87f2fc64-9bfd-4c8f-ac27-ce34223feb27",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Pre neprístrojovú RWY musia byť zriadené nasledujúce prekážkové roviny a plochy",
+      "answer": "vnútorná vodorovná rovina, kužeľová plocha, približovacia rovina, prechodové plochy",
+      "wrongAnswers": [
+        "vnútorné prechodové plochy a rovina nevydareného pristátia a priblíženia",
+        "rovina nevydareného priblíženia a prechodové plochy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902124,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "415eaf2c-e357-493e-b681-41a9975ce122",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelné návestidlá osového svetelného radu RWY musia vydávať stále svetlo premenlivej bielej farby od prahu ... (okrem prípadu, že je RWY kratšia ako 1800 m)",
+      "answer": "až do vzdialenosti 900 m od konca RWY, svetlo striedavo červenej a premenlivej bielej farby od 900 m do 300 m od konca RWY a svetlo červenej farby od 300 m ku koncu RWY",
+      "wrongAnswers": [
+        "až do vzdialenosti 500 m od konca RWY, svetlo striedavo červenej a premenlivej bielej farby od 500 m do 200 m od konca RWY a svetlo červenej farby od 200 m ku koncu RWY",
+        "až do vzdialenosti 1200 m od konca RWY, svetlo striedavo červenej a premenlivej bielej farby od 1200 m do 500 m od konca RWY a svetlo červenej farby od 500 m ku koncu RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902125,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "31b54cad-752b-453e-9cfb-d9689df08c8d",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vysvetlite pojem vyhlásenej dĺžky TODA",
+      "answer": "Použiteľná dĺžka vzletu",
+      "wrongAnswers": [
+        "Použiteľná dĺžka prerušeného vzletu",
+        "Použiteľná dĺžka pristátia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902126,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b4fd95fe-13cf-4170-9567-d0158fcc626a",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vysvetlite pojem vyhlásenej dĺžky LDA",
+      "answer": "Použiteľná dĺžka pristátia",
+      "wrongAnswers": [
+        "Použiteľná dĺžka prerušeného vzletu",
+        "Použiteľná dĺžka rozjazdu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902127,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "40b90050-db8d-4f7d-a73b-2c0f345a3961",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Je toto tvrdenie pravdivé?: Objekty, ktoré nepresahujú svojou výškou približovaciu rovinu, ale by nepriaznivo ovplyvňovali optimálne umiestnenie alebo výkon vizuálnych alebo nevizuálnych prostriedkov, nemusia byť odstránené",
+      "answer": "Toto tvrdenie nie je pravdivé",
+      "wrongAnswers": [
+        "Toto tvrdenie je pravdivé"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902128,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "e9ed138e-3821-4b17-a8f9-5d5b54077947",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Na čo je určená dojazdová dráha",
+      "answer": "na dojazd lietadla za koncom RWY",
+      "wrongAnswers": [
+        "na dojazd lietadla v prípade, že rolovacia dráha nespĺňa parametre pre daný typ lietadla",
+        "na vybehnutie lietadla v oblasti dotykovej zóny v prípade nepriaznivých poveternostných podmienok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902129,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "6d522bc7-8d70-4cbb-9d8d-4782e36bae4b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správne tvrdenie (radar riadenia pozemných pohybov)",
+      "answer": "Na letisku určenom na prevádzku za podmienok dráhovej dohľadnosti menšej ako 350 m by mal byť inštalovaný radar riadenia pozemných pohybov.",
+      "wrongAnswers": [
+        "Na letisku určenom na prevádzku za podmienok dráhovej dohľadnosti menšej ako 550 m by mal byť inštalovaný radar riadenia pozemných pohybov.",
+        "Na letisku určenom na prevádzku za podmienok dráhovej dohľadnosti menšej ako 450 m by mal byť inštalovaný radar riadenia pozemných pohybov."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902130,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c3a97950-6458-4d24-8344-d3b5253a27e2",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Štandardné systémy svetelných zostupových sústav na prevádzku vrtuľníkov musia pozostávať z",
+      "answer": "PAPI, APAPI a HAPI",
+      "wrongAnswers": [
+        "Jedine HAPI, ak spĺňa požiadavky uvedené v L14 II",
+        "ILS a MLS"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902131,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "865ac5d6-7bc0-449c-a96c-d7b935daeda7",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správne tvrdenie (biologická ochrana letiska)",
+      "answer": "Osoba poverená zodpovednosťou za biologickú ochranu letiska zodpovedá za materiálové, technické a finančné zabezpečenie biologickej ochrany letiska",
+      "wrongAnswers": [
+        "Koordinátor v oblasti biologickej ochrany letiska zodpovedá za materiálové, technické a finančné zabezpečenie biologickej ochrany letiska",
+        "Terénny pracovník v oblasti ochrany letiska zodpovedá za materiálové, technické a finančné zabezpečenie biologickej ochrany letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902132,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "4937d5e1-e1a7-41b2-9740-1bb2fdbf8c4f",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Povrch rolovacích dráh má byť konštruovaný za účelom",
+      "answer": "zabezpečenia dobrej charakteristiky trenia v prípade mokrej TWY",
+      "wrongAnswers": [
+        "rolovacia dráha nemusí mať konštruovanú vozovku v súlade s trením, nakoľko lietadlá na TWY nedosahujú vysoké rýchlosti",
+        "zníženia trenia v prípade mokrej vozovky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902133,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "43d59f75-aee6-4491-8acd-d36b454974bf",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "V prípade rovnobežných RWY musí byť poznávacie číslo každej RWY doplnené ďalej uvedeným písmenom, v poradí zľava doprava pri pohľade zo smeru priblíženia",
+      "answer": "Pre tri paralelné RWY: L C R",
+      "wrongAnswers": [
+        "Pre tri paralelné RWY: L M R",
+        "Pre tri paralelné RWY: L I R"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902134,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7d9f2b6f-7caa-4a07-9bc7-5e3dfbe718d8",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ktoré kódové značenie letiska je správne – Kódové značenie 3C",
+      "answer": "1200 ≤ 1800 m pre dĺžku dráhy vzletu, 24 ≤ 36 m pre rozpätie krídel, 6 ≤ 9 m pre rozchod hlavného podvozku",
+      "wrongAnswers": [
+        "800 ≤ 1200 m pre dĺžku dráhy vzletu, 52 ≤ 65 m pre rozpätie krídel, 9 ≤ 14 m pre rozchod hlavného podvozku",
+        "1800 a viac m pre dĺžku dráhy vzletu, 24 ≤ 36 m pre rozpätie krídel, 6 ≤ 9 m pre rozchod hlavného podvozku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902135,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9607abab-5aaa-42d1-a4c4-8eed64aa4862",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "TWY pre rýchle odbočenie má mať ideálny uhol",
+      "answer": "30°",
+      "wrongAnswers": [
+        "50°",
+        "65°"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902136,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c7c67c8c-f1a8-47fb-a014-3f7da4727dcc",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Aká má byť priemerná hodnota textúry vozovky RWY v milimetroch",
+      "answer": "1,0 mm",
+      "wrongAnswers": [
+        "3,0 mm",
+        "6,0 mm"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902137,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5151b999-e065-4270-957f-c6a70fe8da1c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Zadefinujte ornitologické pásma",
+      "answer": "Vnútorné a vonkajšie",
+      "wrongAnswers": [
+        "Vnútorné, vonkajšie a ornitologické pásmo mimo letiska",
+        "Ornitologické pásmo perimetra letiska a ornitologické pásmo mimo perimetra letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902138,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "168abc92-47af-45ea-ad74-b4928e41825b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Na križovatke dvoch (alebo viacerých) RWY musí byť vyznačená dôležitejšia RWY. Poradie dôležitosti RWY na zriadenie značenia RWY by malo byť nasledujúce:",
+      "answer": "1. RWY na presné priblíženie, 2. RWY na nie-presné priblíženie a 3. neprístrojová RWY",
+      "wrongAnswers": [
+        "1. neprístrojová RWY, 2. RWY na nie-presné priblíženie a 3. RWY na presné priblíženie",
+        "1. RWY na nie-presné priblíženie, 2. RWY na presné priblíženie a 3. neprístrojová RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902139,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "e4f46f28-32ba-480c-9f4a-a8bdc4c19744",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Prahové poznávacie svetelné návestidlá by mali vydávať záblesky",
+      "answer": "bielej farby s frekvenciou 60 až 120 zábleskov za minútu a musia byť viditeľné len zo smeru priblíženia k RWY",
+      "wrongAnswers": [
+        "žltej farby s frekvenciou 60 až 120 zábleskov za minútu a musia byť viditeľné len zo smeru priblíženia k RWY",
+        "červenej farby s frekvenciou 60 až 120 zábleskov za minútu a musia byť viditeľné len zo smeru priblíženia k RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902140,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "eb3eb41f-acb6-4ac9-91c5-bfa9a23ed85c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Aký zákon vieme definovať ako zákon o civilnom letectve",
+      "answer": "Zákon 143/1998 Z. z.",
+      "wrongAnswers": [
+        "Zákon č. 50/1976 Zb.",
+        "Zákon č. 71/1967 Zb."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902141,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2f9276d5-9ae3-44b8-9384-4d4651375aa7",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Na čo slúži vyčkávacia plocha",
+      "answer": "pri vysokej prevádzke ako vyčkávacie miesto v poradí pre vzlet",
+      "wrongAnswers": [
+        "v prípade únosu lietadla ako vyčkávacie miesto, ktoré je zriadené mimo budov letiska a mimo dráh (RWY a TWY)",
+        "na ošetrenie lietadiel v zimných mesiacoch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902142,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "da369fe2-6bb4-42e5-883b-4de7ca503f43",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Pri počte RWY sa má stanoviť taký počet RWY, aby prevádzková využiteľnosť letiska pre lietadlá nebola menšia ako",
+      "answer": "95 %",
+      "wrongAnswers": [
+        "99 %",
+        "85 %"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902143,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "42988d3f-c993-467a-a716-c7de4f7afdd1",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem letisko",
+      "answer": "Vymedzená plocha na zemi alebo na vode (vrátane budov, zariadení a vybavenia) určená buď úplne, alebo sčasti na odlety, prílety a pozemné pohyby lietadiel.",
+      "wrongAnswers": [
+        "Letisko alebo stanovená plocha na konštrukcii určená úplne alebo čiastočne na prílety, odlety a pozemné pohyby vrtuľníkov.",
+        "Vymedzená obdĺžniková plocha na pozemnom letisku upravená na pristávanie a vzlety lietadiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902144,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "06134b27-ba3f-4775-ae41-dbc40c647e6b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správnu odpoveď pre základnú definíciu letiska",
+      "answer": "Letisko je osobitne upravená inžiniersko-dopravná stavba zabezpečujúca leteckú prevádzku",
+      "wrongAnswers": [
+        "Letisko je miesto, kde dochádza k preprave tovaru, cestujúcich a batožín",
+        "Letisko je miesto mimo mesta určené na vzlety a pristátia lietadiel bez bližšie špecifikovaných úkonov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902145,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3a59b6e8-a75e-41bf-9e71-79c8a4259d46",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem RESA a načo je táto plocha určená",
+      "answer": "Runway End Safety Area – určená k zníženiu nebezpečia poškodenia lietadla v prípade jeho predčasného dosadnutia alebo vybehnutia za koniec VPD",
+      "wrongAnswers": [
+        "Runway End Step Area – plocha určená pre odstavenie lietadla v prípade poruchy",
+        "Runway Empty Safe Area – určená pre rýchle odbočenie lietadla pre zvýšenie priepustnosti RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902146,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "790112f7-0ca8-4fde-b51e-e0342650d6f2",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte, ktorý činiteľ mal podstatný vplyv na rozvoj letísk",
+      "answer": "Zavedenie dopravných lietadiel s prúdovými motormi",
+      "wrongAnswers": [
+        "Vývoj turbovrtuľových lietadiel",
+        "Vyššia kapacita lietadiel a väčší počet prepravených cestujúcich"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902147,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "4ac6b5d5-f44b-47b7-9e2d-75047a070033",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správnu odpoveď pre typy stojísk",
+      "answer": "Predkom do vnútra (Nose-in), pod uhlom predkom do vnútra, predkom von, pod uhlom predkom von, rovnobežne",
+      "wrongAnswers": [
+        "Predkom do vnútra (Nose-in), pod uhlom predkom do vnútra, predkom von pod uhlom, pod uhlom predkom von, rovnobežne a zvislo",
+        "Predkom do vonkajšej strany, pod uhlom predkom mimo terminálu, zvislo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902148,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b8cee649-311b-47ee-ae89-527ce529b41b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Poznávacia značka RWY",
+      "answer": "musí pozostávať z dvojmiestneho čísla, ktoré musí byť na rovnobežných RWY doplnené písmenom",
+      "wrongAnswers": [
+        "musí pozostávať z dvojmiestneho čísla, ktoré musí byť na všetkých dostupných RWY doplnené písmenom",
+        "musí pozostávať z trojmiestneho čísla, ktoré musí byť na rovnobežných RWY doplnené písmenom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902149,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "dc144a22-79f3-4d0c-ab91-e89842b1c071",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správnu odpoveď pre základné ochranné pásma letiska",
+      "answer": "Ochranným pásmom vzletového a približovacieho priestoru letiska, ochranným pásmom prechodových plôch letiska, ochranným pásmom vodorovnej prekážkovej roviny letiska, ochranným pásmom kužeľovej roviny letiska, ochranným pásmom jednotlivých sektorov leteckého pozemného zariadenia.",
+      "wrongAnswers": [
+        "Ochranné pásmo perimetra letiska a okolitých budov, stavieb a pohybových plôch, nebezpečných a klamlivých svetiel, vnútorné ornitologické pásmo a pásmo vzdušných vedení VVN a VN",
+        "Ochranné pásmo budov, parkovísk, dráh a iných územných celkov, areálu letiska, prevádzkových plôch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902150,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ac10ffac-843a-4e67-938b-a315c15e81eb",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Môže priečny sklon RWY presiahnuť 4 % pri akejkoľvek kategórii letiska",
+      "answer": "Nemôže presiahnuť 2 %",
+      "wrongAnswers": [
+        "Nie je určenie presného percenta priečneho sklonu",
+        "Môže, ak je dodržaný pozdĺžny sklon na predpísanej hodnote"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902151,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0fa57ac6-0b2c-45ea-80a1-4739c1d57203",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ukazovateľ smeru vetra – musí byť na každom letisku umiestnený tak, aby bol viditeľný z lietadiel za letu alebo na pohybovej ploche a ...",
+      "answer": "Musí byť vyrobený z látky a mať tvar komolého kužeľa, dĺžky najmenej 3,6 m s priemerom širšieho konca 0,9 m",
+      "wrongAnswers": [
+        "Musí byť vyrobený z látky a mať tvar komolého kužeľa, dĺžky najmenej 4,6 m s priemerom širšieho konca 1,2 m",
+        "Musí byť vyrobený z látky a mať tvar komolého kužeľa, dĺžky najmenej 4,6 m s priemerom širšieho konca 0,9 m"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902152,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f4cd2c9c-dbc7-4d82-8fa3-da4368bf0019",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Kto riadi na úrovni štátu letiská",
+      "answer": "Dopravný úrad, divízia civilného letectva",
+      "wrongAnswers": [
+        "Finančná správa SR",
+        "Dopravný úrad, divízia dráh a dopravy na dráhach"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902153,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3e3862fc-7357-45df-bf5e-c77e1512d1b1",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vysvetlite pojem vyhlásenej dĺžky TORA",
+      "answer": "Použiteľná dĺžka rozjazdu",
+      "wrongAnswers": [
+        "Použiteľná dĺžka prerušeného vzletu",
+        "Použiteľná dĺžka pristátia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902154,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "229d180e-12dd-45ac-a314-50502495a672",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo je to odbavovacia plocha",
+      "answer": "vymedzená plocha na pozemnom letisku určená k umiestneniu lietadiel pre nastupovanie a vystupovanie cestujúcich alebo nakládku a vykládku pošty a nákladu, pre ich plnenie PHM, odstavovanie alebo ošetrovanie",
+      "wrongAnswers": [
+        "Plocha určená iba na státie lietadiel",
+        "Plocha určená na státie lietadiel a pozemný pohyb lietadiel, kde sú ostatné úkony s cestujúcimi striktne zakázané"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902155,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "28bfd314-a299-438a-b576-72d5703115a7",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vzletová a pristávacia dráha na prevádzku pre prístrojové (presné) priblíženie je rozdelená do týchto kategórií",
+      "answer": "Nie presné priblíženie, presné priblíženie I. kategórie, presné priblíženie II. kategórie a presné priblíženie III. kategórie",
+      "wrongAnswers": [
+        "Presné priblíženie I, II a III kategórie",
+        "Neprístrojová a prístrojová dráha, prístrojová dráha pre II kategóriu a III kategóriu a prístrojová dráha pre IV a V kategóriu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902156,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3c9bf6f1-8899-4363-adfe-3e54e03ed887",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo si predstavujete pod pojmom helideck",
+      "answer": "heliport umiestnený na plávajúcej alebo pevnej ukotvenej konštrukcii na vode",
+      "wrongAnswers": [
+        "heliport umiestnený na vrchole budovy",
+        "heliport umiestnený na úrovni zeme v blízkosti RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902157,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c9155821-2ff8-4406-a54f-295d7369e9d7",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Charakteristiky trenia na vzletovej a pristávacej dráhe sa zisťujú:",
+      "answer": "meračom brzdných účinkov",
+      "wrongAnswers": [
+        "vizuálnou kontrolou povrchu RWY",
+        "meraním hĺbky textúry pieskovou metódou"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902158,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "6f54a8b7-1e84-4c5d-aa40-68f8cf6f2ee8",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem heliport",
+      "answer": "Letisko alebo stanovená plocha na konštrukcii určená úplne alebo čiastočne na prílety, odlety a pozemné pohyby vrtuľníkov",
+      "wrongAnswers": [
+        "Vymedzená plocha na zemi alebo na vode určená buď úplne, alebo sčasti na odlety, prílety a pozemné pohyby lietadiel",
+        "Vymedzená obdĺžniková plocha upravená na pristávanie vrtuľníkov s dĺžkou najmenej 1,5-násobku dĺžky vrtuľníka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902159,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9cec070f-e593-42a2-9ee6-4e341856f4dc",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem postranný pás vzletovej a pristávacej dráhy",
+      "answer": "plocha nadväzujúca na okraj spevneného povrchu, upravená tak, aby zaisťovala prechod medzi spevneným a priľahlým povrchom",
+      "wrongAnswers": [
+        "vymedzená plocha vrátane VPD a dojazdovej dráhy, určená k zníženiu nebezpečia poškodenia lietadla v prípade jeho výjazdu z RWY",
+        "plocha súmerná k predĺženej osi VPD, nadväzujúca na koniec vzletového a pristávacieho pásu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902160,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ad54e9b4-2ef6-4da5-8f75-c0b8ded7773c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Hlavnými hasiacimi látkami na letisku sú",
+      "answer": "pena spĺňajúca minimálnu úroveň účinnosti A alebo pena spĺňajúca minimálnu úroveň účinnosti B, alebo kombinácia týchto látok",
+      "wrongAnswers": [
+        "voda a oxid uhličitý (CO₂)",
+        "hasiaci prášok a halóny"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902161,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "461c2115-4680-4ba0-b7ca-16e9def4705b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Hlavné vizuálne prostriedky heliportov sú",
+      "answer": "ukazovateľ smeru vetra (veterný rukáv), identifikačná značka heliportu (písmeno H) a ďalšie značky heliportu",
+      "wrongAnswers": [
+        "PAPI a ILS",
+        "len svetelný maják heliportu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902162,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a88fb85d-a6a7-4318-b51f-8118a12b2744",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Je toto tvrdenie pravdivé: Súčasťou odbavovacej plochy sú aj stojiská lietadiel",
+      "answer": "Áno",
+      "wrongAnswers": [
+        "Nie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902163,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0b79e629-53ca-4ce0-8a9a-6b7120e9a05b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Jednoduchá približovacia svetelná sústava musí, kdekoľvek je to možné, pozostávať z radu svetelných návestidiel",
+      "answer": "umiestnených na predĺženej osi RWY siahajúcej do vzdialenosti najmenej 420 m pred prah RWY a radu svetelných návestidiel tvoriacich priečku dĺžky 18 m alebo 30 m vo vzdialenosti 300 m pred prahom RWY",
+      "wrongAnswers": [
+        "umiestnených na predĺženej osi RWY siahajúcej do vzdialenosti najmenej 520 m pred prah RWY a radu svetelných návestidiel tvoriacich priečku dĺžky 18 m alebo 30 m vo vzdialenosti 400 m pred prahom RWY",
+        "umiestnených na predĺženej osi RWY siahajúcej do vzdialenosti najmenej 320 m pred prah RWY a radu svetelných návestidiel tvoriacich priečku dĺžky 18 m alebo 30 m vo vzdialenosti 200 m pred prahom RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902164,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7d6319ae-7870-4b9b-b243-093eca094385",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Kde by malo byť zriadené predpolie",
+      "answer": "na konci použiteľnej dĺžky rozjazdu",
+      "wrongAnswers": [
+        "pred prahom RWY",
+        "na konci použiteľnej dĺžky pristátia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902165,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ac91d672-8b5a-4e12-adde-d5b408cf6b2d",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ktorý predpis upravuje právnu formu fungovania letísk na Slovensku",
+      "answer": "Predpis L14",
+      "wrongAnswers": [
+        "Predpis L2",
+        "Zákon č. 50/1976 Zb."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "⚠ Ответ не подтверждён разбором Moodle, сверь с лекцией.",
+      "createdAt": 1796336902166,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c3061331-9bd3-43ea-a131-1ba850c408c1",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Na letisku označenom kódovým písmenom D, E alebo F, kde nie je koniec VPD napojený na rolovaciu dráhu na otočenie do protismeru, musí byť zriadená plocha",
+      "answer": "na otáčanie umožňujúca lietadlám otočenie o 180°",
+      "wrongAnswers": [
+        "vyčkávacia plocha pred RWY",
+        "TWY pre rýchle odbočenie z RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902167,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "362fbd74-7873-475d-9097-b2540321ee6b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Definujte pojem rolovacia dráha (TWY)",
+      "answer": "Vymedzená dráha na rolovanie lietadiel na pozemnom letisku určená na spojenie jednej časti letiska s druhou",
+      "wrongAnswers": [
+        "Vymedzená plocha určená na státie lietadiel",
+        "Plocha určená na pristátie vrtuľníkov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902168,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "45aa7e39-b07b-4930-b3bb-1dd9be621a16",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ošetrovanie trávnatých letiskových plôch zahŕňa:",
+      "answer": "vyživovanie pôdy, prísev, hutnenie a úpravu výšky trávy",
+      "wrongAnswers": [
+        "zarovnávanie ich povrchu za účelom likvidácie drobných nerovností",
+        "sledovanie ich stavu a v prípade porúch označenie a ohlásenie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902169,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9bbad5ad-eed0-4bae-977c-3ee693bdf24e",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Odborný pracovník biologickej ochrany je povinný vykonávať ekologické a ornitologické prieskumy letiska",
+      "answer": "najmenej raz za 5 rokov",
+      "wrongAnswers": [
+        "najmenej raz za rok",
+        "najmenej raz za 10 rokov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902170,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8bdbac90-130c-4a18-aad9-242ee7cf3800",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Približovacia svetelná sústava II. a III. kategórie musí pozostávať z radu svetelných návestidiel na predĺženej osi RWY ...",
+      "answer": "siahajúceho do vzdialenosti 900 m od prahu RWY",
+      "wrongAnswers": [
+        "siahajúceho do vzdialenosti 420 m od prahu RWY",
+        "siahajúceho do vzdialenosti 600 m od prahu RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902171,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "028028a7-ac39-4d71-9f7f-059ea4d1a9cc",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Predpolie je definované nasledovne",
+      "answer": "Stanovená pravouhlá plocha na zemi alebo na vode pod dozorom príslušného orgánu, upravená ako vhodná plocha, nad ktorou môže lietadlo vykonať časť svojho počiatočného stúpania do stanovenej výšky",
+      "wrongAnswers": [
+        "Stanovená plocha za koncom RWY určená na zastavenie lietadla pri prerušenom vzlete",
+        "Plocha súmerná k predĺženej osi VPD určená k zníženiu nebezpečia poškodenia lietadla pri vybehnutí za koniec VPD"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902172,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "55d86497-1c4a-49d2-adc0-274433bdbaaa",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Priority údržby letiskových plôch v zimnom období",
+      "answer": "vzletová a pristávacia dráha",
+      "wrongAnswers": [
+        "odbavovacia plocha",
+        "parkoviská a prístupové cesty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902173,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "00d57f56-ec08-4c8a-8b50-4e55dc8614b3",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Platí pravidlo, že hodnota PCN má byť vyššia (alebo rovná) ako ACN",
+      "answer": "Áno",
+      "wrongAnswers": [
+        "Nie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902174,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "023cebf5-925c-4898-9347-6e0eee995861",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelná priečka PAPI musí byť konštruovaná a usporiadaná tak, aby pilot vykonávajúci priblíženie na približovacej rovine alebo blízko nej",
+      "answer": "videl dve svetelné návestidlá umiestnené najbližšie k RWY ako červené a dve svetelné návestidlá umiestnené najďalej od RWY ako biele",
+      "wrongAnswers": [
+        "videl jedno svetelné návestidlo umiestnené najbližšie k RWY ako červené a najďalej od RWY ako biele",
+        "videl tri svetelné návestidlá umiestnené najbližšie k RWY ako červené a jedno svetelné návestidlo umiestnené najďalej od RWY ako biele"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902175,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "eb4ef86c-eca3-4a37-a2d8-f013d2a8e69c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Svetelné návestidlá poznáme",
+      "answer": "nadzemné, zapustené vo vozovke, prekážkové",
+      "wrongAnswers": [
+        "červené, modré, zelené",
+        "elektrické, mechanické, hydraulické"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902176,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "210209dc-2110-4fa9-b69d-965f598d50f6",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Ukazovateľ smeru pristátia",
+      "answer": "musí mať tvar písmena T; farba kontrastná s pozadím, najlepšie biela alebo oranžová",
+      "wrongAnswers": [
+        "musí mať tvar komolého kužeľa z látky",
+        "musí mať tvar písmena L a byť vždy červený"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902177,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "841b0720-fa6a-44ef-a9db-36a3a6637426",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Úprava výšky trávy sa vykonáva",
+      "answer": "kosením alebo mulčovaním",
+      "wrongAnswers": [
+        "vypaľovaním",
+        "chemickými prostriedkami (herbicídmi)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902178,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "6acc8caa-7447-4627-8c21-3f28e3e79438",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Únosnosť TWY by mala byť",
+      "answer": "najmenej taká ako únosnosť RWY, pre ktorú TWY slúži",
+      "wrongAnswers": [
+        "polovičná oproti únosnosti RWY",
+        "nemusí sa určovať, lietadlá na TWY nedosahujú vysoké rýchlosti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902179,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5935068a-5e75-4f93-bb09-010b30fa265b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "V ktorej časti lietadla dochádza percentuálne najčastejšie ku stretu so zvieratami",
+      "answer": "motory",
+      "wrongAnswers": [
+        "podvozok",
+        "chvostové plochy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "⚠ Ответ не подтверждён разбором Moodle, сверь с лекцией.",
+      "createdAt": 1796336902180,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7f59f6f8-91bb-4ce7-bf02-13755ea2b20b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Základné rozdelenie leteckej dopravy",
+      "answer": "riadenie letovej prevádzky, letecké spoločnosti, letiskové spoločnosti",
+      "wrongAnswers": [
+        "poľnohospodárske družstvá, stavebné firmy, banky",
+        "mestské úrady, školy, nemocnice"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902181,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2a566837-32c1-45a3-8ebf-e032ffce76e8",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Zimná údržba letísk má za cieľ",
+      "answer": "zabezpečiť pravidelnosť a bezpečnosť leteckej prevádzky v zimnom období",
+      "wrongAnswers": [
+        "znížiť náklady na prevádzku letiska v zimnom období",
+        "zabezpečiť len prejazdnosť prístupových ciest k letisku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902182,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "92602c7b-0a47-497d-9b40-64f995afd9fd",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Pás RWY na presné priblíženie musí, ak je to možné, priečne siahať pri RWY kódového čísla 3 alebo 4 do vzdialenosti najmenej",
+      "answer": "150 m na každú stranu od osi RWY",
+      "wrongAnswers": [
+        "75 m na každú stranu od osi RWY",
+        "300 m na každú stranu od osi RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902183,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "75fbf0a8-aea1-4df1-a460-bdc66ce770d4",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Čo je SNOWTAM",
+      "answer": "NOTAM zvláštnej série, oznamujúci prítomnosť, odstránenie alebo pominutie nebezpečných podmienok spôsobených snehom, ľadom, kašovitým snehom alebo stojatou vodou na pohybovej ploche letiska",
+      "wrongAnswers": [
+        "pravidelná správa o počasí na letisku vydávaná každú hodinu",
+        "plán zimnej údržby letiska schválený Dopravným úradom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902184,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8e53161d-fbe7-416b-8b52-da020392aacc",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Maximálna dĺžka platnosti SNOWTAM je",
+      "answer": "24 hodín",
+      "wrongAnswers": [
+        "12 hodín",
+        "48 hodín"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902185,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "aaf677aa-1efb-4e6f-8784-cf9f6746e1d0",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Rolovacie dráhy na rolovanie vo vzduchu (Air Taxiway) sú určené",
+      "answer": "na umožnenie pohybu vrtuľníkov vo výške umožňujúcej využitie prízemného efektu a traťovými rýchlosťami menšími ako 37 km/h",
+      "wrongAnswers": [
+        "na pozemné rolovanie vrtuľníkov na kolesách",
+        "na prelet vrtuľníkov medzi heliportmi vo výške nad 150 m"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902186,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2b84ca23-727f-47f9-a5d0-89dc6f1dd23f",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Šírka TWY na rolovanie vo vzduchu musí byť minimálne",
+      "answer": "2-násobkom celkovej šírky najširšieho vrtuľníka, ktorý ju bude využívať",
+      "wrongAnswers": [
+        "1,5-násobkom celkovej šírky najširšieho vrtuľníka",
+        "3-násobkom celkovej šírky najširšieho vrtuľníka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902187,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ec164e20-efa6-4d57-a3d6-47a8558b77b3",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Základné prostriedky k zimnej údržbe letísk pozostávajú z:",
+      "answer": "snehových pluhov (radlíc), snehových fréz, zametačov, odfukovačov a aplikátorov chemických rozmrazovacích prostriedkov",
+      "wrongAnswers": [
+        "kropiacich vozidiel a mulčovačov",
+        "len posypových vozidiel s pieskom a soľou"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902188,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "1b93666e-17fc-4ff3-87e6-d11116411d47",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Poradie dôležitosti odpratávania snehu je:",
+      "answer": "1. VPD v používaní, 2. TWY súvisiace s VPD, 3. komunikácie pre záchrannú a hasičskú službu, 4. odbavovacia plocha, 5. vyčkávacie plochy",
+      "wrongAnswers": [
+        "1. odbavovacia plocha, 2. VPD v používaní, 3. TWY súvisiace s VPD, 4. vyčkávacie plochy, 5. komunikácie pre záchrannú a hasičskú službu",
+        "1. komunikácie pre záchrannú a hasičskú službu, 2. odbavovacia plocha, 3. VPD v používaní, 4. TWY, 5. parkoviská"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902189,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "35799054-3e6b-44d3-bdfd-3b70f5b965a5",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Identifikačná značka heliportu musí byť umiestnená",
+      "answer": "vo vnútri FATO, v jej strede alebo blízko stredu, a mať tvar písmena H bielej farby",
+      "wrongAnswers": [
+        "na TLOF a mať tvar písmena H žltej farby",
+        "mimo FATO a mať tvar plného kruhu bielej farby"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902190,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f2748a48-7902-43d4-903d-2f1be423d6ee",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Kosenie trávy na letisku sa vykonáva",
+      "answer": "keď tráva dosiahne výšku 40 až 50 cm, spravidla 2× ročne (koncom mája a augusta)",
+      "wrongAnswers": [
+        "každý týždeň počas celého vegetačného obdobia",
+        "keď tráva dosiahne výšku 15 cm, spravidla 6× ročne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902191,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "4db92418-16bc-4dfa-8f8d-0d89aa8c3eae",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Prevádzkovým cieľom záchrannej a hasičskej služby by malo byť dosiahnutie reakčného času neprevyšujúceho",
+      "answer": "dve minúty na ktorúkoľvek časť RWY a tri minúty na ktorúkoľvek časť pohybovej plochy v použití",
+      "wrongAnswers": [
+        "tri minúty na ktorúkoľvek časť RWY a päť minút na ktorúkoľvek časť pohybovej plochy",
+        "jednu minútu na ktorúkoľvek časť RWY a dve minúty na ktorúkoľvek časť pohybovej plochy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902192,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "13900616-f9e0-43f6-ba9a-7fe9ad75fe2c",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Štandardná svetelná zostupová sústava (pre letiská) musí zodpovedať jednému z nasledujúcich typov",
+      "answer": "T-VASIS a AT-VASIS alebo PAPI a APAPI",
+      "wrongAnswers": [
+        "ILS a MLS",
+        "HAPI alebo PAPI"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902193,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "93355733-c4c1-4fdd-8e49-0f5526486835",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Približovacia svetelná sústava na presné priblíženie I. kategórie musí pozostávať z radu svetelných návestidiel na predĺženej osi RWY siahajúcej, ak je to možné, až do vzdialenosti",
+      "answer": "900 m od prahu RWY, s priečkou dĺžky 30 m vo vzdialenosti 300 m od prahu",
+      "wrongAnswers": [
+        "420 m od prahu RWY, s priečkou dĺžky 18 m vo vzdialenosti 300 m od prahu",
+        "600 m od prahu RWY, s priečkou dĺžky 30 m vo vzdialenosti 150 m od prahu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902194,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f524f9ae-7b50-4ca4-95c9-c09b464bc24e",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Pri prevádzke letiskových vozidiel na odbavovacej ploche musí vodič konať",
+      "answer": "len na základe povolenia prevádzkovateľa letiska",
+      "wrongAnswers": [
+        "len na základe povolenia letiskovej riadiacej veže",
+        "bez povolenia, ak je vozidlo označené majákom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902195,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9e6c91df-51c8-4559-9324-52e12d0f7080",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Rolovacia dráha (Taxiway) zahŕňa tiež:",
+      "answer": "rolovaciu dráhu k stojisku lietadla, rolovaciu dráhu na odbavovacej ploche a rolovaciu dráhu na rýchle odbočenie",
+      "wrongAnswers": [
+        "rolovaciu dráhu k stojisku lietadla, vyčkávaciu plochu a dojazdovú dráhu",
+        "odbavovaciu plochu, predpolie a koncovú bezpečnostnú plochu (RESA)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902196,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "fd525698-7b28-474a-8342-0dc84fe8b52b",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Na čo slúži rolovacia dráha",
+      "answer": "na pohyb leteckej a zabezpečujúcej techniky, techniky údržby a kontroly letiskových plôch",
+      "wrongAnswers": [
+        "len na pristávanie a vzlety ľahkých lietadiel",
+        "na státie lietadiel počas nastupovania a vystupovania cestujúcich"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902197,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b44c9432-f838-4bd5-810c-eee9538a5404",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Odbavovacia plocha slúži pre",
+      "answer": "bezpečné, plynulé a rýchle odbavenie lietadiel",
+      "wrongAnswers": [
+        "vzlety a pristátia lietadiel pri vysokej prevádzke",
+        "dojazd lietadla za koncom RWY"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902198,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "10055e8d-9d01-4898-b6da-3bba3b2e52a1",
+      "groupId": "d59d5541-782e-4700-9830-971dd64517fe",
+      "question": "Vyberte správnu odpoveď pre základné časti letiska",
+      "answer": "Letová časť (Airside) a hospodársko-sociálna časť (Landside)",
+      "wrongAnswers": [
+        "Vzletová časť (Take-off side) a pristávacia časť (Landing side)",
+        "Prevádzková plocha a odbavovacia plocha"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902199,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "43cd3e7d-59d1-4b59-8774-0156751c0ef3",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi závislé znaky podniku nepatri",
+      "answer": "nadriadený orgán",
+      "wrongAnswers": [
+        "kombinacia výrobných faktorov",
+        "autonómia",
+        "ziskovosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902201,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "960184fe-d976-4fda-8991-fcfa16c70e93",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Na ovplyvňovanie celkovej úrovne a štruktúry produkcie a zamestnanosti používa vládne výdavky a dane:",
+      "answer": "fiškálna politika",
+      "wrongAnswers": [
+        "monetárna politika",
+        "zahranično-obchodná politika",
+        "cenovo-dôchodková politika"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902202,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0f034e71-2f4b-4c47-a6bc-454f8174ee9f",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi mimoekonomické ciele z hľadiska obsahu nepatria ciele:",
+      "answer": "identické",
+      "wrongAnswers": [
+        "ekologické",
+        "etické",
+        "sociálne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902203,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "10dc4303-da51-489f-a0a7-6593f6e509e5",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Krivka ponuky je:",
+      "answer": "vpravo nahor stupajúca",
+      "wrongAnswers": [
+        "vpravo nadol klesajúca",
+        "priamka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902204,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c181a461-145c-4933-9f4d-2e3993c9cd70",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi kapitálové spoločnosti, ktoré musia vložiť pri začatí podnikania základné imanie, patria:",
+      "answer": "akciová spoločnosť s ručením obmedzeným",
+      "wrongAnswers": [
+        "družstvá",
+        "komanditná spoločnosť a verejná obchodná spoločnosť",
+        "akciová spoločnosť a komanditná spoločnosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902205,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ece79d4e-e17b-4cca-ace3-60065767877d",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Peňažným ocenením výrobných faktorov vynaložených na výkony je definícia pre:",
+      "answer": "náklady",
+      "wrongAnswers": [
+        "výnosy",
+        "majetok",
+        "kapitál"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902206,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a0684f40-ade9-4052-ba97-6db7beee9922",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Priamka, ktorá pozostáva z množstva bodov, kde každý bod predstavuje rovnaké náklady vzniknuté rôznymi kombináciami práce a kapitálu sa nazýva:",
+      "answer": "izokosta",
+      "wrongAnswers": [
+        "izokvanta",
+        "krivka dopytu",
+        "krivka ponuky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902207,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "853fd9b3-983f-438f-ba65-92629f39bddb",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Vzťah produkčnej funkcie Q=f(K, L) vyjadruje:",
+      "answer": "závislosť medzi kombináciou inputov a maximálne dosiahnuteľným množstvom outputu",
+      "wrongAnswers": [
+        "závislosť medzi kombináciou outputov a maximálne dosiahnuteľným množstvom outputu",
+        "maximálny objem outputov",
+        "maximálny objem inputov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902208,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9889c459-8ae5-415e-9b23-d57f371df5c1",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Sústavná činnosť vykonávaná samostatne podnikateľom vo vlastnom mene a na vlastnú zodpovednosť za účelom dosiahnutia zisku je:",
+      "answer": "podnikanie",
+      "wrongAnswers": [
+        "ekonomika",
+        "podnik"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902209,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3cc33b75-1bb0-447c-89f0-1e40f4e8300d",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Základné imanie akciovej spoločnosti je:",
+      "answer": "25 000€",
+      "wrongAnswers": [
+        "35 000€",
+        "5000€",
+        "20000€"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902210,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f2e8b8fa-6ff5-4915-bec3-28ff49326933",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Krátke ekonomické cykly trvajú:",
+      "answer": "3-5 rokov",
+      "wrongAnswers": [
+        "do jedného roka",
+        "1-3 roky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902211,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b8f780e1-9f59-4121-aeab-f97fb8fa6bbd",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Štruktúru zdrojov, z ktorých bol zaobstaraný majetok podniku, nazývame:",
+      "answer": "kapitál",
+      "wrongAnswers": [
+        "vynosy",
+        "majetok",
+        "náklady"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902212,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f1e8cd79-ecc9-4a3a-9a8f-cefc0805f87c",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Rozhodnutia spotrebiteľov o kupovanom množstve tovarov v závislosti od jeho ceny tvoria:",
+      "answer": "dopyt",
+      "wrongAnswers": [
+        "majetok podniku",
+        "trh",
+        "izokostu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902213,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "467f02df-09e0-41f7-ae88-d4012d4e554a",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Ak zmena ceny vyvolá menšiu zmenu objemu dopytu a platí, že ED < 1, hovoríme o:",
+      "answer": "neelastickom dopyte",
+      "wrongAnswers": [
+        "jednotkovej elasticite dopytu",
+        "elastickom dopyte",
+        "dokonale elastickom dopyte"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902214,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7ad8361e-a3be-47bb-8c53-62364eaace46",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Do správnej réžie v kalkulačnom vzorci nákladov patria:",
+      "answer": "nákladové položky súvisiace s riadením podniku, závodu alebo iného útvaru – platy riadiacich pracovníkov",
+      "wrongAnswers": [
+        "spotreby surovín, základného materiálu, kooperovaných výrobkov, polotovarov",
+        "náklady, ktoré sa nezahťňajú do predchádzajúcich priamych nákladov",
+        "nákladové položky súvisiace s riadením a obsluhou výroby"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902215,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0fc04d58-2120-43c7-9a15-8002f4a67ade",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi vonkajšie faktory konkurencie schopnosti NEPATRÍ:",
+      "answer": "podpora štátnych orgánov",
+      "wrongAnswers": [
+        "vyjednávacia sila dodávateľov",
+        "kvalifikácia pracovníkov",
+        "trhy produktov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902216,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "29ab061c-a247-44f5-9b3b-910dc5e9f217",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Pokiaľ ceny rastú dvojcifernou alebo trojcifernou mierou hovoríme o inflácii:",
+      "answer": "hyperinflacii",
+      "wrongAnswers": [
+        "miernej",
+        "cválajúcej"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902217,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8b16ace4-694f-42da-bd37-2ddaed490e90",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Miesto, kde sa realizuje výmena tovarov ako špecifického ekonomického vzťahu medzi predávajúcim a kupujúcim nazývame:",
+      "answer": "trh",
+      "wrongAnswers": [
+        "konkurencia",
+        "letisko",
+        "podnik"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902218,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "d534bc8a-a3f1-4015-b8c1-0e326d21c64c",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi krátkodobý majetok nepatria:",
+      "answer": "dlhodobý hmotný majetok",
+      "wrongAnswers": [
+        "zásoby",
+        "krátkodobý finančný majetok",
+        "krátkodobé pohľadávky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902219,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7c6d0a54-2af5-4600-8123-04e372e0b2ef",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Peniaze emitované bankou na základe krytia zlatom a vymeniteľné za zlato, alebo emitované na základe krytia obchodnými zmenkami nazývame:",
+      "answer": "bankovky",
+      "wrongAnswers": [
+        "tovarové peniaze",
+        "štátovky",
+        "obeživo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902220,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "afa4d0c9-ea72-4434-8632-4f7256a08054",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi základné definície ekonómii NEPATRÍ:",
+      "answer": "cieľavedomá praktická hospodárska činnosť, ktorej cieľom je výroba, rozdeľovanie, výmena a spotreba statkov",
+      "wrongAnswers": [
+        "veda, ktorá skúma, analyzuje a opisuje spôsob, ako ľudia používajú vzácne obmedzené zdroje",
+        "najmladšia veda súčasnosti",
+        "spoločenská veda, ktorá skúma hospodárske aspekty života spoločnosti, motívy a spôsoby rozhodovania jednotlivcov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902221,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b162bfa8-aeaa-416e-a8f0-1b7c4d86dd4e",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Podľa charakteru výsledku členíme podniky na:",
+      "answer": "podniky výrobné a podniky služieb",
+      "wrongAnswers": [
+        "primárny, sekundárny, terciálny a kvartálny sektor",
+        "priemysel a terciálny sektor",
+        "predmetovo a technologicky špecializované podniky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902222,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "12070a03-d078-48d3-89b8-8c937fded3f0",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "K spojeniu výrobných faktorov a k ich premene ako vstupov na rôžne druhy výstupov, t.j. výrobkov a služieb, dochádza v rámci:",
+      "answer": "transformičneho procesu",
+      "wrongAnswers": [
+        "predaja",
+        "životného cyklu podnik",
+        "obstarovania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902223,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2647719a-6063-4d5a-8cd8-184c2148ee09",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi metódy výpočtu HDP nepatrí:",
+      "answer": "fiškalna metoda",
+      "wrongAnswers": [
+        "dôchodková – príjmová metóda",
+        "výrobná metóda",
+        "produktová — výdavková metóda"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902224,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7ebad874-a567-4c2e-a39a-0ef1f3fb7b81",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi orgány akciovej spoločnosti nepatrí:",
+      "answer": "konatiela",
+      "wrongAnswers": [
+        "valné zhromaždenie",
+        "predstavenstvo",
+        "dozorná rada"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902226,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "39cbef5a-f29a-473a-8877-f2649ae6d555",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "So zmenami v úrokovej miere sa vyznačujú ekonomické cykly:",
+      "answer": "stredne",
+      "wrongAnswers": [
+        "dlhe",
+        "kratke"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902227,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a90b5254-89c1-421b-a7c0-d93d94340818",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi orgány družstva nepatrí:",
+      "answer": "kontrolna komisia",
+      "wrongAnswers": [
+        "valné zhromaždenie",
+        "členská schôdza",
+        "predstavenstvo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902228,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "30de36cf-ae90-421d-b30f-9b392ee83f14",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi predstaviteľov smeru známeho ako Klasická ekonómia NEPATRÍ:",
+      "answer": "Francois Quesnay",
+      "wrongAnswers": [
+        "Wiliam Petty",
+        "David Ricardo",
+        "Adam Smith"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902229,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "db84ca29-ef7e-4791-83b0-f43beef5a2e5",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "V rámci klasifikácie podnikov podľa právnej formy medzi osobitné formy podnikania patrí:",
+      "answer": "družstvo",
+      "wrongAnswers": [
+        "komanditná spoločnosť",
+        "akciová spoločnosť",
+        "živnosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902230,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b8d940c5-ce75-4b6d-8cb6-f03954cad851",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Náklady, ktorých úhrnná výška za podnik sa pri meniacom sa objeme výkonov buď vôbec nemení, nazývame:",
+      "answer": "fixne",
+      "wrongAnswers": [
+        "progresívne",
+        "variabilné",
+        "degresívne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902231,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "cb3ae143-76bd-4b5d-911f-098059a31fb2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi základné veličiny, ktorými posudzujeme makroekonomickú činnosť, nepatrí:",
+      "answer": "dovoz",
+      "wrongAnswers": [
+        "celková produkcia",
+        "zamestnanosť",
+        "inflácia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902232,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "034b755d-c6a9-4b9a-9c2f-d774bdd377d2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Hodnotu výstupu vyjadruje a meria v danom časovom období v stálych cenách základného roka makroekonomický ukazovateľ nazývany:",
+      "answer": "reálny HDP",
+      "wrongAnswers": [
+        "nominálny HDP",
+        "inflacia",
+        "osobný dôchodok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902233,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b2e9d35b-0552-44b5-b9ff-547dab1e04d7",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Nezamestnanosť, ktorá vzniká ako dôsledok neustáleho pohybu ľudí medzi pracovnými miestami, oblasťami alebo rôznymi etapami životného cyklu, sa nazýva:",
+      "answer": "frikčna",
+      "wrongAnswers": [
+        "cyklicka",
+        "štruktúrna"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902234,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8e6e2ef6-457d-43f2-8b56-a014a1c7e78b",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Nominálny časový fond vypočítame:",
+      "answer": "ako súčin kalendárneho počtu dní v roku a 24 hodín",
+      "wrongAnswers": [
+        "z využiteľného časového fondu odpočítaním plánovaných prestojov.",
+        "z nominálneho časového fondu odpočítaním plánovaných prestojov.",
+        "z kalendárneho časového fondu odpočítaním nepracovných dní"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902235,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "071a1fe2-a2eb-4ec5-99cd-038baeaabd0b",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Krivka dopytu, ktorá ukazuje za akú cenu sú spotrebitelia ochotní kúpiť určité množstvo určitého tovaru:",
+      "answer": "je klesajúca",
+      "wrongAnswers": [
+        "je stúpajúca",
+        "má tvar Gaussovej krivky",
+        "je priamka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902236,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a5f5ec3c-a2c7-44bf-b515-3a827f16cd00",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi formy nedokonalej konkurencie NEPATRÍ:",
+      "answer": "dokonala konkurencia",
+      "wrongAnswers": [
+        "oligopol",
+        "monopolistická konkurencia",
+        "monopol"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902237,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "fd12812a-d0b5-47b2-b91c-84ac3968a6d2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Podľa charakteru produktu členíme leteckých dopravcov na:",
+      "answer": "klasických a nízkonákladových",
+      "wrongAnswers": [
+        "pravidelných a nepravidelných",
+        "osobných a tovarových",
+        "medzinárodných a vnútroštátnych"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902238,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5cf85176-4b57-4296-9c0a-03ceb4a08f65",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Vzťah produkčnej funkcie Q=f(K,L) vyjadruje:",
+      "answer": "závislosť medzi kombináciou inputov a maximálne dosiahnuteľným množstvom outputu",
+      "wrongAnswers": [
+        "Závislosť medzi kombináciou outputov a maximálne dosiahnuteľným množstvom outputu",
+        "Maximálny objem outputov",
+        "Maximálny objem inputov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902239,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "da318410-582f-43da-b25a-4e6996abff89",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Efektívne zabezpečenie predpokladaného priebehu hlavných, pomocných a obslužných výrobných a nevýrobných procesov surovinami, materiálom a výrobkami je v rámci transformačného procesu základnou funkciou fázy:",
+      "answer": "nákupu",
+      "wrongAnswers": [
+        "predaja",
+        "výroby",
+        "finančnej sféry"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902240,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "38621aaf-6a7f-4df7-9499-9f1337e4d0f6",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Základným ukazovateľom úrovne produkcie krajiny je:",
+      "answer": "hrubý domáci produkt",
+      "wrongAnswers": [
+        "inflácia",
+        "osobný dôchodok",
+        "nezamestnanosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902241,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f897215c-a859-4677-ae43-35e9394498e2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Z hľadiska primárnosti výrobného faktora členíme podniky na:",
+      "answer": "pracovne, kapitálovo a materiálovo náročné podniky",
+      "wrongAnswers": [
+        "výrobné podniky a podniky služieb",
+        "podniky s hromadnou, sériovou a kusovou výrobou",
+        "pracovne a technologicky náročné podniky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902242,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ea3b80c4-8012-4ce8-964a-2dbd24b01d0c",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Postupným pridávaním premenlivého množstva dodatočných jednotiek výrobného zdroja k fixnému množstvu iného výrobného zdroja, veľkosť dodatočného výstupu klesá je definícia pre:",
+      "answer": "zákon klesajúcich výnosov",
+      "wrongAnswers": [
+        "ekonomickú triádu",
+        "zákon rastúcich relatívnych nákladov",
+        "Zákon vzácnosti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902243,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "865dec1a-d2f8-40ab-a060-9bad60f1911d",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Vzostupné a zostupné pohyby reálneho hrubého domáceho produktu, zamestnanosti, cien a úrokových sadzieb v časovom vývoji vytvárajú:",
+      "answer": "ekonomické cykly",
+      "wrongAnswers": [
+        "ekonómiu",
+        "ponuku",
+        "infláciu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902244,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "fa9d7b75-2225-4085-b526-26986f05ca07",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Makroekonomický jav, ktorý sa prejavuje dlhodobým rastom cenovej hladiny tovarov a služieb a znižovaním kúpnej sily peňažných jednotiek, nazývame:",
+      "answer": "inflácia",
+      "wrongAnswers": [
+        "ekonomický cyklus",
+        "nezamestnanosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902245,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a24b6d9e-cfcd-4dd4-a9c9-a4ab240df2b7",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Krátke ekonomické cykly nazývame:",
+      "answer": "Kitchinove",
+      "wrongAnswers": [
+        "Kondratievove",
+        "Juglarove"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902246,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "88be8dc0-0cd7-45b7-bd89-567af500e19e",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Variabilné náklady, ktorým so vzrastajúcim objemom produkcie rastie úhrnná výška nákladov, ale pomalšie ako objem, nazývame:",
+      "answer": "degresívne",
+      "wrongAnswers": [
+        "progresívne",
+        "regresívne",
+        "proporcionálne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902247,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b695d137-e568-47e1-8c17-1aae6af50cf4",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Prostriedky, ktoré podnik obstaráva, používa a s ktorými vo vlastnom záujme hospodári, nazývame:",
+      "answer": "majetok",
+      "wrongAnswers": [
+        "výnosy",
+        "kapitál",
+        "náklady"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902248,
+      "updatedAt": 1796336902093
     }
   ]
 }
