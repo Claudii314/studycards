@@ -137,7 +137,19 @@ App.backup = function() {
     if (!o || typeof o !== "object") return null;
     const out = {};
     if (o.hideNumbers === true) out.hideNumbers = true;
-    if (Number.isInteger(o.randomQuiz) && o.randomQuiz >= 5 && o.randomQuiz <= 200) out.randomQuiz = o.randomQuiz;
+    const isStr = v => typeof v === "string" && normalizeText(v) !== "";
+    const okSize = n => Number.isInteger(n) && n >= 5 && n <= 200;
+    if (okSize(o.randomQuiz)) out.randomQuiz = o.randomQuiz; else if (Array.isArray(o.randomQuiz)) {
+      const sizes = Array.from(new Set(o.randomQuiz.filter(okSize))).sort((a, b) => a - b);
+      if (sizes.length) out.randomQuiz = sizes;
+    }
+    if (Array.isArray(o.sections)) {
+      const sections = o.sections.filter(x => x && isStr(x.name) && Array.isArray(x.groups)).map(x => ({
+        name: normalizeText(x.name),
+        groups: x.groups.filter(isStr)
+      })).filter(x => x.groups.length);
+      if (sections.length) out.sections = sections;
+    }
     return Object.keys(out).length ? out : null;
   }
   function readFile(file) {

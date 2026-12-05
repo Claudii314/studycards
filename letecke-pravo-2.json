@@ -1,0 +1,1649 @@
+{
+  "format": "studycards-subject",
+  "version": 1,
+  "publishedAt": "2026-12-05T20:07:46.513Z",
+  "subjects": [
+    {
+      "id": "0b402e99-9b8e-4177-aace-8480d07d62bd",
+      "name": "Letecké právo – 2. časť",
+      "createdAt": 1792352991875,
+      "updatedAt": 1792352991875,
+      "options": {
+        "hideNumbers": true,
+        "randomQuiz": 20
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "subjectId": "0b402e99-9b8e-4177-aace-8480d07d62bd",
+      "name": "Blok 5 – Orgány a služby civilného letectva (5.1–5.25)",
+      "createdAt": 1792500000217,
+      "updatedAt": 1792500000217
+    },
+    {
+      "id": "848812b2-7f67-4a40-85de-c3f243847947",
+      "subjectId": "0b402e99-9b8e-4177-aace-8480d07d62bd",
+      "name": "Blok 6 – Letecká legislatíva SR (6.1–6.25)",
+      "createdAt": 1792500000342,
+      "updatedAt": 1792500000342
+    },
+    {
+      "id": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "subjectId": "0b402e99-9b8e-4177-aace-8480d07d62bd",
+      "name": "Blok 7 – Vojenský predpis Let-1-1 (7.1–7.25)",
+      "createdAt": 1794927063422,
+      "updatedAt": 1794927063422
+    },
+    {
+      "id": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "subjectId": "0b402e99-9b8e-4177-aace-8480d07d62bd",
+      "name": "Blok 8 – Bezpečnosť, trestné právo a kriminológia (8.1–8.25)",
+      "createdAt": 1795304411556,
+      "updatedAt": 1795304411556
+    }
+  ],
+  "cards": [
+    {
+      "id": "87e803a7-5154-42b3-8daa-ae1a59c0a630",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.1 Ktorá inštitúcia je podľa zákona č. 575/2001 Z. z. ústredným orgánom štátnej správy pre civilné letectvo v SR?",
+      "answer": "Ministerstvo dopravy SR",
+      "wrongAnswers": [
+        "Dopravný úrad",
+        "Ministerstvo obrany SR",
+        "Úrad vlády SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000219,
+      "updatedAt": 1792500000219
+    },
+    {
+      "id": "e0d4e169-c49a-4863-8586-0f869f04f366",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.2 Aká je hlavná úloha Leteckého a námorného vyšetrovacieho útvaru (LNVÚ)?",
+      "answer": "Bezpečnostné vyšetrovanie príčin leteckých nehôd a incidentov",
+      "wrongAnswers": [
+        "Udeľovanie preukazov spôsobilosti pilotom",
+        "Trestné stíhanie vinníkov leteckých nehôd",
+        "Certifikácia letísk a leteckých dopravcov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000220,
+      "updatedAt": 1792500000220
+    },
+    {
+      "id": "6894ca42-292b-406c-a502-aa73befafad7",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.3 Čo je cieľom vyšetrovania nehôd vykonávaného LNVÚ?",
+      "answer": "Prevencia vzniku nehôd bez určovania vinníkov",
+      "wrongAnswers": [
+        "Určenie vinníka a výšky pokuty",
+        "Príprava podkladov pre súdne konanie",
+        "Odobratie preukazu spôsobilosti pilotovi"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000221,
+      "updatedAt": 1792500000221
+    },
+    {
+      "id": "6f305453-4e10-4d6b-a3a3-44bcb2e2db96",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.4 Aký softvér vytvorený Európskou komisiou sa používa na uchovávanie informácií o udalostiach v letectve?",
+      "answer": "ECCAIRS",
+      "wrongAnswers": [
+        "EUROCAT",
+        "ARTAS",
+        "AFTN"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000222,
+      "updatedAt": 1792500000222
+    },
+    {
+      "id": "6b7ad78a-08b1-4d74-ab53-504392b3c01f",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.5 Kedy bol zriadený Dopravný úrad?",
+      "answer": "1. januára 2014",
+      "wrongAnswers": [
+        "1. januára 2008",
+        "1. januára 2012",
+        "1. júla 2016"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000223,
+      "updatedAt": 1792500000223
+    },
+    {
+      "id": "ad108590-d02f-4347-91f0-47f0b44060d1",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.6 Ktorý z nasledujúcich úradov nie je právnym predchodcom Dopravného úradu?",
+      "answer": "Letové prevádzkové služby SR",
+      "wrongAnswers": [
+        "Letecký úrad SR",
+        "Štátna plavebná správa",
+        "Úrad pre reguláciu železničnej dopravy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000224,
+      "updatedAt": 1792500000224
+    },
+    {
+      "id": "f5e89397-1908-45b5-b0ca-c95ab1ff7e5b",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.7 Ktorá sekcia Dopravného úradu zabezpečuje vedenie registra lietadiel?",
+      "answer": "Sekcia letovej prevádzky",
+      "wrongAnswers": [
+        "Sekcia navigačných služieb a letísk",
+        "Sekcia vodnej dopravy",
+        "Sekcia ekonomiky a správy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000225,
+      "updatedAt": 1792500000225
+    },
+    {
+      "id": "366aacd1-9d0d-4f5c-bbcd-bcb60c11d6b5",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.8 Ktorý orgán rozhoduje o rozklade proti rozhodnutiu Dopravného úradu?",
+      "answer": "Predseda Dopravného úradu",
+      "wrongAnswers": [
+        "Minister dopravy SR",
+        "Najvyšší súd SR",
+        "Generálna prokuratúra SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000226,
+      "updatedAt": 1792500000226
+    },
+    {
+      "id": "bfe48852-ef3f-41bd-8636-a99e96ca5e88",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.9 V akej lehote možno podať rozklad proti rozhodnutiu Dopravného úradu?",
+      "answer": "Do 15 dní odo dňa oznámenia rozhodnutia",
+      "wrongAnswers": [
+        "Do 8 dní odo dňa oznámenia rozhodnutia",
+        "Do 30 dní odo dňa oznámenia rozhodnutia",
+        "Do 60 dní odo dňa oznámenia rozhodnutia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000227,
+      "updatedAt": 1792500000227
+    },
+    {
+      "id": "eb7824d6-84e1-4dc5-b107-752d4e1f9e22",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.10 Čo je hlavným poslaním Dopravného úradu?",
+      "answer": "Vykonávanie štátneho odborného dozoru a kontrol v doprave",
+      "wrongAnswers": [
+        "Prevádzkovanie letísk v SR",
+        "Poskytovanie letových prevádzkových služieb",
+        "Výroba a údržba lietadiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000228,
+      "updatedAt": 1792500000228
+    },
+    {
+      "id": "de2e4655-5224-4170-ad3b-5fe267e7d4c3",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.11 Ktorá sekcia Dopravného úradu vyhlasuje a ruší ochranné pásma letísk?",
+      "answer": "Sekcia navigačných služieb a letísk",
+      "wrongAnswers": [
+        "Sekcia letovej prevádzky",
+        "Sekcia vodnej dopravy",
+        "Sekcia ekonomiky a správy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000229,
+      "updatedAt": 1792500000229
+    },
+    {
+      "id": "fdd382b8-1316-4386-9cc6-1f596fd6e69f",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.12 Kedy sa Slovenská republika stala členom organizácií ICAO a ECAC?",
+      "answer": "V roku 1993",
+      "wrongAnswers": [
+        "V roku 1991",
+        "V roku 1995",
+        "V roku 2004"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000230,
+      "updatedAt": 1792500000230
+    },
+    {
+      "id": "ca6acb8a-97dc-4364-8b36-cc33fbcaf22d",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.13 Ktorý systém na poskytovanie letových prevádzkových služieb bol uvedený do prevádzky v októbri 1999?",
+      "answer": "EUROCAT E2000",
+      "wrongAnswers": [
+        "ARTAS",
+        "MAESTRO",
+        "COFLIGHT"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000231,
+      "updatedAt": 1792500000231
+    },
+    {
+      "id": "edf94971-1c1b-4ec9-bf7d-262a0d18243a",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.14 Akú právnu formu majú Letové prevádzkové služby Slovenskej republiky?",
+      "answer": "Štátny podnik",
+      "wrongAnswers": [
+        "Akciová spoločnosť",
+        "Rozpočtová organizácia",
+        "Spoločnosť s ručením obmedzeným"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000232,
+      "updatedAt": 1792500000232
+    },
+    {
+      "id": "b892c2a5-3390-4b97-959e-4cfd3c39e3d5",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.15 Čo je najvyššou prioritou LPS SR, š. p. podľa ich „Politiky bezpečnosti“?",
+      "answer": "Zaistenie bezpečnosti leteckej prevádzky",
+      "wrongAnswers": [
+        "Maximalizácia zisku podniku",
+        "Zníženie poplatkov za navigačné služby",
+        "Rozšírenie kapacity letísk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000233,
+      "updatedAt": 1792500000233
+    },
+    {
+      "id": "abe41248-0f6d-4cf6-80c5-a1e8a6fd0f17",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.16 Členom ktorého funkčného bloku vzdušného priestoru (FAB) je Slovenská republika?",
+      "answer": "FAB CE",
+      "wrongAnswers": [
+        "FABEC",
+        "Baltic FAB",
+        "Danube FAB"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000234,
+      "updatedAt": 1792500000234
+    },
+    {
+      "id": "d36542d2-f6fe-42f5-b679-0ae42e800482",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.17 Ktoré stanovište poskytuje službu riadenia letovej prevádzky v riadenej oblasti (CTA) Bratislava?",
+      "answer": "ACC (Oblastné stredisko riadenia)",
+      "wrongAnswers": [
+        "APP (Približovacie stanovište riadenia)",
+        "TWR (Letisková riadiaca veža)",
+        "FIC (Letové informačné stredisko)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000235,
+      "updatedAt": 1792500000235
+    },
+    {
+      "id": "8fd67b1a-ed0a-44ff-a592-5769bfc159b7",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.18 Ktoré letiská v SR majú zriadené samostatné približovacie stanovište riadenia (APP)?",
+      "answer": "Bratislava a Košice",
+      "wrongAnswers": [
+        "Bratislava a Poprad",
+        "Košice a Žilina",
+        "Len Bratislava"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000236,
+      "updatedAt": 1792500000236
+    },
+    {
+      "id": "44bd2f10-fd7c-47dc-b482-5229687a021d",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.19 Aká je úloha centrálnej ohlasovne letových prevádzkových služieb (CARO)?",
+      "answer": "Prijímanie letových plánov",
+      "wrongAnswers": [
+        "Riadenie letovej prevádzky na letisku",
+        "Vydávanie leteckej informačnej príručky",
+        "Koordinácia pátrania a záchrany"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000237,
+      "updatedAt": 1792500000237
+    },
+    {
+      "id": "2606137d-bedf-4055-aad3-e7c77c5b8cc2",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.20 Ako sa nazýva hlavná komunikačná sieť pre letecké telekomunikačné služby v SR?",
+      "answer": "SACON",
+      "wrongAnswers": [
+        "PENS",
+        "SITA",
+        "GOVNET"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000238,
+      "updatedAt": 1792500000238
+    },
+    {
+      "id": "f241337b-77e8-4e7c-8922-dea9a5777093",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.21 Čo obsahuje skratka AIP, ktorú vydáva Letecká informačná služba?",
+      "answer": "Leteckú informačnú príručku",
+      "wrongAnswers": [
+        "Letecký informačný obežník",
+        "Doplnok k leteckej informačnej príručke",
+        "Pravidlá lietania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000239,
+      "updatedAt": 1792500000239
+    },
+    {
+      "id": "f3f615ea-58c1-4ee7-be62-2862406d5564",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.22 Ktorý orgán je zodpovedný za vytvorenie systému pátrania po lietadlách a záchrany životov v SR?",
+      "answer": "Ministerstvo dopravy SR",
+      "wrongAnswers": [
+        "Ministerstvo obrany SR",
+        "Ministerstvo vnútra SR",
+        "Dopravný úrad"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000240,
+      "updatedAt": 1792500000240
+    },
+    {
+      "id": "e1f4a03e-2825-4737-ae70-c0061c7a7984",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.23 Kde sídli Záchranné koordinačné stredisko (RCC)?",
+      "answer": "V Bratislave",
+      "wrongAnswers": [
+        "V Košiciach",
+        "V Banskej Bystrici",
+        "V Žiline"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000241,
+      "updatedAt": 1792500000241
+    },
+    {
+      "id": "82edf9c5-e057-478e-9ca7-be52c5086082",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.24 Na ktorej tiesňovej frekvencii RCC nepretržite monitoruje vysielanie?",
+      "answer": "121,5 MHz",
+      "wrongAnswers": [
+        "118,0 MHz",
+        "127,1 MHz",
+        "135,0 MHz"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000242,
+      "updatedAt": 1792500000242
+    },
+    {
+      "id": "182e5e5f-3b99-4d9a-9665-a640d960292e",
+      "groupId": "ef01db53-f4df-417d-ab31-98dd574141f7",
+      "question": "5.25 Čo je hlavným produktom Leteckej informačnej služby určeným na rýchle oznámenie dočasných zmien alebo nebezpečenstiev?",
+      "answer": "NOTAM",
+      "wrongAnswers": [
+        "AIC",
+        "AIP AMDT",
+        "METAR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000243,
+      "updatedAt": 1792500000243
+    },
+    {
+      "id": "cc8fd07c-6a5f-4550-93a8-d4ef320b84b7",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.1 Ako sa v Slovenskej republike v základe delí letecká legislatíva?",
+      "answer": "Na legislatívu vojenského letectva a civilného letectva",
+      "wrongAnswers": [
+        "Na leteckú a kozmickú legislatívu",
+        "Na verejnú a súkromnú leteckú legislatívu",
+        "Na legislatívu dopravcov a letísk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000244,
+      "updatedAt": 1792500000244
+    },
+    {
+      "id": "f73578e2-85a5-4f57-a9d7-083b238f477c",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.2 Z koľkých skupín pozostáva legislatíva civilného letectva v SR?",
+      "answer": "Z troch",
+      "wrongAnswers": [
+        "Z dvoch",
+        "Zo štyroch",
+        "Z piatich"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000245,
+      "updatedAt": 1792500000245
+    },
+    {
+      "id": "c28af674-cbba-4ba9-b06b-817405968a8c",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.3 Čo tvoria medzinárodné legislatívne normy vydávané formou SARP?",
+      "answer": "Základ pre unifikáciu postupov v civilnej doprave na globálnej úrovni",
+      "wrongAnswers": [
+        "Priamo záväzné zákony pre všetky štáty bez výnimky",
+        "Interné predpisy leteckých spoločností",
+        "Národné predpisy Slovenskej republiky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000246,
+      "updatedAt": 1792500000246
+    },
+    {
+      "id": "a92a8647-f650-4c2a-b06b-799083198ef7",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.4 Aká je hlavná vlastnosť nariadení vydaných orgánmi Európskej únie?",
+      "answer": "Sú priamo uplatniteľné vo všetkých členských štátoch bez potreby ratifikácie",
+      "wrongAnswers": [
+        "Vyžadujú transpozíciu do národného práva",
+        "Majú len odporúčací charakter",
+        "Platia len v štátoch, ktoré ich ratifikovali"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000247,
+      "updatedAt": 1792500000247
+    },
+    {
+      "id": "1f9a8423-bfc2-4014-b8d3-cf0fe666f848",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.5 Ktorý zákon v SR upravuje tvorbu právnych predpisov a Zbierku zákonov?",
+      "answer": "Zákon č. 400/2015 Z. z.",
+      "wrongAnswers": [
+        "Zákon č. 143/1998 Z. z.",
+        "Zákon č. 575/2001 Z. z.",
+        "Zákon č. 71/1967 Zb."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000248,
+      "updatedAt": 1792500000248
+    },
+    {
+      "id": "b9021d11-b9da-4183-a033-9efe3b32b7d7",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.6 Ktoré tri skupiny vnútroštátnych noriem sú najvýznamnejšie pre leteckú dopravu?",
+      "answer": "Zákony, nariadenia vlády a vyhlášky ministerstiev",
+      "wrongAnswers": [
+        "Ústava, smernice EÚ a odporúčania ICAO",
+        "Rozhodnutia súdov, zmluvy a stanovy",
+        "Interné predpisy letísk, dopravcov a výrobcov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000249,
+      "updatedAt": 1792500000249
+    },
+    {
+      "id": "4c3fa524-d0c3-439f-b4e7-5cc863b1a699",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.7 Ktorý bol historicky prvý letecký zákon na území dnešnej SR?",
+      "answer": "Zákon č. 172/1925 Sb.",
+      "wrongAnswers": [
+        "Zákon č. 47/1956 Zb.",
+        "Zákon č. 143/1998 Z. z.",
+        "Zákon č. 575/2001 Z. z."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000250,
+      "updatedAt": 1792500000250
+    },
+    {
+      "id": "08918160-f4ba-47f8-b3b2-a7784e912b5e",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.8 Z ktorého medzinárodného dokumentu vychádzal zákon č. 172/1925 Sb.?",
+      "answer": "Z Parížskeho dohovoru (1919)",
+      "wrongAnswers": [
+        "Z Chicagského dohovoru (1944)",
+        "Z Varšavského dohovoru (1929)",
+        "Z Havanského dohovoru (1928)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000251,
+      "updatedAt": 1792500000251
+    },
+    {
+      "id": "e2781d70-fb3d-4c34-9824-5d512bf0455b",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.9 Aký bol dôvod pre vydanie druhého leteckého zákona č. 47/1956 Zb.?",
+      "answer": "Vstup Chicagského dohovoru (1944) do platnosti",
+      "wrongAnswers": [
+        "Vznik samostatnej Slovenskej republiky",
+        "Vstup Varšavského dohovoru (1929) do platnosti",
+        "Založenie Európskej únie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000252,
+      "updatedAt": 1792500000252
+    },
+    {
+      "id": "58c0efd8-953d-4922-86ea-85fda55b77cb",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.10 Kedy nadobudol účinnosť súčasný letecký zákon č. 143/1998 Z. z.?",
+      "answer": "1. júla 1998",
+      "wrongAnswers": [
+        "1. januára 1998",
+        "1. januára 1999",
+        "1. júla 1993"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000253,
+      "updatedAt": 1792500000253
+    },
+    {
+      "id": "8fb24e7b-a8ae-4e38-977f-9dc0c12dc2b6",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.11 Čo bolo hlavným impulzom pre vznik zákona č. 143/1998 Z. z.?",
+      "answer": "Zánik ČSFR a vznik samostatnej Slovenskej republiky",
+      "wrongAnswers": [
+        "Vstup Slovenskej republiky do Európskej únie",
+        "Vstup Chicagského dohovoru do platnosti",
+        "Zriadenie Dopravného úradu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000254,
+      "updatedAt": 1792500000254
+    },
+    {
+      "id": "18b6f294-a1a2-4840-8a63-f673f2739f8f",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.12 Koľko častí obsahuje Článok I. súčasného leteckého zákona (143/1998 Z. z.)?",
+      "answer": "12 častí",
+      "wrongAnswers": [
+        "8 častí",
+        "10 častí",
+        "15 častí"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000255,
+      "updatedAt": 1792500000255
+    },
+    {
+      "id": "f3535778-36da-467f-ae58-914f2e678440",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.13 Akú právnu silu majú národné letecké predpisy (rad L)?",
+      "answer": "Sú to podzákonné normy na úrovni vyhlášok ministerstiev",
+      "wrongAnswers": [
+        "Majú silu ústavného zákona",
+        "Sú nadradené nariadeniam EÚ",
+        "Sú len nezáväzné odporúčania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000256,
+      "updatedAt": 1792500000256
+    },
+    {
+      "id": "5b2f75fa-631e-4b79-b50c-28c9e64ed611",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.14 Ktorý národný letecký predpis upravuje „Pravidlá lietania“?",
+      "answer": "L 2",
+      "wrongAnswers": [
+        "L 1",
+        "L 6",
+        "L 14"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000257,
+      "updatedAt": 1792500000257
+    },
+    {
+      "id": "8d88bbb7-704b-405d-8047-9de22ff875dd",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.15 Čím sa zaoberá národný letecký predpis L 13?",
+      "answer": "Vyšetrovaním leteckých nehôd a incidentov",
+      "wrongAnswers": [
+        "Pravidlami lietania",
+        "Letiskami",
+        "Spôsobilosťou leteckého personálu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000258,
+      "updatedAt": 1792500000258
+    },
+    {
+      "id": "5eb4ed93-a5f7-424a-8c19-93b79ffd4bc2",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.16 Kto vydáva národné letecké predpisy v SR?",
+      "answer": "Ministerstvo dopravy SR",
+      "wrongAnswers": [
+        "Letové prevádzkové služby SR",
+        "Národná rada SR",
+        "Ministerstvo obrany SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000259,
+      "updatedAt": 1792500000259
+    },
+    {
+      "id": "203262d6-f744-4e42-9441-cc7f53487ae9",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.17 Ktorý orgán je v SR národnou autoritou pre civilné letectvo?",
+      "answer": "Ministerstvo dopravy SR a Dopravný úrad",
+      "wrongAnswers": [
+        "Ministerstvo obrany SR a Ministerstvo vnútra SR",
+        "Letové prevádzkové služby SR a letiská",
+        "Len EASA"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000260,
+      "updatedAt": 1792500000260
+    },
+    {
+      "id": "bc539279-2a37-4c26-8261-584ea043f9b2",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.18 Ktoré orgány sú autoritami pre štátne lietadlá v SR?",
+      "answer": "Ministerstvo obrany SR a Ministerstvo vnútra SR",
+      "wrongAnswers": [
+        "Ministerstvo dopravy SR a Dopravný úrad",
+        "Ministerstvo zahraničných vecí SR a Ministerstvo financií SR",
+        "Len Dopravný úrad"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000261,
+      "updatedAt": 1792500000261
+    },
+    {
+      "id": "d93c7bc7-35a1-4f01-89cc-32739d720b05",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.19 Aký je vzťah medzi nariadeniami EÚ a národnými leteckými predpismi?",
+      "answer": "Nariadenia EÚ postupne začínajú nahrádzať niektoré národné letecké predpisy",
+      "wrongAnswers": [
+        "Národné predpisy majú prednosť pred nariadeniami EÚ",
+        "Nariadenia EÚ sa na civilné letectvo nevzťahujú",
+        "Národné predpisy rušia platnosť nariadení EÚ"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000262,
+      "updatedAt": 1792500000262
+    },
+    {
+      "id": "1f48bfa1-97a9-4ef5-b51d-a74b3c3b4b7d",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.20 Čo upravuje národný predpis L 1?",
+      "answer": "Spôsobilosť leteckého personálu",
+      "wrongAnswers": [
+        "Pravidlá lietania",
+        "Letiská",
+        "Meteorologickú službu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000263,
+      "updatedAt": 1792500000263
+    },
+    {
+      "id": "7bdfe208-5f30-440c-82db-85d33908405b",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.21 Kedy sa Slovenská republika stala oficiálnym členom ICAO?",
+      "answer": "15. marca 1993",
+      "wrongAnswers": [
+        "1. januára 1993",
+        "1. júla 1993",
+        "15. marca 1994"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000264,
+      "updatedAt": 1792500000264
+    },
+    {
+      "id": "864ec54d-f339-4753-a50a-14b3cd1580cb",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.22 Ktorý predpis sa venuje leteckému pátraniu a záchrane?",
+      "answer": "L 12",
+      "wrongAnswers": [
+        "L 2",
+        "L 13",
+        "L 14"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000265,
+      "updatedAt": 1792500000265
+    },
+    {
+      "id": "e69c4820-430d-4318-bcf9-4d92d3236813",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.23 Aký predpis upravuje rádiotelefónne postupy a leteckú frazeológiu?",
+      "answer": "L 9432",
+      "wrongAnswers": [
+        "L 4444",
+        "L 8168",
+        "L 10"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000266,
+      "updatedAt": 1792500000266
+    },
+    {
+      "id": "bd1bbca3-c3cf-48e6-a471-b8a435d1df46",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.24 Koľkokrát bol celkovo novelizovaný zákon č. 47/1956 Zb.?",
+      "answer": "Štyrikrát",
+      "wrongAnswers": [
+        "Raz",
+        "Dvakrát",
+        "Šesťkrát"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000267,
+      "updatedAt": 1792500000267
+    },
+    {
+      "id": "dc38f34f-f4ee-4e53-947a-4fbb11b11f7b",
+      "groupId": "848812b2-7f67-4a40-85de-c3f243847947",
+      "question": "6.25 Čo upravuje národný predpis L 19?",
+      "answer": "Systém riadenia bezpečnosti",
+      "wrongAnswers": [
+        "Pravidlá lietania",
+        "Letiská",
+        "Vyšetrovanie leteckých nehôd"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1792500000268,
+      "updatedAt": 1792500000268
+    },
+    {
+      "id": "36473d14-cc2b-4f46-848e-f160edbf82c6",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.1 Ktorý vojenský predpis upravuje postup pri organizovaní, riadení a vykonávaní lietania vojenskými lietadlami v SR?",
+      "answer": "Let-1-1",
+      "wrongAnswers": [
+        "L 2",
+        "L 14",
+        "L 4444"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063424,
+      "updatedAt": 1794927063424
+    },
+    {
+      "id": "cdabb687-204c-4fe0-b709-e2b234797c12",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.2 Ako sa v predpise definuje „Let lietadla“?",
+      "answer": "Pohyb lietadla vlastnou silou od začiatku rozjazdu pri vzlete do skončenia dojazdu po dosadnutí",
+      "wrongAnswers": [
+        "Pohyb lietadla od naštartovania motorov po ich vypnutie",
+        "Pohyb lietadla od odlepenia od zeme po dotyk s dráhou",
+        "Akýkoľvek pohyb lietadla po prevádzkovej ploche letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063425,
+      "updatedAt": 1794927063425
+    },
+    {
+      "id": "a505ba85-1a9f-4419-8e09-ce5bdd4e1160",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.3 Čo znamená kódové označenie „Alpha Scramble“?",
+      "answer": "Vzlet lietadla z pohotovostného systému na plnenie bojovej úlohy",
+      "wrongAnswers": [
+        "Cvičný vzlet lietadla z pohotovostného systému na plnenie úloh výcvikového letu",
+        "Vzlet na previerku pripravenosti pohotovostného systému a pomoc lietadlám v núdzi",
+        "Plánovaný vzlet na prelet medzi letiskami"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063426,
+      "updatedAt": 1794927063426
+    },
+    {
+      "id": "75320fab-762c-450c-9dfe-d0525821a499",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.4 Kto zodpovedá za spôsobilosť posádky, prípravu a bezpečné vykonanie letu?",
+      "answer": "Veliteľ lietadla",
+      "wrongAnswers": [
+        "Riadiaci letovej prevádzky",
+        "Náčelník zmeny strediska riadenia a uvedomovania",
+        "Technik lietadla"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063427,
+      "updatedAt": 1794927063427
+    },
+    {
+      "id": "6190f0d5-eade-42f0-8b6c-3b1d761a41f7",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.5 Aký je minimálny predletový odpočinok pre výkonných letcov a zmeny riadenia?",
+      "answer": "8 hodín",
+      "wrongAnswers": [
+        "6 hodín",
+        "10 hodín",
+        "12 hodín"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063428,
+      "updatedAt": 1794927063428
+    },
+    {
+      "id": "40219693-6866-4de3-8695-14faac2f1ac8",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.6 Čo tvorí vodorovné hranice Letovej informačnej oblasti (FIR) Slovenskej republiky?",
+      "answer": "Štátne hranice Slovenskej republiky",
+      "wrongAnswers": [
+        "Hranice riadených okrskov letísk",
+        "Hranice funkčného bloku FAB CE",
+        "Hranice vojenských cvičných priestorov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063429,
+      "updatedAt": 1794927063429
+    },
+    {
+      "id": "79540816-9df5-44f4-9587-61e387c3fe84",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.7 Do ktorej výšky siahajú „lety v prízemnej výške“?",
+      "answer": "Do 300 m (1 000 stôp) nad úrovňou zeme (AGL)",
+      "wrongAnswers": [
+        "Do 150 m (500 stôp) nad úrovňou zeme (AGL)",
+        "Do 600 m (2 000 stôp) nad úrovňou zeme (AGL)",
+        "Do 900 m (3 000 stôp) nad úrovňou zeme (AGL)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063430,
+      "updatedAt": 1794927063430
+    },
+    {
+      "id": "52a6712b-5934-437d-9444-8cad5d750857",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.8 Akú platnosť má predbežná príprava (vrátane dňa jej vykonania)?",
+      "answer": "8 dní",
+      "wrongAnswers": [
+        "3 dni",
+        "5 dní",
+        "14 dní"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063431,
+      "updatedAt": 1794927063431
+    },
+    {
+      "id": "078c18df-1105-4b29-8eab-bc87ced4e1f1",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.9 Ktorý kód SSR nastaví pilot na odpovedači v prípade straty spojenia?",
+      "answer": "7600",
+      "wrongAnswers": [
+        "7700",
+        "7500",
+        "2000"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063432,
+      "updatedAt": 1794927063432
+    },
+    {
+      "id": "046bd1e0-d2fd-4db7-93ec-74bcb0c39356",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.10 Čo je to „Tango Scramble“?",
+      "answer": "Cvičný vzlet lietadla z pohotovostného systému na plnenie úloh výcvikového letu",
+      "wrongAnswers": [
+        "Vzlet lietadla z pohotovostného systému na plnenie bojovej úlohy",
+        "Vzlet na previerku pripravenosti pohotovostného systému a pomoc lietadlám v núdzi",
+        "Vzlet lietadla na prelet na záložné letisko"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063433,
+      "updatedAt": 1794927063433
+    },
+    {
+      "id": "8f4b5fb2-73f1-4b96-9ff7-2d0ef2f64085",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.11 Do ktorej kategórie výkonných letcov patrí „Loadmaster“?",
+      "answer": "Palubní technici",
+      "wrongAnswers": [
+        "Piloti",
+        "Navigátori",
+        "Riadiaci letovej prevádzky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063434,
+      "updatedAt": 1794927063434
+    },
+    {
+      "id": "d36e8aea-9feb-454f-85c4-8ea588a0cc8b",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.12 Aká je maximálna dĺžka lietania v jednej letovej zmene?",
+      "answer": "7 hodín",
+      "wrongAnswers": [
+        "5 hodín",
+        "9 hodín",
+        "12 hodín"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063435,
+      "updatedAt": 1794927063435
+    },
+    {
+      "id": "07e93873-9d38-4ce2-90fc-d0d480bfa5da",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.13 Čo zahŕňa „Priebežné lietanie“?",
+      "answer": "Vzlety a pristátia podľa predbežne plánovaného zámeru v priebehu jedného letového dňa (max. 12 hodín)",
+      "wrongAnswers": [
+        "Lety vykonávané nepretržite 24 hodín denne",
+        "Lety jednej letovej zmeny v trvaní najviac 7 hodín",
+        "Výlučne nočné lety podľa plánu letovej zmeny"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063436,
+      "updatedAt": 1794927063436
+    },
+    {
+      "id": "d69e5b17-4ddc-4612-b20e-4c894a393daa",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.14 Kto je to JTAC?",
+      "answer": "Predsunutý letecký navádzač na navádzanie na pozemné ciele",
+      "wrongAnswers": [
+        "Riadiaci letovej prevádzky na stanovišti VEŽA",
+        "Veliteľ pohotovostného systému",
+        "Technik zodpovedný za prípravu lietadla"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063437,
+      "updatedAt": 1794927063437
+    },
+    {
+      "id": "ee4acfa6-3d10-4428-9627-adb794bf0021",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.15 Pri akej teplote vzduchu je zakázané vykonávať letovú činnosť vo forme letových zmien a priebežného lietania?",
+      "answer": "Nad +35 °C",
+      "wrongAnswers": [
+        "Nad +30 °C",
+        "Nad +32 °C",
+        "Nad +38 °C"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063438,
+      "updatedAt": 1794927063438
+    },
+    {
+      "id": "585f1193-bc98-49e1-8e15-eb207015bff5",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.16 Ako sa oblietava búrková oblačnosť zmenou trate (horizontálne)?",
+      "answer": "Vo vzdialenosti najmenej 10 000 m (5,4 NM)",
+      "wrongAnswers": [
+        "Vo vzdialenosti najmenej 2 000 m (1,1 NM)",
+        "Vo vzdialenosti najmenej 5 000 m (2,7 NM)",
+        "Vo vzdialenosti najmenej 20 000 m (10,8 NM)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063439,
+      "updatedAt": 1794927063439
+    },
+    {
+      "id": "1bd901a1-3b4a-425b-9e0b-a56cba021960",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.17 Aký je minimálny vertikálny odstup pri oblietavaní búrkovej oblačnosti nad jej hornou hranicou?",
+      "answer": "1 000 m (3 300 ft)",
+      "wrongAnswers": [
+        "300 m (1 000 ft)",
+        "500 m (1 650 ft)",
+        "2 000 m (6 600 ft)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063440,
+      "updatedAt": 1794927063440
+    },
+    {
+      "id": "3e43f59d-b39b-48cd-87f8-7ad277b05739",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.18 Čo je to „Letová prevádzka“ podľa definície v predpise?",
+      "answer": "Prevádzka lietadiel počas letu alebo lietadiel pohybujúcich sa po prevádzkovej ploche letiska",
+      "wrongAnswers": [
+        "Len lety lietadiel v riadenom vzdušnom priestore",
+        "Pohyb vozidiel a osôb na odbavovacej ploche letiska",
+        "Činnosť stanovíšť riadenia letovej prevádzky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063441,
+      "updatedAt": 1794927063441
+    },
+    {
+      "id": "6f3b7393-021f-4702-ac73-083103fe815b",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.19 Ktoré stanovište riadi pohyb osôb a vozidiel na prevádzkovej ploche letiska?",
+      "answer": "Stanovište VEŽA (TWR)",
+      "wrongAnswers": [
+        "Stanovište PRIBLÍŽENIE (APP)",
+        "Oblastné stredisko riadenia (ACC)",
+        "Stredisko riadenia a uvedomovania (CRC)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063442,
+      "updatedAt": 1794927063442
+    },
+    {
+      "id": "66386876-ad5b-4170-a573-6b46d87c8582",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.20 Aký časový systém používajú stanovištia riadenia letovej prevádzky?",
+      "answer": "Svetový koordinovaný čas (UTC)",
+      "wrongAnswers": [
+        "Stredoeurópsky čas (SEČ)",
+        "Letný stredoeurópsky čas (SELČ)",
+        "Miestny čas letiska"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063443,
+      "updatedAt": 1794927063443
+    },
+    {
+      "id": "3a296d89-df5e-4321-bd41-5ba58cff1740",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.21 Aké je kódové označenie pre vzlet na previerku pripravenosti pohotovostného systému a pomoc lietadlám v núdzi?",
+      "answer": "Romeo Scramble",
+      "wrongAnswers": [
+        "Alpha Scramble",
+        "Tango Scramble",
+        "Bravo Scramble"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063444,
+      "updatedAt": 1794927063444
+    },
+    {
+      "id": "4c28680d-76b2-41ff-a5f2-c2f522e65b68",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.22 Kedy sa považuje rádiové spojenie za stratené v riadenom vzdušnom priestore?",
+      "answer": "Ak posádka neodpovedá počas 5 minút",
+      "wrongAnswers": [
+        "Ak posádka neodpovedá počas 1 minúty",
+        "Ak posádka neodpovedá počas 3 minút",
+        "Ak posádka neodpovedá počas 10 minút"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063445,
+      "updatedAt": 1794927063445
+    },
+    {
+      "id": "527fe373-dbc2-4956-a4fe-7454060839a1",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.23 Ktorý typ rozboru sa vykonáva s cieľom vyhodnotiť vykonaný let a nepripustiť na ďalší let lietadlo s poruchou?",
+      "answer": "Medziletový rozbor",
+      "wrongAnswers": [
+        "Predletový rozbor",
+        "Záverečný rozbor letovej zmeny",
+        "Predbežná príprava"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063446,
+      "updatedAt": 1794927063446
+    },
+    {
+      "id": "a15a8917-8746-4082-9e8d-6d31384dc632",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.24 Kto môže v rámci letovej činnosti obmedziť alebo zakázať akúkoľvek činnosť vojenských lietadiel?",
+      "answer": "Náčelník zmeny strediska riadenia a uvedomovania (MC CRC)",
+      "wrongAnswers": [
+        "Veliteľ lietadla",
+        "Riadiaci stanovišťa VEŽA",
+        "Dopravný úrad"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063447,
+      "updatedAt": 1794927063447
+    },
+    {
+      "id": "53d58d07-20f9-4928-99b7-44b6dd4731af",
+      "groupId": "e4771f99-25b5-4858-908c-378620f0ad95",
+      "question": "7.25 Aké je zakázané prevýšenie pri prelete nad stanovišťom lietadiel (stojánkou)?",
+      "answer": "Menej ako 25 m (80 ft)",
+      "wrongAnswers": [
+        "Menej ako 10 m (30 ft)",
+        "Menej ako 50 m (160 ft)",
+        "Menej ako 100 m (330 ft)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1794927063448,
+      "updatedAt": 1794927063448
+    },
+    {
+      "id": "1eb8e313-f1c9-444a-9eae-5f16a0c1acf3",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.1 Čo predstavuje bezpečnosť podľa súčasnej spoločenskej empírie?",
+      "answer": "Významný multidimenzionálny faktor kvality života spoločnosti a občana",
+      "wrongAnswers": [
+        "Výlučne vojenskú schopnosť štátu brániť svoje územie",
+        "Stav, ktorý zaručujú iba ozbrojené sily a polícia",
+        "Jednorozmerný ekonomický ukazovateľ výkonnosti štátu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411557,
+      "updatedAt": 1795304411557
+    },
+    {
+      "id": "f857b0e6-f3e5-4189-a6c1-5cf1193dc1c9",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.2 Ako sa v kontexte ochrany záujmov vníma rozdiel medzi „bezpečnosťou štátu“ a „bezpečím občana“?",
+      "answer": "Bezpečnosť štátu sa týka veľkej entity, bezpečie občana sa týka jednotlivca a jeho majetku",
+      "wrongAnswers": [
+        "Oba pojmy sú synonymá a označujú to isté",
+        "Bezpečnosť štátu sa týka jednotlivca, bezpečie občana celej spoločnosti",
+        "Bezpečie občana sa týka iba vojenskej obrany štátu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411558,
+      "updatedAt": 1795304411558
+    },
+    {
+      "id": "0aed9008-7f2d-4132-89ed-d0cb93f339f7",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.3 Ktoré komponenty identifikuje OECD ako súčasť bezpečnostného sektora v štáte?",
+      "answer": "Kľúčoví aktéri, bezpečnostný manažment štátu, inštitúcie MV a MS SR, súkromné bezpečnostné organizácie",
+      "wrongAnswers": [
+        "Iba ozbrojené sily a spravodajské služby",
+        "Výlučne štátne orgány bez súkromných bezpečnostných organizácií",
+        "Iba medzinárodné organizácie pôsobiace na území štátu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411559,
+      "updatedAt": 1795304411559
+    },
+    {
+      "id": "c6b659ab-dd25-4206-8408-7b9dc34753c0",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.4 Čo je kľúčovou analytickou rovinou pri skúmaní bezpečia občana podľa horizontálneho členenia Kodaňskej školy?",
+      "answer": "Sektory: vojenský, politický, ekonomický, environmentálny a sociálny",
+      "wrongAnswers": [
+        "Úrovne: lokálna, regionálna a globálna",
+        "Fázy: prevencia, ochrana, reakcia a obnova",
+        "Aktéri: štát, armáda a polícia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411560,
+      "updatedAt": 1795304411560
+    },
+    {
+      "id": "def533ec-ced0-420f-a712-9d75e207d0a2",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.5 Ktorý referenčný objekt je primárny pre autorov textu pri skúmaní bezpečnosti, na rozdiel od pôvodnej Kodaňskej školy?",
+      "answer": "Jednotlivec (osoba, občan) alebo majetok",
+      "wrongAnswers": [
+        "Štát ako celok",
+        "Medzinárodný systém",
+        "Ozbrojené sily štátu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411561,
+      "updatedAt": 1795304411561
+    },
+    {
+      "id": "bb9a8ccb-4e00-4cc9-8831-bcf2c7e14747",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.6 Koľko oblastí ľudskej bezpečnosti definuje Koncept ľudskej bezpečnosti OSN (UNDP) z roku 1994?",
+      "answer": "7 oblastí",
+      "wrongAnswers": [
+        "5 oblastí",
+        "4 oblasti",
+        "10 oblastí"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411562,
+      "updatedAt": 1795304411562
+    },
+    {
+      "id": "91fa7b7c-c072-4a80-bf82-dd52909bf15d",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.7 Do ktorej agendy Konceptu ľudskej bezpečnosti primárne spadá ochrana osôb a majetku?",
+      "answer": "Osobná bezpečnosť",
+      "wrongAnswers": [
+        "Ekonomická bezpečnosť",
+        "Environmentálna bezpečnosť",
+        "Politická bezpečnosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411563,
+      "updatedAt": 1795304411563
+    },
+    {
+      "id": "73ea9cfb-5e44-4a90-9a08-f024ae901234",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.8 Aké sú fázy tzv. „bezpečnostného cyklu“?",
+      "answer": "Prevencia, ochrana, príprava, reakcia (zásah), obnova",
+      "wrongAnswers": [
+        "Plánovanie, organizovanie, vedenie, kontrola",
+        "Identifikácia, analýza, hodnotenie, monitorovanie",
+        "Prevencia, represia, trest, resocializácia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411564,
+      "updatedAt": 1795304411564
+    },
+    {
+      "id": "59e8e7be-4704-4cbe-8195-1748c848ea32",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.9 Ktorý ústavný zákon definuje chránené záujmy SR, ako sú zvrchovanosť a územná celistvosť?",
+      "answer": "Ústavný zákon č. 227/2002 Z. z.",
+      "wrongAnswers": [
+        "Ústavný zákon č. 460/1992 Zb.",
+        "Zákon č. 143/1998 Z. z.",
+        "Zákon č. 300/2005 Z. z."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411565,
+      "updatedAt": 1795304411565
+    },
+    {
+      "id": "c368fd32-4273-47db-8f3b-870570b27828",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.10 Čo rozumieme pod pojmom „kompetencia“ profesionála v oblasti právnych vied?",
+      "answer": "Psychofyziologické a sociálno-psychologické kvality, výkonnosť a odbornú spôsobilosť",
+      "wrongAnswers": [
+        "Iba formálne dosiahnuté vzdelanie a akademický titul",
+        "Výlučne právomoc orgánu rozhodovať v určitej veci",
+        "Iba dĺžku praxe v odbore"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411566,
+      "updatedAt": 1795304411566
+    },
+    {
+      "id": "42d01429-9836-4886-82f4-701f9ed32fd7",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.11 Aký je pôvod slova „edukácia“ v kontexte vedenia ľudí?",
+      "answer": "Z latinského „educare“ (vychovávať) a „educere“ (viesť)",
+      "wrongAnswers": [
+        "Z gréckeho „paideia“ (výchova)",
+        "Z latinského „docere“ (učiť)",
+        "Z anglického „education“ (vzdelanie)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411567,
+      "updatedAt": 1795304411567
+    },
+    {
+      "id": "05021c01-1138-4463-ab9e-2dfb7b74ee73",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.12 Čo je obsahom trestnoprávnej edukácie ako didaktického systému?",
+      "answer": "Procedúra na dosiahnutie cieľov v teoretickej a praktickej oblasti (trestné právo hmotné a procesné)",
+      "wrongAnswers": [
+        "Iba memorovanie paragrafov Trestného zákona",
+        "Výlučne praktický výcvik policajtov",
+        "Iba výučba občianskeho práva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411568,
+      "updatedAt": 1795304411568
+    },
+    {
+      "id": "af0a333d-690d-45fa-8d5f-51453c619d77",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.13 Ktorý nový integrovaný študijný odbor nahradil v SR doterajšie odbory ako Letecké a kozmické inžinierstvo či Logistika?",
+      "answer": "Doprava",
+      "wrongAnswers": [
+        "Letectvo",
+        "Bezpečnostné vedy",
+        "Strojárstvo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411569,
+      "updatedAt": 1795304411569
+    },
+    {
+      "id": "5aa2daac-6bb9-4aec-91a6-a5d5605d4e92",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.14 Čo tvorí jadro materiálnych komponentov obranného potenciálu štátu?",
+      "answer": "Ekonomický, vojensko-ekonomický, vedecký a vojensko-vedecký potenciál",
+      "wrongAnswers": [
+        "Duchovný a morálny činiteľ obyvateľstva",
+        "Výlučne počet vojakov v ozbrojených silách",
+        "Medzinárodné zmluvy a spojenectvá"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411570,
+      "updatedAt": 1795304411570
+    },
+    {
+      "id": "8522b699-a637-4046-a7ee-f03576fc0430",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.15 Akú úlohu zohráva „duchovný činiteľ“ v obrannom potenciáli?",
+      "answer": "Je to špecifický prejav spoločenského vedomia, odhodlanosť a schopnosť plniť úlohy",
+      "wrongAnswers": [
+        "Označuje úlohu cirkví pri obrane štátu",
+        "Je to súčasť materiálnych komponentov obranného potenciálu",
+        "Nemá v obrannom potenciáli žiadnu úlohu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411571,
+      "updatedAt": 1795304411571
+    },
+    {
+      "id": "ac7b15e5-54bd-4869-8ddf-127bafd2ac6f",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.16 Do ktorej časti právneho poriadku SR patrí trestné právo?",
+      "answer": "Verejné právo",
+      "wrongAnswers": [
+        "Súkromné právo",
+        "Medzinárodné právo súkromné",
+        "Obchodné právo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411572,
+      "updatedAt": 1795304411572
+    },
+    {
+      "id": "6f0bdbc8-2332-42ff-8928-5ac865e011b9",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.17 Aký je rozdiel medzi trestným právom hmotným a procesným?",
+      "answer": "Hmotné upravuje, čo je trestným činom; procesné upravuje postup orgánov v konaní",
+      "wrongAnswers": [
+        "Hmotné upravuje postup orgánov v konaní; procesné upravuje, čo je trestným činom",
+        "Hmotné sa týka majetku; procesné osôb",
+        "Medzi nimi nie je rozdiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411573,
+      "updatedAt": 1795304411573
+    },
+    {
+      "id": "a9e60751-1e24-47b1-a839-7ed43ee392a6",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.18 Čo je základom trestnej zodpovednosti podľa slovenského práva?",
+      "answer": "Spáchanie trestného činu",
+      "wrongAnswers": [
+        "Úmysel spáchať trestný čin bez akéhokoľvek konania",
+        "Obvinenie zo strany polície",
+        "Spôsobenie akejkoľvek škody"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411574,
+      "updatedAt": 1795304411574
+    },
+    {
+      "id": "7d1b9699-5f64-4189-8f46-00c20d9e2feb",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.19 Čím sa zaoberá veda kriminológia?",
+      "answer": "Skúmaním príčin a spôsobov páchania trestnej činnosti, páchateľom, obeťou a prevenciou",
+      "wrongAnswers": [
+        "Iba technickými metódami vyšetrovania na mieste činu",
+        "Výlučne výkonom trestu odňatia slobody",
+        "Iba výkladom ustanovení Trestného zákona"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411575,
+      "updatedAt": 1795304411575
+    },
+    {
+      "id": "1b2d0a06-1cfa-4472-954a-900da9e3f752",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.20 Čo upravuje Smernica Európskeho parlamentu a Rady (EÚ) 2016/681 (Smernica PNR)?",
+      "answer": "Využívanie údajov zo záznamov o cestujúcich na účely prevencie terorizmu a závažnej trestnej činnosti",
+      "wrongAnswers": [
+        "Práva cestujúcich pri zrušení alebo meškaní letu",
+        "Ochranu osobných údajov vo všeobecnosti",
+        "Bezpečnostnú kontrolu batožiny na letiskách"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411576,
+      "updatedAt": 1795304411576
+    },
+    {
+      "id": "032a0894-cc4b-49b9-8f94-fd01c2b1cc35",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.21 Aký je rozdiel medzi sociálnou a situačnou prevenciou kriminality?",
+      "answer": "Sociálna sa zameriava na výchovu a kvalitu života; situačná na sťaženie možností páchania činu (technické opatrenia)",
+      "wrongAnswers": [
+        "Sociálna sa zameriava na technické opatrenia; situačná na výchovu",
+        "Sociálna sa týka iba obetí; situačná iba páchateľov",
+        "Ide o synonymá"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411577,
+      "updatedAt": 1795304411577
+    },
+    {
+      "id": "dee1f465-c2bb-4bab-8688-78cc6be9f36e",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.22 Čo je cieľom kriminológie v leteckej doprave ako špecifického výskumu?",
+      "answer": "Tvorba hybridného modelu nástrojov pre zvýšenie úrovne prevencie kriminality v tomto sektore",
+      "wrongAnswers": [
+        "Vyšetrovanie leteckých nehôd a incidentov",
+        "Určovanie výšky trestov za letecké trestné činy",
+        "Certifikácia bezpečnostného personálu letísk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411578,
+      "updatedAt": 1795304411578
+    },
+    {
+      "id": "e3e2c785-1cd9-4180-951f-26bca0e852e4",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.23 Ktorý dokument z roku 2005 je kľúčový pre bezpečnostnú stratégiu SR (aj keď prechádza aktualizáciami)?",
+      "answer": "Bezpečnostná stratégia Slovenskej republiky",
+      "wrongAnswers": [
+        "Obranná stratégia Slovenskej republiky",
+        "Ústava Slovenskej republiky",
+        "Trestný zákon"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411579,
+      "updatedAt": 1795304411579
+    },
+    {
+      "id": "cd386be6-742d-4510-92b6-416885efa4cb",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.24 Ktoré trestné činy v Trestnom zákone SR priamo súvisia s ochranou bezpečnosti štátu?",
+      "answer": "Trestné činy proti republike, proti brannosti a proti mieru a ľudskosti",
+      "wrongAnswers": [
+        "Trestné činy proti majetku",
+        "Trestné činy proti životu a zdraviu",
+        "Trestné činy proti rodine a mládeži"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411580,
+      "updatedAt": 1795304411580
+    },
+    {
+      "id": "0f18bca7-97b5-4ead-b64e-d52569d21ded",
+      "groupId": "a52b6b78-68ec-4214-87d7-63042e77dd7d",
+      "question": "8.25 Čo je konečným cieľom trestnoprávnej edukácie podľa autorov?",
+      "answer": "Príprava „právnickej osobnosti“, ktorá rešpektuje normy, etiku a kultúru",
+      "wrongAnswers": [
+        "Naučiť študentov naspamäť Trestný zákon",
+        "Príprava výlučne na výkon funkcie sudcu",
+        "Zvýšenie počtu absolventov práva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1795304411581,
+      "updatedAt": 1795304411581
+    }
+  ]
+}

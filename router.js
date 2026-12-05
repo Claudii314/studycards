@@ -57,7 +57,10 @@ App.router = function() {
     nav: "backup"
   } ];
   let renderId = 0;
-  function match(hash) {
+  function match(full) {
+    const q = full.indexOf("?");
+    const hash = q < 0 ? full : full.slice(0, q);
+    const query = new URLSearchParams(q < 0 ? "" : full.slice(q + 1));
     for (const r of routes) {
       const m = hash.match(r.re);
       if (m) return {
@@ -65,7 +68,9 @@ App.router = function() {
         params: {
           id: m[1] ? decodeURIComponent(m[1]) : undefined,
           scope: r.scope,
-          random: !!r.random
+          random: !!r.random,
+          groups: query.get("g") ? query.get("g").split(",").filter(Boolean) : null,
+          n: parseInt(query.get("n"), 10) || 0
         }
       };
     }

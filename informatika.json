@@ -1,0 +1,1816 @@
+{
+  "format": "studycards-subject",
+  "version": 1,
+  "publishedAt": "2026-12-05T20:07:46.513Z",
+  "subjects": [
+    {
+      "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "Informatika",
+      "createdAt": 1796491292485,
+      "updatedAt": 1796491292485,
+      "options": {
+        "hideNumbers": true,
+        "randomQuiz": 30
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "1. Typografia a sadzba dokumentu",
+      "createdAt": 1796491292485,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "2. Algoritmy a algoritmizácia",
+      "createdAt": 1796491292512,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "3. Číselné sústavy",
+      "createdAt": 1796491292535,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "4. Počítačové siete",
+      "createdAt": 1796491292542,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
+      "name": "5. HTML a CSS (podľa prednášky)",
+      "createdAt": 1796491292573,
+      "updatedAt": 1796491292485
+    }
+  ],
+  "cards": [
+    {
+      "id": "f0cc04af-806e-4e07-84d1-a4f18972435d",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "1. Akcidenčné písmo sa používa na:",
+      "answer": "príležitostné a reklamné tlačoviny",
+      "wrongAnswers": [
+        "bežný (základný) text",
+        "technickú dokumentáciu",
+        "poznámky pod čiarou"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292486,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "0586cdf4-970f-4120-8ff1-f44e8cb3bce5",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "2. Arial patrí medzi:",
+      "answer": "grotesky (bezpätkové písmo)",
+      "wrongAnswers": [
+        "egyptienky",
+        "antikvy",
+        "písané písmo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292487,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "9d53724a-a6b4-4867-962c-3d68ff272ee2",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "3. Arial NEpatrí medzi (viac odpovedí):",
+      "answer": "egyptienky; antikvy",
+      "wrongAnswers": [
+        "grotesky; bezpätkové písmo",
+        "grotesky; egyptienky",
+        "grotesky; antikvy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292488,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "879b3287-0eb3-478a-9d22-4c8a7fd66454",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "4. Times New Roman patrí medzi:",
+      "answer": "antikvy (pätkové písmo)",
+      "wrongAnswers": [
+        "grotesky",
+        "egyptienky",
+        "neproporcionálne písmo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292489,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "1173de43-eefb-4af5-b9f5-ea35a82d2806",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "5. Courier New patrí medzi:",
+      "answer": "neproporcionálne (monospace) písmo",
+      "wrongAnswers": [
+        "grotesky",
+        "antikvy",
+        "akcidenčné písmo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Starý ťahák: „nepatrí medzi grotesk a antikvu“.",
+      "createdAt": 1796491292490,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "aaeeb1b9-1e6a-43e5-8917-4a21b6599a68",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "6. Bezpätkové písmo sa v tlači najčastejšie používa na:",
+      "answer": "nadpisy",
+      "wrongAnswers": [
+        "dlhý základný text v knihách",
+        "podpisy",
+        "poznámky v rukopise"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "V starých súboroch si odpovede protirečili (nadpisy vs. bežný text). Platí: v tlači nadpisy, na obrazovke aj bežný text.",
+      "createdAt": 1796491292491,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ffa70886-7d94-4894-8b57-eea9913a660f",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "7. Neproporcionálne písmo má:",
+      "answer": "všetky znaky rovnako široké",
+      "wrongAnswers": [
+        "rôzne široké znaky",
+        "iba veľké písmená",
+        "žiadne medzery"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292492,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "9e0b1925-56c4-4f14-8fcf-b21c183d0ece",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "8. Proporcionálne písmo:",
+      "answer": "každý znak zaberá rôznu šírku",
+      "wrongAnswers": [
+        "každý znak zaberá rovnakú šírku",
+        "nemá pätky",
+        "sa nedá kernovať"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292493,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "038d3894-6c84-4bf0-9137-0d8da23cef2a",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "9. Kerning je:",
+      "answer": "korekcia medzier medzi dvojicou písmen",
+      "wrongAnswers": [
+        "šírka riadku",
+        "veľkosť písma",
+        "typ písma"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292494,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "599c5e85-fbbd-44d5-b953-7e7530e28918",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "10. Tracking je:",
+      "answer": "rovnomerná zmena medzier medzi všetkými písmenami v slove alebo bloku textu",
+      "wrongAnswers": [
+        "úprava medzery medzi jednou dvojicou písmen",
+        "výška písma",
+        "riadkovanie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292495,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ffeb97b8-9b2d-45f4-9630-a01f075b4017",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "11. Európa používa ako typografickú mieru:",
+      "answer": "didotov bodový systém",
+      "wrongAnswers": [
+        "palce",
+        "pica body",
+        "iba milimetre"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292496,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "db8c0563-ad0f-42f4-830d-9f4fb447bfce",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "12. Preklad písma (prekladanie) znamená:",
+      "answer": "riadkovanie",
+      "wrongAnswers": [
+        "farbu písma",
+        "veľkosť písma",
+        "zmenu fontu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292497,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "570cd2a5-9e78-4910-8a63-b8cf581ecf9f",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "13. Rez písma je:",
+      "answer": "variant daného typu písma (napr. tučný, kurzíva)",
+      "wrongAnswers": [
+        "veľkosť písma",
+        "farba písma",
+        "medzera medzi riadkami"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292498,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "50642691-f236-4ae8-a460-c24ed8e44347",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "14. Medzery medzi slovami v riadku musia byť:",
+      "answer": "rovnaké",
+      "wrongAnswers": [
+        "rôzne",
+        "náhodné",
+        "žiadne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292499,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "528b1539-b6c9-4502-b20e-7301502ee0ca",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "15. Medzery medzi písmenami v slove:",
+      "answer": "nemusia byť rovnaké (upravujú sa kerningom)",
+      "wrongAnswers": [
+        "musia byť vždy rovnaké",
+        "sú zakázané",
+        "určujú veľkosť písma"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292500,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "402e569a-506b-4da0-aa0f-08ab21533dfe",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "16. Priemerný dobre čitateľný riadok má rozsah:",
+      "answer": "asi 10 slov / 60 znakov",
+      "wrongAnswers": [
+        "3 slová",
+        "20 slov",
+        "100 znakov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292501,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d63b9fbd-85a8-42bd-a17e-eaa5cb065744",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "17. Odstavcová zarážka v prvom riadku:",
+      "answer": "má byť rovnako veľká v celom dokumente",
+      "wrongAnswers": [
+        "má byť pri každom odstavci iná",
+        "sa nepoužíva nikdy",
+        "určuje riadkovanie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292502,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d18200eb-6ca3-436f-b854-b6a4f76ff7fd",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "18. Nesprávny spôsob vyznačovania textu je:",
+      "answer": "podčiarknutie",
+      "wrongAnswers": [
+        "tučné písmo",
+        "kurzíva",
+        "kapitálky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Podčiarknutie sa dnes zamieňa s odkazom.",
+      "createdAt": 1796491292503,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "65f741a8-84d4-4161-8cbd-3af39960df07",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "19. Správny spôsob vyznačovania textu (viac odpovedí):",
+      "answer": "tučné písmo; kurzíva (šikmé písmo); kapitálky",
+      "wrongAnswers": [
+        "tučné písmo; kurzíva (šikmé písmo); podčiarknutie",
+        "tučné písmo; podčiarknutie; kapitálky",
+        "kurzíva (šikmé písmo); podčiarknutie; kapitálky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292504,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "9807e1ca-ce3c-45f5-94c9-0a6687fe6005",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "20. Sadzba do bloku je vhodná:",
+      "answer": "na základný text pri dlhších riadkoch",
+      "wrongAnswers": [
+        "pri veľmi krátkych riadkoch",
+        "iba na nadpisy",
+        "na adresu na obálke"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292505,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d3139d55-991a-414a-b3a9-f9b698713827",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "21. Sadzba na stred je vhodná na:",
+      "answer": "nadpisy, pozvánky, titulné strany",
+      "wrongAnswers": [
+        "základný text",
+        "dlhé odstavce",
+        "tabuľky čísel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292506,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b82a029d-2787-4133-a748-e23256cc3905",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "22. Sadzba na pravý okraj:",
+      "answer": "sa používa len výnimočne (krátke texty, popisky, dátum)",
+      "wrongAnswers": [
+        "je vhodná na dlhý základný text",
+        "je najčitateľnejšia",
+        "je povinná pre nadpisy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292507,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5d61d81b-2e42-4197-9b6e-83fcd2184bdd",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "23. Tvrdá (nezlomiteľná) medzera sa používa, aby:",
+      "answer": "jednopísmenová predložka alebo spojka nezostala na konci riadku",
+      "wrongAnswers": [
+        "sa zväčšila medzera medzi slovami",
+        "sa ukončil odstavec",
+        "sa vložila nová strana"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Pôvodná formulácia v ťaháku bola nepresná.",
+      "createdAt": 1796491292508,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "06bd73a7-7dc5-4962-a314-3f55e65b6696",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "24. Základným vyjadrovacím prostriedkom typografie je:",
+      "answer": "písmo",
+      "wrongAnswers": [
+        "farba",
+        "obrázok",
+        "papier"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292509,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "2d3c2810-6279-4767-82a2-1f1fb3b70ee9",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "25. WYSIWYG znamená:",
+      "answer": "čo vidíš na obrazovke, to dostaneš pri tlači",
+      "wrongAnswers": [
+        "typ písma",
+        "formát súboru",
+        "programovací jazyk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292510,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "f88d90a2-28b6-49a2-8268-2e0eeb39f5a9",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "26. DTP (Desktop Publishing) je:",
+      "answer": "počítačová príprava dokumentov na publikovanie (sadzba, zalomenie)",
+      "wrongAnswers": [
+        "sieťový protokol",
+        "typ procesora",
+        "operačný systém"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292511,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "e17bf6de-abd8-42f9-81d2-f77a03b43192",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "27. Algoritmus je:",
+      "answer": "presný návod (postup), ako vykonať činnosť a dosiahnuť výsledok",
+      "wrongAnswers": [
+        "obrázkový formát",
+        "typ siete",
+        "typ servera"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292513,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "dfcf0d3f-b07b-4993-a89c-e737e43463d9",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "28. Vlastnosť algoritmu determinovanosť znamená, že:",
+      "answer": "po každom kroku je jednoznačne určené, čo nasleduje",
+      "wrongAnswers": [
+        "algoritmus má konečný počet krokov",
+        "algoritmus dáva výsledok",
+        "algoritmus rieši celú triedu úloh"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292514,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "68328860-eed0-40ca-a0eb-d09e4453d98c",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "29. Vlastnosť algoritmu elementárnosť znamená, že:",
+      "answer": "algoritmus sa skladá z jednoduchých (elementárnych) krokov",
+      "wrongAnswers": [
+        "algoritmus je krátky",
+        "algoritmus má jeden vstup",
+        "algoritmus je napísaný v pseudokóde"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292515,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "485e6f25-e4e6-4dfb-b363-bb424c2c8eb6",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "30. Vlastnosť algoritmu rezultatívnosť znamená, že:",
+      "answer": "algoritmus vždy vedie k výsledku",
+      "wrongAnswers": [
+        "algoritmus je rýchly",
+        "algoritmus má cykly",
+        "algoritmus sa dá nakresliť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292516,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b222898c-3f0d-4569-b22c-33215f5ba726",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "31. Vlastnosť algoritmu konečnosť znamená, že:",
+      "answer": "algoritmus skončí po konečnom počte krokov",
+      "wrongAnswers": [
+        "algoritmus má konečný počet premenných",
+        "algoritmus nemá cykly",
+        "algoritmus má jeden výstup"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292517,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "54f81a50-9e1b-4cdd-aaf9-64b28a52b240",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "32. Vlastnosť algoritmu hromadnosť (všeobecnosť) znamená, že:",
+      "answer": "algoritmus vieme použiť na celú skupinu podobných úloh",
+      "wrongAnswers": [
+        "algoritmus vykonáva veľa krokov naraz",
+        "algoritmus používa veľa pamäte",
+        "algoritmus beží na viacerých počítačoch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292518,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "cbe1cfa8-84c1-43d9-823c-4f905efb4a06",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "33. Konštanta je objekt, ktorý má:",
+      "answer": "počas celého vykonávania jedinú nemennú hodnotu",
+      "wrongAnswers": [
+        "viac hodnôt",
+        "náhodnú hodnotu",
+        "žiadnu hodnotu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292519,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5039767e-a8fe-4264-ace9-f1389275e7aa",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "34. Premenná je objekt, ktorého hodnota:",
+      "answer": "sa môže počas vykonávania programu meniť",
+      "wrongAnswers": [
+        "sa nemení",
+        "sa mení iba pri štarte",
+        "je vždy 0"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292520,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d64e705f-7dbd-49ac-b40b-9cfca349f9e4",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "35. Výraz je:",
+      "answer": "predpis na výpočet hodnoty pomocou operandov, operácií a funkcií",
+      "wrongAnswers": [
+        "typ cyklu",
+        "komentár",
+        "dátový typ"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292521,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "56dbb058-e792-4f6d-96a0-a2e5478be752",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "36. Sekvencia (postupnosť) určuje:",
+      "answer": "poradie vykonávania príkazov",
+      "wrongAnswers": [
+        "vetvenie",
+        "opakovanie",
+        "ukončenie programu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292522,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "a244f328-d967-4a2d-8d4b-1023ecd2f13f",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "37. Cyklus umožňuje:",
+      "answer": "opakované vykonávanie činnosti",
+      "wrongAnswers": [
+        "vetvenie",
+        "definovanie konštánt",
+        "komentovanie kódu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292523,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "e91421cd-7eaa-47f8-b07f-4fd474566bdd",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "38. Vetvenie umožňuje príkaz (viac odpovedí):",
+      "answer": "if; switch",
+      "wrongAnswers": [
+        "while; for",
+        "while; if",
+        "while; switch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "V starom ťaháku bola otázka zmätená (miešala cyklus a vetvenie).",
+      "createdAt": 1796491292524,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "406aa70c-f73e-4f31-ae69-ed2c8239a953",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "39. V cykle for (výraz_1; výraz_2; výraz_3) príkaz výraz_1:",
+      "answer": "nastaví počiatočnú hodnotu (inicializácia)",
+      "wrongAnswers": [
+        "je podmienka pokračovania",
+        "zmení premennú po každom kroku",
+        "ukončí cyklus"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292525,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "c89b0cc6-9a7a-416b-a59d-88a27b7b6515",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "40. V cykle while (výraz) príkaz sa príkaz vykonáva, kým je výraz:",
+      "answer": "pravdivý",
+      "wrongAnswers": [
+        "nepravdivý",
+        "rovný nule",
+        "nedefinovaný"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292526,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b75386bc-341c-4e7e-b7d0-514f264170a5",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "41. Operátor % (modulo) vracia:",
+      "answer": "zvyšok po celočíselnom delení",
+      "wrongAnswers": [
+        "podiel",
+        "súčin",
+        "mocninu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292527,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "54451da2-36d2-424a-9dc4-e2c221dab05b",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "42. Operátor == sa používa na:",
+      "answer": "porovnanie hodnôt",
+      "wrongAnswers": [
+        "priradenie hodnoty",
+        "negáciu",
+        "porovnanie typov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "OPRAVA: v starom ťaháku bolo „porovnanie typov“ – to je nesprávne (typy porovnáva === v niektorých jazykoch).",
+      "createdAt": 1796491292528,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ad9014f3-1632-43c5-b1c1-b56a386549eb",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "43. Operátor = (napr. v C, PHP) sa používa na:",
+      "answer": "priradenie hodnoty",
+      "wrongAnswers": [
+        "porovnanie",
+        "sčítanie",
+        "zápis komentára"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292529,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "01274780-3535-4bd4-84ce-7e12da267b4a",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "44. Po príkazoch n = 5; x = ++n; platí (viac odpovedí):",
+      "answer": "x = 6; n = 6",
+      "wrongAnswers": [
+        "x = 5; n = 5",
+        "x = 5; x = 6",
+        "x = 5; n = 6"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292530,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "74dbc24a-c921-4367-be11-4071c5657e4d",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "45. Znaky // znamenajú:",
+      "answer": "všetko po nich do konca riadku je komentár",
+      "wrongAnswers": [
+        "delenie",
+        "koniec programu",
+        "komentár na viac riadkov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292531,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "18923665-1902-4773-bd06-5a57ead0f867",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "46. Znaky /* */ znamenajú:",
+      "answer": "všetko medzi nimi je komentár (aj na viac riadkov)",
+      "wrongAnswers": [
+        "násobenie",
+        "blok príkazov",
+        "koniec riadku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292532,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "84d2eda9-f2ac-4bf5-b0ad-a456bc0aaf6b",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "47. Zložené zátvorky { } sa používajú na:",
+      "answer": "ohraničenie bloku viacerých príkazov",
+      "wrongAnswers": [
+        "zápis komentára",
+        "volanie funkcie",
+        "indexovanie poľa"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292533,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "988744f8-8e99-41e3-b54f-c59afdbe5073",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "48. K výslednému (spustiteľnému) programu sa dostaneme:",
+      "answer": "napísaním zdrojového kódu a jeho prekladom (kompiláciou/interpretáciou)",
+      "wrongAnswers": [
+        "kompiláciou obrázkov",
+        "inštaláciou servera",
+        "iba nakreslením vývojového diagramu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292534,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "f346f643-fd30-43fc-b232-c4b7a0cb0142",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "49. Číselné sústavy môžu byť:",
+      "answer": "pozičné (polyadické) aj nepozičné (nepolyadické)",
+      "wrongAnswers": [
+        "iba pozičné",
+        "iba nepozičné",
+        "žiadne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292536,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "eff184c3-a3c0-46ce-8bf0-68808f337066",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "50. Medzi nepolyadické (nepozičné) sústavy patrí:",
+      "answer": "rímska",
+      "wrongAnswers": [
+        "dvojková",
+        "desiatková",
+        "šestnástková"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292537,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "47ba443a-99a7-4301-b65b-4c6c3b523215",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "51. Medzi polyadické (pozičné) sústavy patria (viac odpovedí):",
+      "answer": "dvojková; osmičková; šestnástková",
+      "wrongAnswers": [
+        "dvojková; rímska; osmičková",
+        "dvojková; rímska; šestnástková",
+        "rímska; osmičková; šestnástková"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292538,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "470ec6ac-eb7e-42d5-85d0-cfe290baf6c1",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "52. Medzi polyadické sústavy NEpatrí:",
+      "answer": "rímska",
+      "wrongAnswers": [
+        "dvojková",
+        "desiatková",
+        "osmičková"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292539,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b4573744-62c5-4e41-afba-569c2dc7aba0",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "53. Číslo 1010 v dvojkovej sústave je v desiatkovej:",
+      "answer": "10",
+      "wrongAnswers": [
+        "8",
+        "12",
+        "1010"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292540,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5ec47a04-fbde-41fc-add4-b7ede0df2328",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "54. Číslo FF v šestnástkovej sústave je v desiatkovej:",
+      "answer": "255",
+      "wrongAnswers": [
+        "15",
+        "16",
+        "256"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292541,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "95484f16-e215-43df-8771-79ab7a509120",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "55. Ak sú všetky počítače v sieti rovnakého druhu, ide o sieť:",
+      "answer": "homogénnu",
+      "wrongAnswers": [
+        "heterogénnu",
+        "zmiešanú",
+        "distribuovanú"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292543,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "29bc48db-7c17-48e6-afa7-33da8b2f3289",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "56. Entitu, ktorá poskytuje nejakú sieťovú službu, nazývame:",
+      "answer": "server",
+      "wrongAnswers": [
+        "klient",
+        "smerovač",
+        "uzol"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292544,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "206a8b84-3702-49da-b61d-c7ec9312085e",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "57. Server môže byť realizovaný:",
+      "answer": "softvérovo aj hardvérovo",
+      "wrongAnswers": [
+        "iba softvérovo",
+        "iba hardvérovo",
+        "iba v cloude"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292545,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "955a0bfe-57d6-4c44-86c4-5ed0f47099c7",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "58. V sieti peer-to-peer:",
+      "answer": "každý počítač môže byť serverom aj klientom",
+      "wrongAnswers": [
+        "je vždy jeden centrálny server",
+        "nie sú klienti",
+        "sa nedajú zdieľať súbory"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292546,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "3f8e2170-d12b-463b-af08-c939b0413a02",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "59. File server riadi:",
+      "answer": "prístup k súborom a diskovým zdrojom v sieti",
+      "wrongAnswers": [
+        "tlač",
+        "preklad doménových mien",
+        "smerovanie paketov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292547,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "82fb3728-f6df-45e2-b76c-2e2d9e60580e",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "60. Print server poskytuje:",
+      "answer": "prístup k sieťovým tlačiarňam",
+      "wrongAnswers": [
+        "prístup k databázam",
+        "preklad mien",
+        "e-mail"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292548,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "75b086d9-5758-424d-9881-538c48825959",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "61. Database server poskytuje:",
+      "answer": "prístup k databázovým záznamom",
+      "wrongAnswers": [
+        "tlač",
+        "smerovanie",
+        "preklad domén"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292549,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "e92b31c9-ead2-4dda-b5f4-2cee57f19cd5",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "62. Application server:",
+      "answer": "prevádzkuje aplikácie určené pre pracovné stanice",
+      "wrongAnswers": [
+        "poskytuje tlačové služby",
+        "slúži iba na zálohu",
+        "prekladá doménové mená"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292550,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5d2f4080-6893-45a8-b6cc-8244e74c4659",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "63. Storage server umožňuje:",
+      "answer": "zálohu a ukladanie údajov",
+      "wrongAnswers": [
+        "tlač",
+        "smerovanie",
+        "preklad mien"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292551,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "677e6cb7-f7f9-4b3d-90bb-9da451bdd510",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "64. DNS server umožňuje:",
+      "answer": "preklad doménových mien na IP adresy",
+      "wrongAnswers": [
+        "tlač",
+        "smerovanie",
+        "šifrovanie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292552,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "53b9f93a-20f3-47d5-8e0c-ae7cb718a485",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "65. WWW (web) server:",
+      "answer": "poskytuje webové stránky klientom (prehliadačom) cez HTTP/HTTPS",
+      "wrongAnswers": [
+        "prekladá mená na IP",
+        "posiela e-maily",
+        "je typ kábla"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Pôvodná formulácia „súbor stránok s presne určenou štruktúrou“ bola nepresná.",
+      "createdAt": 1796491292553,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "3baf3a05-a2d3-427b-a77a-5411bb5ec08d",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "66. Protokol je:",
+      "answer": "súbor pravidiel (syntaktických a sémantických) pre komunikáciu",
+      "wrongAnswers": [
+        "typ písma",
+        "typ siete",
+        "server"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292554,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "8ffd76b5-a2c4-4535-bf38-ce8b8948c107",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "67. Na odosielanie e-mailov sa používa protokol:",
+      "answer": "SMTP",
+      "wrongAnswers": [
+        "IMAP",
+        "POP3",
+        "FTP"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "OPRAVA: v starom ťaháku bol uvedený IMAP – nesprávne.",
+      "createdAt": 1796491292555,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ed194655-87b4-40ab-b0e3-5c18ba854483",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "68. Na čítanie (sťahovanie) správ zo schránky sa používa (viac odpovedí):",
+      "answer": "IMAP; POP3",
+      "wrongAnswers": [
+        "SMTP; HTML",
+        "IMAP; SMTP",
+        "IMAP; HTML"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292556,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "8e46be5d-ba36-4458-a451-27af39fad6a9",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "69. Prenos súborov na internete umožňuje protokol:",
+      "answer": "FTP",
+      "wrongAnswers": [
+        "SMTP",
+        "IMAP",
+        "POP3"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292557,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "11627e07-1534-47ac-9a10-d0d69e0b5d5b",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "70. Z hľadiska rozlohy je najmenšia sieť:",
+      "answer": "PAN",
+      "wrongAnswers": [
+        "LAN",
+        "MAN",
+        "WAN"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292558,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "3bf248ec-6164-4b25-a37d-d81b57fcd47e",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "71. Z hľadiska rozlohy je najväčšia sieť:",
+      "answer": "WAN",
+      "wrongAnswers": [
+        "LAN",
+        "PAN",
+        "MAN"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292559,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "9210212d-1c6c-41ce-825e-be42b9da89c0",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "72. Použitie prenajatého prenosového média je charakteristické pre sieť:",
+      "answer": "WAN",
+      "wrongAnswers": [
+        "PAN",
+        "LAN",
+        "žiadnu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292560,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "950ed33d-257d-4970-999d-40a706614638",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "73. Topológia založená na centrálnom uzle je:",
+      "answer": "hviezdicová",
+      "wrongAnswers": [
+        "zbernicová",
+        "kruhová",
+        "bunková"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292561,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "2bc93888-3b91-4ed1-8ee1-7bf44b82966d",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "74. Na prepojenie počítačov do hviezdy sa používa (viac odpovedí):",
+      "answer": "switch (prepínač); hub (rozbočovač)",
+      "wrongAnswers": [
+        "repeater; modem",
+        "switch (prepínač); repeater",
+        "switch (prepínač); modem"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Starý ťahák uvádzal len hub; dnes sa používa hlavne switch.",
+      "createdAt": 1796491292562,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "689ea0a8-a4bb-4e4b-ac19-a5d4d395d76f",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "75. Pojem Access Point súvisí s topológiou:",
+      "answer": "bunkovou (bezdrôtovou)",
+      "wrongAnswers": [
+        "zbernicovou",
+        "kruhovou",
+        "stromovou"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292563,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "8b49f915-e06a-48b7-80b9-99eb4d1e6b7f",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "76. Repeater:",
+      "answer": "nemá žiadnu inteligenciu, signál iba zosilňuje/obnovuje",
+      "wrongAnswers": [
+        "hľadá najvhodnejšiu cestu",
+        "prekladá mená",
+        "filtruje podľa MAC adries"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292564,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "33227cc5-258a-44e3-8c9e-9e0c0754ea61",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "77. Router (smerovač):",
+      "answer": "dokáže vyhľadať najvhodnejšiu cestu pre paket medzi sieťami",
+      "wrongAnswers": [
+        "iba zosilňuje signál",
+        "je typ kábla",
+        "je klient"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292565,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5543486b-324e-43b8-b70d-92434debcc59",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "78. Sieťová karta:",
+      "answer": "umožňuje pripojenie počítača k prenosovému médiu",
+      "wrongAnswers": [
+        "chráni počítač pred útokmi",
+        "je typ servera",
+        "prekladá mená na IP"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292566,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "7c2db433-7750-4c14-ab29-a8166e285a62",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "79. Konektor RJ-45 sa používa pri:",
+      "answer": "krútenej dvojlinke (ethernet)",
+      "wrongAnswers": [
+        "optickom vlákne",
+        "koaxiálnom kábli",
+        "telefónnej linke (RJ-11)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292567,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "3ade3c0f-69fc-42b6-8008-68b6053ad1fa",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "80. Šírka pásma je:",
+      "answer": "prenosová kapacita kanála",
+      "wrongAnswers": [
+        "veľkosť disku",
+        "počet počítačov v sieti",
+        "dĺžka kábla"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292568,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "154590f0-fc1c-447b-ba6b-23988fc4cc5f",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "81. Šírka pásma sa udáva v:",
+      "answer": "bit/s",
+      "wrongAnswers": [
+        "bajtoch",
+        "Hz na disku",
+        "metroch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292569,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "c4f6cd20-ef97-4ceb-b791-e3c8038c66eb",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "82. Signál je:",
+      "answer": "fyzikálna veličina premenná v čase",
+      "wrongAnswers": [
+        "statická veličina nezávislá od času",
+        "typ protokolu",
+        "sieťové zariadenie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292570,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b188d05a-55a6-4dc4-a0d1-09ac5af7e701",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "83. Kanál je:",
+      "answer": "súhrn prostriedkov na prenos signálu medzi dvoma bodmi jedným smerom",
+      "wrongAnswers": [
+        "obojsmerný viacbodový spoj",
+        "topológia",
+        "server"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292571,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "8d1bd7e9-e7d7-49f1-b5e7-6feb20ccaaf3",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "84. Sieť typu Broadband charakterizuje:",
+      "answer": "širokopásmový kanál s viacerými signálmi naraz",
+      "wrongAnswers": [
+        "prenos len jedným signálom",
+        "iba bezdrôtový prenos",
+        "iba optika"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292572,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "b01849d0-2fbd-404f-b598-c050e1710d3e",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "85. HTML znamená:",
+      "answer": "HyperText Markup Language – hypertextový značkovací jazyk",
+      "wrongAnswers": [
+        "programovací jazyk s cyklami a podmienkami",
+        "typ siete",
+        "grafický formát"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Pôvodne: „Hypertext je text napísaný hyper písmom“ – nezmysel. HTML je značkovací, nie programovací jazyk.",
+      "createdAt": 1796491292574,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "60e89c6e-34ec-48cc-95f2-131861b9032f",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "86. Úlohy troch základných technológií webu (viac odpovedí):",
+      "answer": "HTML – štruktúra a význam obsahu; CSS – vzhľad a rozloženie; JavaScript – správanie a interaktivita",
+      "wrongAnswers": [
+        "HTML – štruktúra a význam obsahu; CSS – vzhľad a rozloženie; CSS – databáza stránky",
+        "HTML – štruktúra a význam obsahu; JavaScript – správanie a interaktivita; CSS – databáza stránky",
+        "CSS – vzhľad a rozloženie; JavaScript – správanie a interaktivita; CSS – databáza stránky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292575,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ae929b08-fe86-4a42-974b-cd4187544ac4",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "87. WWW a internet:",
+      "answer": "WWW je jedna zo služieb internetu, internet je infraštruktúra",
+      "wrongAnswers": [
+        "sú to synonymá",
+        "internet je služba WWW",
+        "WWW je typ kábla"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292576,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "0481b85f-32db-49df-b2d4-4b25d819afb2",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "88. HTML dokument je:",
+      "answer": "textový súbor – dá sa písať v editore a zobraziť v prehliadači",
+      "wrongAnswers": [
+        "binárny súbor, ktorý sa dá otvoriť len v prehliadači",
+        "obrázok",
+        "databáza"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Na zobrazenie stačí prehliadač, pripojenie na internet nie je potrebné.",
+      "createdAt": 1796491292577,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "c542f0aa-36d7-49a8-840c-b8db2db26212",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "89. Štandardná prípona HTML súborov je:",
+      "answer": ".html (staršie .htm)",
+      "wrongAnswers": [
+        ".txt",
+        ".css",
+        ".exe"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292578,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "0c950c03-809a-429c-a93d-efa67fcec5a2",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "90. Meno štartovného (úvodného) súboru webu je zvyčajne:",
+      "answer": "index.html",
+      "wrongAnswers": [
+        "start.exe",
+        "begin.htm",
+        "home.txt"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292579,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "f0d3597c-c157-4758-9edc-04406e5affe4",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "91. Moderný HTML dokument začína deklaráciou:",
+      "answer": "<!DOCTYPE html>",
+      "wrongAnswers": [
+        "<html5>",
+        "<?xml?>",
+        "<head>"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292580,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "ed2fd452-e0d2-4e14-ba30-df65e4d4bf7b",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "92. Viditeľný obsah stránky je v elemente:",
+      "answer": "<body>",
+      "wrongAnswers": [
+        "<head>",
+        "<meta>",
+        "<title>"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292581,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d5d7a045-0262-44ad-b36b-6a5513c39ccf",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "93. Element <head> obsahuje:",
+      "answer": "metadáta (charset, title, odkaz na CSS) – nie sú viditeľné v obsahu",
+      "wrongAnswers": [
+        "hlavný nadpis stránky",
+        "navigáciu",
+        "pätičku stránky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292582,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "1bcb5d1c-da82-497e-b5b5-7741fefa4b3c",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "94. Hodnoty atribútov HTML sa zapisujú:",
+      "answer": "v úvodzovkách \"\" v otváracej značke",
+      "wrongAnswers": [
+        "v okrúhlych zátvorkách ()",
+        "v hranatých zátvorkách []",
+        "v zložených zátvorkách {}"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292583,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "88801b17-721c-481f-bd71-cc2ae0f446f4",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "95. Komentár v HTML sa zapisuje:",
+      "answer": "<!-- komentár -->",
+      "wrongAnswers": [
+        "// komentár",
+        "/* komentár */",
+        "# komentár"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Komentár sa nezobrazí na stránke, ale je viditeľný v zdrojovom kóde.",
+      "createdAt": 1796491292584,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "2d1b49a2-f5ca-46bf-8765-a497d3a24ab7",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "96. Nadpisy <h1> – <h6> vyjadrujú:",
+      "answer": "hierarchiu obsahu (veľkosť sa nastavuje v CSS)",
+      "wrongAnswers": [
+        "iba veľkosť písma",
+        "farbu textu",
+        "tabuľky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Na stránke má byť práve jeden <h1>.",
+      "createdAt": 1796491292585,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "c10b7f99-4e00-489f-97d2-7a3d6b405089",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "97. Element <a href=\"...\"> vytvára:",
+      "answer": "hypertextový odkaz",
+      "wrongAnswers": [
+        "obrázok",
+        "tabuľku",
+        "odsek"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292586,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "47014952-a292-44ce-b9cf-31cb8782385f",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "98. Prázdne (void) elementy bez zatváracej značky sú (viac odpovedí):",
+      "answer": "<img>; <br>; <input>",
+      "wrongAnswers": [
+        "<img>; <br>; <p>",
+        "<img>; <p>; <input>",
+        "<br>; <p>; <input>"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292587,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "66ad6410-8aa6-49aa-a971-22d034ffe069",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "99. Atribút alt v <img>:",
+      "answer": "alternatívny text obrázka (prístupnosť, čítačky obrazovky)",
+      "wrongAnswers": [
+        "šírka obrázka",
+        "odkaz na stránku",
+        "farba rámika"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292588,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "28f1fc05-5613-4a18-bad4-08840c29533d",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "100. Text na stred riadku sa dnes zarovná:",
+      "answer": "v CSS: text-align: center",
+      "wrongAnswers": [
+        "značkou <center>",
+        "atribútom align v <body>",
+        "značkou <middle>"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Starý ťahák: <center> – v HTML5 je zastaraný.",
+      "createdAt": 1796491292589,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "96fb30e7-ba2e-4c78-a386-206cc2ccfd00",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "101. Externý CSS súbor sa pripája:",
+      "answer": "<link rel=\"stylesheet\" href=\"style.css\"> v <head>",
+      "wrongAnswers": [
+        "<css src=\"style.css\">",
+        "<style href=\"style.css\"> v <body>",
+        "<script src=\"style.css\">"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292590,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "07339465-9fa5-446f-97f6-8f98e1f59b85",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "102. Odporúčaný formát farby na webe je:",
+      "answer": "RGB, napr. hex #RRGGBB",
+      "wrongAnswers": [
+        "CMYK",
+        "Pantone",
+        "iba názvy farieb"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292591,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "5c1a0145-65cc-4142-a437-df9ce595aeec",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "103. Najväčšiu prioritu formátovania v tabuľke má formátovanie:",
+      "answer": "bunky",
+      "wrongAnswers": [
+        "tabuľky",
+        "riadku",
+        "stĺpca"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292592,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "66fff570-eb10-47d8-9828-89822c06e56e",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "104. Tabuľka v HTML sa vytvára:",
+      "answer": "po riadkoch (<tr>, v nich bunky <td>)",
+      "wrongAnswers": [
+        "po stĺpcoch",
+        "po bunkách bez riadkov",
+        "iba v CSS"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292593,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "058bae61-da60-46c5-a254-53a10ee4d752",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "105. Vo formulári <input type=\"password\">:",
+      "answer": "zobrazí zadávané znaky ako bodky/hviezdičky",
+      "wrongAnswers": [
+        "zašifruje heslo na serveri",
+        "odošle formulár",
+        "vytvorí tlačidlo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292594,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "dc8ca777-a4b5-443c-9335-18129794ee5c",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "106. Obrázkový formát BMP nie je vhodný na web, lebo:",
+      "answer": "súbory sú veľké (bez kompresie)",
+      "wrongAnswers": [
+        "nepodporuje farby",
+        "je animovaný",
+        "je vektorový"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292595,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "759d3952-7832-4a56-99fa-697df890d121",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "107. Výhoda formátu GIF:",
+      "answer": "umožňuje jednoduché animácie",
+      "wrongAnswers": [
+        "fotografická kvalita",
+        "CMYK",
+        "alfa kanál"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292596,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "d3e19cd3-78dc-441b-b68e-e7997254c072",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "108. Výhoda formátu JPG:",
+      "answer": "najlepší pomer kvalita/veľkosť pri fotografiách",
+      "wrongAnswers": [
+        "animácie",
+        "priehľadnosť",
+        "bezstratová kompresia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292597,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "1532edb2-0827-4aac-b01c-342199c73ad5",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "109. Výhoda formátu PNG:",
+      "answer": "bezstratová kompresia a priehľadnosť",
+      "wrongAnswers": [
+        "animácie",
+        "CMYK",
+        "najmenšie súbory pri fotkách"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292598,
+      "updatedAt": 1796491292485
+    },
+    {
+      "id": "45002002-5cb4-410b-bb3e-a76318d980cb",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "110. HTTPS oproti HTTP:",
+      "answer": "šifruje prenos (TLS)",
+      "wrongAnswers": [
+        "je rýchlejší vždy",
+        "nepotrebuje server",
+        "je to jazyk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796491292599,
+      "updatedAt": 1796491292485
+    }
+  ]
+}

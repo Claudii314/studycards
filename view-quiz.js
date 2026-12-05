@@ -28,12 +28,13 @@ App.views.quiz = async function(root, params) {
     chosen: null,
     correct: 0
   };
-  const randomSize = params.random ? set.options.randomQuiz : 0;
+  const sizes = [].concat(set.options.randomQuiz || []);
+  const randomSize = params.random ? params.n || sizes[0] || 20 : 0;
   let poolInfo = null;
   function start() {
     let list = shuffle(quizCards);
     if (randomSize) {
-      const r = App.study.nextRandom(set.subjectId, quizCards, randomSize);
+      const r = App.study.nextRandom(set.poolKey || set.subjectId, quizCards, randomSize);
       list = r.cards;
       poolInfo = r;
     }

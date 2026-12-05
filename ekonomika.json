@@ -1,0 +1,778 @@
+{
+  "format": "studycards-subject",
+  "version": 1,
+  "publishedAt": "2026-12-05T20:07:46.513Z",
+  "subjects": [
+    {
+      "id": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Ekonomika",
+      "createdAt": 1796336902093,
+      "updatedAt": 1796336902093,
+      "options": {
+        "randomQuiz": 30
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "subjectId": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Testové otázky 1–24",
+      "createdAt": 1796336902200,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "subjectId": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Testové otázky 25–47",
+      "createdAt": 1796336902225,
+      "updatedAt": 1796336902093
+    }
+  ],
+  "cards": [
+    {
+      "id": "43cd3e7d-59d1-4b59-8774-0156751c0ef3",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi závislé znaky podniku nepatri",
+      "answer": "nadriadený orgán",
+      "wrongAnswers": [
+        "kombinacia výrobných faktorov",
+        "autonómia",
+        "ziskovosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902201,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "960184fe-d976-4fda-8991-fcfa16c70e93",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Na ovplyvňovanie celkovej úrovne a štruktúry produkcie a zamestnanosti používa vládne výdavky a dane:",
+      "answer": "fiškálna politika",
+      "wrongAnswers": [
+        "monetárna politika",
+        "zahranično-obchodná politika",
+        "cenovo-dôchodková politika"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902202,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0f034e71-2f4b-4c47-a6bc-454f8174ee9f",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi mimoekonomické ciele z hľadiska obsahu nepatria ciele:",
+      "answer": "identické",
+      "wrongAnswers": [
+        "ekologické",
+        "etické",
+        "sociálne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902203,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "10dc4303-da51-489f-a0a7-6593f6e509e5",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Krivka ponuky je:",
+      "answer": "vpravo nahor stupajúca",
+      "wrongAnswers": [
+        "vpravo nadol klesajúca",
+        "priamka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902204,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "c181a461-145c-4933-9f4d-2e3993c9cd70",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi kapitálové spoločnosti, ktoré musia vložiť pri začatí podnikania základné imanie, patria:",
+      "answer": "akciová spoločnosť s ručením obmedzeným",
+      "wrongAnswers": [
+        "družstvá",
+        "komanditná spoločnosť a verejná obchodná spoločnosť",
+        "akciová spoločnosť a komanditná spoločnosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902205,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ece79d4e-e17b-4cca-ace3-60065767877d",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Peňažným ocenením výrobných faktorov vynaložených na výkony je definícia pre:",
+      "answer": "náklady",
+      "wrongAnswers": [
+        "výnosy",
+        "majetok",
+        "kapitál"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902206,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a0684f40-ade9-4052-ba97-6db7beee9922",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Priamka, ktorá pozostáva z množstva bodov, kde každý bod predstavuje rovnaké náklady vzniknuté rôznymi kombináciami práce a kapitálu sa nazýva:",
+      "answer": "izokosta",
+      "wrongAnswers": [
+        "izokvanta",
+        "krivka dopytu",
+        "krivka ponuky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902207,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "853fd9b3-983f-438f-ba65-92629f39bddb",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Vzťah produkčnej funkcie Q=f(K, L) vyjadruje:",
+      "answer": "závislosť medzi kombináciou inputov a maximálne dosiahnuteľným množstvom outputu",
+      "wrongAnswers": [
+        "závislosť medzi kombináciou outputov a maximálne dosiahnuteľným množstvom outputu",
+        "maximálny objem outputov",
+        "maximálny objem inputov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902208,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "9889c459-8ae5-415e-9b23-d57f371df5c1",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Sústavná činnosť vykonávaná samostatne podnikateľom vo vlastnom mene a na vlastnú zodpovednosť za účelom dosiahnutia zisku je:",
+      "answer": "podnikanie",
+      "wrongAnswers": [
+        "ekonomika",
+        "podnik"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902209,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "3cc33b75-1bb0-447c-89f0-1e40f4e8300d",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Základné imanie akciovej spoločnosti je:",
+      "answer": "25 000€",
+      "wrongAnswers": [
+        "35 000€",
+        "5000€",
+        "20000€"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902210,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f2e8b8fa-6ff5-4915-bec3-28ff49326933",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Krátke ekonomické cykly trvajú:",
+      "answer": "3-5 rokov",
+      "wrongAnswers": [
+        "do jedného roka",
+        "1-3 roky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902211,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b8f780e1-9f59-4121-aeab-f97fb8fa6bbd",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Štruktúru zdrojov, z ktorých bol zaobstaraný majetok podniku, nazývame:",
+      "answer": "kapitál",
+      "wrongAnswers": [
+        "vynosy",
+        "majetok",
+        "náklady"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902212,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f1e8cd79-ecc9-4a3a-9a8f-cefc0805f87c",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Rozhodnutia spotrebiteľov o kupovanom množstve tovarov v závislosti od jeho ceny tvoria:",
+      "answer": "dopyt",
+      "wrongAnswers": [
+        "majetok podniku",
+        "trh",
+        "izokostu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902213,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "467f02df-09e0-41f7-ae88-d4012d4e554a",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Ak zmena ceny vyvolá menšiu zmenu objemu dopytu a platí, že ED < 1, hovoríme o:",
+      "answer": "neelastickom dopyte",
+      "wrongAnswers": [
+        "jednotkovej elasticite dopytu",
+        "elastickom dopyte",
+        "dokonale elastickom dopyte"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902214,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7ad8361e-a3be-47bb-8c53-62364eaace46",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Do správnej réžie v kalkulačnom vzorci nákladov patria:",
+      "answer": "nákladové položky súvisiace s riadením podniku, závodu alebo iného útvaru – platy riadiacich pracovníkov",
+      "wrongAnswers": [
+        "spotreby surovín, základného materiálu, kooperovaných výrobkov, polotovarov",
+        "náklady, ktoré sa nezahťňajú do predchádzajúcich priamych nákladov",
+        "nákladové položky súvisiace s riadením a obsluhou výroby"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902215,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "0fc04d58-2120-43c7-9a15-8002f4a67ade",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi vonkajšie faktory konkurencie schopnosti NEPATRÍ:",
+      "answer": "podpora štátnych orgánov",
+      "wrongAnswers": [
+        "vyjednávacia sila dodávateľov",
+        "kvalifikácia pracovníkov",
+        "trhy produktov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902216,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "29ab061c-a247-44f5-9b3b-910dc5e9f217",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Pokiaľ ceny rastú dvojcifernou alebo trojcifernou mierou hovoríme o inflácii:",
+      "answer": "hyperinflacii",
+      "wrongAnswers": [
+        "miernej",
+        "cválajúcej"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902217,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8b16ace4-694f-42da-bd37-2ddaed490e90",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Miesto, kde sa realizuje výmena tovarov ako špecifického ekonomického vzťahu medzi predávajúcim a kupujúcim nazývame:",
+      "answer": "trh",
+      "wrongAnswers": [
+        "konkurencia",
+        "letisko",
+        "podnik"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902218,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "d534bc8a-a3f1-4015-b8c1-0e326d21c64c",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi krátkodobý majetok nepatria:",
+      "answer": "dlhodobý hmotný majetok",
+      "wrongAnswers": [
+        "zásoby",
+        "krátkodobý finančný majetok",
+        "krátkodobé pohľadávky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902219,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7c6d0a54-2af5-4600-8123-04e372e0b2ef",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Peniaze emitované bankou na základe krytia zlatom a vymeniteľné za zlato, alebo emitované na základe krytia obchodnými zmenkami nazývame:",
+      "answer": "bankovky",
+      "wrongAnswers": [
+        "tovarové peniaze",
+        "štátovky",
+        "obeživo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902220,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "afa4d0c9-ea72-4434-8632-4f7256a08054",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi základné definície ekonómii NEPATRÍ:",
+      "answer": "cieľavedomá praktická hospodárska činnosť, ktorej cieľom je výroba, rozdeľovanie, výmena a spotreba statkov",
+      "wrongAnswers": [
+        "veda, ktorá skúma, analyzuje a opisuje spôsob, ako ľudia používajú vzácne obmedzené zdroje",
+        "najmladšia veda súčasnosti",
+        "spoločenská veda, ktorá skúma hospodárske aspekty života spoločnosti, motívy a spôsoby rozhodovania jednotlivcov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902221,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b162bfa8-aeaa-416e-a8f0-1b7c4d86dd4e",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Podľa charakteru výsledku členíme podniky na:",
+      "answer": "podniky výrobné a podniky služieb",
+      "wrongAnswers": [
+        "primárny, sekundárny, terciálny a kvartálny sektor",
+        "priemysel a terciálny sektor",
+        "predmetovo a technologicky špecializované podniky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902222,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "12070a03-d078-48d3-89b8-8c937fded3f0",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "K spojeniu výrobných faktorov a k ich premene ako vstupov na rôžne druhy výstupov, t.j. výrobkov a služieb, dochádza v rámci:",
+      "answer": "transformičneho procesu",
+      "wrongAnswers": [
+        "predaja",
+        "životného cyklu podnik",
+        "obstarovania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902223,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "2647719a-6063-4d5a-8cd8-184c2148ee09",
+      "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+      "question": "Medzi metódy výpočtu HDP nepatrí:",
+      "answer": "fiškalna metoda",
+      "wrongAnswers": [
+        "dôchodková – príjmová metóda",
+        "výrobná metóda",
+        "produktová — výdavková metóda"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902224,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "7ebad874-a567-4c2e-a39a-0ef1f3fb7b81",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi orgány akciovej spoločnosti nepatrí:",
+      "answer": "konatiela",
+      "wrongAnswers": [
+        "valné zhromaždenie",
+        "predstavenstvo",
+        "dozorná rada"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902226,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "39cbef5a-f29a-473a-8877-f2649ae6d555",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "So zmenami v úrokovej miere sa vyznačujú ekonomické cykly:",
+      "answer": "stredne",
+      "wrongAnswers": [
+        "dlhe",
+        "kratke"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902227,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a90b5254-89c1-421b-a7c0-d93d94340818",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi orgány družstva nepatrí:",
+      "answer": "kontrolna komisia",
+      "wrongAnswers": [
+        "valné zhromaždenie",
+        "členská schôdza",
+        "predstavenstvo"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902228,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "30de36cf-ae90-421d-b30f-9b392ee83f14",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi predstaviteľov smeru známeho ako Klasická ekonómia NEPATRÍ:",
+      "answer": "Francois Quesnay",
+      "wrongAnswers": [
+        "Wiliam Petty",
+        "David Ricardo",
+        "Adam Smith"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902229,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "db84ca29-ef7e-4791-83b0-f43beef5a2e5",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "V rámci klasifikácie podnikov podľa právnej formy medzi osobitné formy podnikania patrí:",
+      "answer": "družstvo",
+      "wrongAnswers": [
+        "komanditná spoločnosť",
+        "akciová spoločnosť",
+        "živnosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902230,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b8d940c5-ce75-4b6d-8cb6-f03954cad851",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Náklady, ktorých úhrnná výška za podnik sa pri meniacom sa objeme výkonov buď vôbec nemení, nazývame:",
+      "answer": "fixne",
+      "wrongAnswers": [
+        "progresívne",
+        "variabilné",
+        "degresívne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902231,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "cb3ae143-76bd-4b5d-911f-098059a31fb2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi základné veličiny, ktorými posudzujeme makroekonomickú činnosť, nepatrí:",
+      "answer": "dovoz",
+      "wrongAnswers": [
+        "celková produkcia",
+        "zamestnanosť",
+        "inflácia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902232,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "034b755d-c6a9-4b9a-9c2f-d774bdd377d2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Hodnotu výstupu vyjadruje a meria v danom časovom období v stálych cenách základného roka makroekonomický ukazovateľ nazývany:",
+      "answer": "reálny HDP",
+      "wrongAnswers": [
+        "nominálny HDP",
+        "inflacia",
+        "osobný dôchodok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902233,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b2e9d35b-0552-44b5-b9ff-547dab1e04d7",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Nezamestnanosť, ktorá vzniká ako dôsledok neustáleho pohybu ľudí medzi pracovnými miestami, oblasťami alebo rôznymi etapami životného cyklu, sa nazýva:",
+      "answer": "frikčna",
+      "wrongAnswers": [
+        "cyklicka",
+        "štruktúrna"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902234,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "8e6e2ef6-457d-43f2-8b56-a014a1c7e78b",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Nominálny časový fond vypočítame:",
+      "answer": "ako súčin kalendárneho počtu dní v roku a 24 hodín",
+      "wrongAnswers": [
+        "z využiteľného časového fondu odpočítaním plánovaných prestojov.",
+        "z nominálneho časového fondu odpočítaním plánovaných prestojov.",
+        "z kalendárneho časového fondu odpočítaním nepracovných dní"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902235,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "071a1fe2-a2eb-4ec5-99cd-038baeaabd0b",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Krivka dopytu, ktorá ukazuje za akú cenu sú spotrebitelia ochotní kúpiť určité množstvo určitého tovaru:",
+      "answer": "je klesajúca",
+      "wrongAnswers": [
+        "je stúpajúca",
+        "má tvar Gaussovej krivky",
+        "je priamka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902236,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a5f5ec3c-a2c7-44bf-b515-3a827f16cd00",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Medzi formy nedokonalej konkurencie NEPATRÍ:",
+      "answer": "dokonala konkurencia",
+      "wrongAnswers": [
+        "oligopol",
+        "monopolistická konkurencia",
+        "monopol"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902237,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "fd12812a-d0b5-47b2-b91c-84ac3968a6d2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Podľa charakteru produktu členíme leteckých dopravcov na:",
+      "answer": "klasických a nízkonákladových",
+      "wrongAnswers": [
+        "pravidelných a nepravidelných",
+        "osobných a tovarových",
+        "medzinárodných a vnútroštátnych"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902238,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "5cf85176-4b57-4296-9c0a-03ceb4a08f65",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Vzťah produkčnej funkcie Q=f(K,L) vyjadruje:",
+      "answer": "závislosť medzi kombináciou inputov a maximálne dosiahnuteľným množstvom outputu",
+      "wrongAnswers": [
+        "Závislosť medzi kombináciou outputov a maximálne dosiahnuteľným množstvom outputu",
+        "Maximálny objem outputov",
+        "Maximálny objem inputov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902239,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "da318410-582f-43da-b25a-4e6996abff89",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Efektívne zabezpečenie predpokladaného priebehu hlavných, pomocných a obslužných výrobných a nevýrobných procesov surovinami, materiálom a výrobkami je v rámci transformačného procesu základnou funkciou fázy:",
+      "answer": "nákupu",
+      "wrongAnswers": [
+        "predaja",
+        "výroby",
+        "finančnej sféry"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902240,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "38621aaf-6a7f-4df7-9499-9f1337e4d0f6",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Základným ukazovateľom úrovne produkcie krajiny je:",
+      "answer": "hrubý domáci produkt",
+      "wrongAnswers": [
+        "inflácia",
+        "osobný dôchodok",
+        "nezamestnanosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902241,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "f897215c-a859-4677-ae43-35e9394498e2",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Z hľadiska primárnosti výrobného faktora členíme podniky na:",
+      "answer": "pracovne, kapitálovo a materiálovo náročné podniky",
+      "wrongAnswers": [
+        "výrobné podniky a podniky služieb",
+        "podniky s hromadnou, sériovou a kusovou výrobou",
+        "pracovne a technologicky náročné podniky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902242,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "ea3b80c4-8012-4ce8-964a-2dbd24b01d0c",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Postupným pridávaním premenlivého množstva dodatočných jednotiek výrobného zdroja k fixnému množstvu iného výrobného zdroja, veľkosť dodatočného výstupu klesá je definícia pre:",
+      "answer": "zákon klesajúcich výnosov",
+      "wrongAnswers": [
+        "ekonomickú triádu",
+        "zákon rastúcich relatívnych nákladov",
+        "Zákon vzácnosti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902243,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "865dec1a-d2f8-40ab-a060-9bad60f1911d",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Vzostupné a zostupné pohyby reálneho hrubého domáceho produktu, zamestnanosti, cien a úrokových sadzieb v časovom vývoji vytvárajú:",
+      "answer": "ekonomické cykly",
+      "wrongAnswers": [
+        "ekonómiu",
+        "ponuku",
+        "infláciu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902244,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "fa9d7b75-2225-4085-b526-26986f05ca07",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Makroekonomický jav, ktorý sa prejavuje dlhodobým rastom cenovej hladiny tovarov a služieb a znižovaním kúpnej sily peňažných jednotiek, nazývame:",
+      "answer": "inflácia",
+      "wrongAnswers": [
+        "ekonomický cyklus",
+        "nezamestnanosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902245,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "a24b6d9e-cfcd-4dd4-a9c9-a4ab240df2b7",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Krátke ekonomické cykly nazývame:",
+      "answer": "Kitchinove",
+      "wrongAnswers": [
+        "Kondratievove",
+        "Juglarove"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902246,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "88be8dc0-0cd7-45b7-bd89-567af500e19e",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Variabilné náklady, ktorým so vzrastajúcim objemom produkcie rastie úhrnná výška nákladov, ale pomalšie ako objem, nazývame:",
+      "answer": "degresívne",
+      "wrongAnswers": [
+        "progresívne",
+        "regresívne",
+        "proporcionálne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902247,
+      "updatedAt": 1796336902093
+    },
+    {
+      "id": "b695d137-e568-47e1-8c17-1aae6af50cf4",
+      "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
+      "question": "Prostriedky, ktoré podnik obstaráva, používa a s ktorými vo vlastnom záujme hospodári, nazývame:",
+      "answer": "majetok",
+      "wrongAnswers": [
+        "výnosy",
+        "kapitál",
+        "náklady"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796336902248,
+      "updatedAt": 1796336902093
+    }
+  ]
+}

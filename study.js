@@ -4,14 +4,19 @@ App.study = function() {
     if (params.scope === "subject") {
       const subject = await repo.getSubject(params.id);
       if (!subject) return null;
-      const groups = await repo.listGroups(subject.id);
+      let groups = await repo.listGroups(subject.id);
+      const pick = params.groups ? new Set(params.groups) : null;
+      if (pick) groups = groups.filter(g => pick.has(g.id));
       const cards = [];
       for (const g of groups) cards.push(...await repo.listCards(g.id));
       const backHref = "#/subject/" + encodeURIComponent(subject.id);
+      const sections = subject.options && subject.options.sections || [];
+      const label = !pick ? "все группы" : sections.filter(x => x.groups.some(id => pick.has(id))).map(x => x.name).concat(groups.filter(g => !sections.some(x => x.groups.includes(g.id))).map(g => g.name)).join(", ");
       return {
-        title: subject.name + ": все группы",
+        title: subject.name + ": " + (label || "выбранные группы"),
         scope: "subject",
         subjectId: subject.id,
+        poolKey: subject.id + (pick ? "|" + groups.map(g => g.id).sort().join(",") : ""),
         options: subject.options || {},
         cards: cards,
         backHref: backHref,

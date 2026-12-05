@@ -1,3 +1,21 @@
+(function() {
+  const root = document.documentElement;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  function apply(t) {
+    root.dataset.theme = t;
+    if (meta) meta.setAttribute("content", t === "dark" ? "#121118" : "#4F3BDB");
+  }
+  apply(root.dataset.theme === "dark" ? "dark" : "light");
+  const btn = document.getElementById("theme-toggle");
+  if (btn) btn.addEventListener("click", () => {
+    const t = root.dataset.theme === "dark" ? "light" : "dark";
+    apply(t);
+    try {
+      localStorage.setItem("studycards.theme", t);
+    } catch (e) {}
+  });
+})();
+
 (async function() {
   try {
     await App.db.open();
@@ -34,7 +52,7 @@
   try {
     const r = await App.sync.pull();
     if (r.status === "updated") {
-      const busy = /\/(flashcards|quiz|exam)$/.test(location.hash) || location.hash === "#/author" || location.hash === "#/backup" || document.querySelector("dialog[open]");
+      const busy = /\/(flashcards|quiz|random-quiz|exam)(\?|$)/.test(location.hash) || location.hash === "#/author" || location.hash === "#/backup" || document.querySelector("dialog[open]");
       if (!busy) App.router.render();
       App.ui.toast("Общие карточки обновлены");
     } else if (r.status === "invalid") {
