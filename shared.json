@@ -6,37 +6,37 @@
     {
       "subject": "f99d15d1-281a-4a70-b8bd-3e8ce0fcec4c",
       "name": "Letecké právo – 1. časť",
-      "file": "data/letecke-pravo-1.json"
+      "file": "letecke-pravo-1.json"
     },
     {
       "subject": "3d5a73a0-cbc5-410d-997b-48984a1e0cae",
       "name": "LDI – Letiská a dopravná infraštruktúra",
-      "file": "data/ldi.json"
+      "file": "ldi.json"
     },
     {
       "subject": "75b2cd75-2d75-4578-8f41-ab6207b1e050",
       "name": "Letecká angličtina",
-      "file": "data/letecka-anglictina.json"
+      "file": "letecka-anglictina.json"
     },
     {
       "subject": "0b402e99-9b8e-4177-aace-8480d07d62bd",
       "name": "Letecké právo – 2. časť",
-      "file": "data/letecke-pravo-2.json"
+      "file": "letecke-pravo-2.json"
     },
     {
       "subject": "843e8318-929d-4634-8ad2-6cef2ed7f83f",
       "name": "Organizácia leteckej dopravy",
-      "file": "data/old.json"
+      "file": "old.json"
     },
     {
       "subject": "460c41b4-7393-4658-b374-17a91c9fa3d9",
       "name": "Ekonomika",
-      "file": "data/ekonomika.json"
+      "file": "ekonomika.json"
     },
     {
       "subject": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
       "name": "Informatika",
-      "file": "data/informatika.json"
+      "file": "informatika.json"
     }
   ]
 }
