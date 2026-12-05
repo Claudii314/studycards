@@ -1,7 +1,7 @@
 {
   "format": "studycards-shared",
   "version": 1,
-  "publishedAt": "2026-12-05T17:21:32.485Z",
+  "publishedAt": "2026-12-05T19:35:58.433Z",
   "subjects": [
     {
       "id": "f99d15d1-281a-4a70-b8bd-3e8ce0fcec4c",
@@ -260,6 +260,13 @@
       "name": "5. HTML a CSS (podľa prednášky)",
       "createdAt": 1796491292573,
       "updatedAt": 1796491292485
+    },
+    {
+      "id": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "subjectId": "843e8318-929d-4634-8ad2-6cef2ed7f83f",
+      "name": "Test — otázky a odpovede (1–81)",
+      "createdAt": 1796499358433,
+      "updatedAt": 1796499358433
     }
   ],
   "cards": [
@@ -10668,6 +10675,1302 @@
       "note": "",
       "createdAt": 1796491292599,
       "updatedAt": 1796491292485
+    },
+    {
+      "id": "39721f7a-a0b2-4445-bffc-5eee8f9f8cf6",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzi hlavné kategórie POL nepatrí:",
+      "answer": "passenger service",
+      "wrongAnswers": [
+        "air traffic management",
+        "flight operations",
+        "maintenance"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358434,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "d5669c37-c0b7-420b-acd9-5c675c9457df",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "V ktorom roku bola podpísaná Varšavská zmluva?",
+      "answer": "1929",
+      "wrongAnswers": [
+        "1919",
+        "1944",
+        "1955"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358435,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "1415898c-5a75-41bf-ba60-84909ecf1b2d",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ak by bolo cieľom optimalizovať letové trate, znížiť emisie CO2 prostredníctvom efektívneho riadenia letovej prevádzky a podporiť modernizáciu ATM systémov, ktorá organizácia by mala kľúčovú úlohu?",
+      "answer": "CANSO",
+      "wrongAnswers": [
+        "IATA",
+        "ACI",
+        "ICAO"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358436,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "54d56a27-a7cc-439f-bd94-610687a0c7b7",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Kde sa zverejňuje oznámenie o vydaní leteckého predpisu?",
+      "answer": "Vestník ministerstva a AIC",
+      "wrongAnswers": [
+        "Zbierka zákonov SR a NOTAM",
+        "Obchodný vestník a AIP",
+        "Úradný vestník EÚ a METAR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358437,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9e2cf760-0c8c-4758-affa-861c6b63235e",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Informovať príslušné organizácie o lietadlách, po ktorých sa má pátrať alebo ktorým sa má poskytnúť záchranná služba je úlohou:",
+      "answer": "Ministerstva dopravy SR",
+      "wrongAnswers": [
+        "Dopravného úradu",
+        "Leteckých prevádzkových služieb SR",
+        "Ministerstva vnútra SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358438,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "47678aa9-e4e0-468e-99f9-366ec9e49bf4",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Základným princípom NATO je:",
+      "answer": "Kolektívna obrana",
+      "wrongAnswers": [
+        "Hospodárska spolupráca",
+        "Neutralita členských štátov",
+        "Voľný pohyb osôb"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358439,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "53ac17b1-3d26-49f8-97c1-d7bef0a8e6da",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Čo znamená skratka ETRC?",
+      "answer": "European Travel Retail Confederation",
+      "wrongAnswers": [
+        "European Transport Regulation Council",
+        "European Travel Research Centre",
+        "European Tourism and Recreation Committee"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358440,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9a73cc61-63dc-4af4-9bd3-300c6c247e15",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Hmotné vymedzené dopravné spojenie určené na pohyb dopravných prostriedkov, chodcov a zvierat je definícia pre:",
+      "answer": "komunikáciu",
+      "wrongAnswers": [
+        "dopravnú cestu",
+        "dopravný uzol",
+        "dopravnú sieť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358441,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "384d8f7a-fce4-49b6-9e65-a54d7f528cfd",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "OSCE sa zameriava najmä na:",
+      "answer": "Bezpečnosť, prevenciu konfliktov a ľudské práva",
+      "wrongAnswers": [
+        "Obchod a colné tarify",
+        "Rozvoj civilného letectva",
+        "Ochranu životného prostredia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358442,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "65cbf0cd-201c-42fc-a88e-da0fa357fc3b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzi kritéria kvality dopravných služieb nepatrí:",
+      "answer": "rýchlosť, bezpečnosť, nepravidelnosť, cena, vplyv na životné prostredie, kapacita",
+      "wrongAnswers": [
+        "rýchlosť, bezpečnosť, pravidelnosť, cena, vplyv na životné prostredie, kapacita",
+        "rýchlosť, bezpečnosť, presnosť, cena, pohodlie, kapacita",
+        "bezpečnosť, pravidelnosť, dostupnosť, cena, pohodlie, kapacita"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358443,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "72037ecb-5d38-48c5-a5a5-63271600ec15",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý zákon rieši organizáciu pracovného času v doprave?",
+      "answer": "462/2007 Z. z.",
+      "wrongAnswers": [
+        "143/1998 Z. z.",
+        "311/2001 Z. z.",
+        "513/2009 Z. z."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358444,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "2355f0b1-750a-4000-9c14-95e7dcecc4b4",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Prepravca je:",
+      "answer": "súhrnný názov pre odosielateľa a príjemcu",
+      "wrongAnswers": [
+        "dopravca, ktorý vykonáva prepravu",
+        "zasielateľ, ktorý prepravu sprostredkúva",
+        "vodič dopravného prostriedku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358445,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "1871d098-384f-489c-b40e-768e07d9ad41",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vyšetrovanie leteckých nehôd a incidentov štátnych lietadiel zabezpečuje:",
+      "answer": "ministerstvo obrany alebo ministerstvo vnútra",
+      "wrongAnswers": [
+        "Letecký a námorný vyšetrovací útvar",
+        "Dopravný úrad",
+        "ministerstvo dopravy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358446,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "466640da-c26f-4743-a07f-7a36cf95e924",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Kedy a kde bola založená IATA?",
+      "answer": "1945, Havana",
+      "wrongAnswers": [
+        "1919, Haag",
+        "1944, Chicago",
+        "1947, Montreal"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358447,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "ecbe3401-06bc-4e3e-9fdd-466ae0a90b4b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "V ktorom roku bola podpísaná Montreálska zmluva?",
+      "answer": "1971",
+      "wrongAnswers": [
+        "1929",
+        "1963",
+        "1999"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358448,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "7b8067a9-1e22-41e7-8f94-76e5a358640c",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý zákon je základným právnym predpisom pre civilné letectvo v SR?",
+      "answer": "Zákon č. 143/1998 Z. z. (o civilnom letectve)",
+      "wrongAnswers": [
+        "Zákon č. 462/2007 Z. z.",
+        "Zákon č. 50/1976 Zb. (stavebný zákon)",
+        "Zákon č. 513/2009 Z. z. (o dráhach)"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358449,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "5ea356e0-6812-4a28-af77-03a4e82b83dd",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Podporovať legislatívu, regulovanie a medzinárodné dohody, ktoré podporujú záujmy členských letísk je úlohou organizácie:",
+      "answer": "Airports Council International",
+      "wrongAnswers": [
+        "International Air Transport Association",
+        "EUROCONTROL",
+        "Civil Air Navigation Services Organisation"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358450,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "f7664b3f-6a90-4ad7-a5f6-b4754339f0bb",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Zabezpečovanie bezpečného a usporiadaného rozvoja medzinárodného civilného letectva na celom svete je úlohou medzinárodnej organizácie, ktorá sa nazýva:",
+      "answer": "ICAO",
+      "wrongAnswers": [
+        "IATA",
+        "ECAC",
+        "EASA"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358451,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "2c3a0506-4ec4-4a18-9575-2c6950f3b15b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "NATO bolo založené v roku:",
+      "answer": "1949",
+      "wrongAnswers": [
+        "1945",
+        "1955",
+        "1991"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358452,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "3a159b89-665e-4c5a-b5f0-2d34ba836b4d",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Súbor činností vykonávaných na letiskách na zabezpečenie prevádzky lietadiel sa nazýva:",
+      "answer": "technický handling",
+      "wrongAnswers": [
+        "obchodný handling",
+        "letová prevádzka",
+        "plánovanie letov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358453,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "896154d8-7a1b-4f55-ad31-61d4b7652368",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Používateľ výkonov dopravy je:",
+      "answer": "cestujúci",
+      "wrongAnswers": [
+        "dopravca",
+        "prepravca",
+        "zasielateľ"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358454,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "e592ced0-7e27-4dc1-989b-b8895ad06849",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý orgán OSN je poverený udržiavaním medzinárodného mieru a bezpečnosti?",
+      "answer": "Bezpečnostná rada OSN",
+      "wrongAnswers": [
+        "Valné zhromaždenie OSN",
+        "Medzinárodný súdny dvor",
+        "Sekretariát OSN"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358455,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "e0c9ebc6-c5ee-41ec-8e89-8553edfbcd3a",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Zákon č. 143/1998 Z. z. sa týka:",
+      "answer": "civilného letectva",
+      "wrongAnswers": [
+        "pracovného času v doprave",
+        "dráh a dopravy na dráhach",
+        "cestnej premávky"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358456,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "d014fc32-fbd6-41bf-8ca9-ddac3b971add",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý orgán OSN má právomoc prijímať rozhodnutia, ktoré sú pre členské štáty právne záväzné a môžu mať priamy dopad na leteckú bezpečnosť?",
+      "answer": "Bezpečnostná rada OSN",
+      "wrongAnswers": [
+        "Valné zhromaždenie OSN",
+        "Hospodárska a sociálna rada OSN",
+        "Sekretariát OSN"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358457,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9b1cbbe1-f6de-41ac-a163-04c9cbc45e91",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorá z uvedených organizácií je mimovládna?",
+      "answer": "IATA",
+      "wrongAnswers": [
+        "ICAO",
+        "ECAC",
+        "EUROCONTROL"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358458,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9fdd1672-e26b-423e-9dbe-aedb9a2817b2",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Kto udeľuje licencie na vykonávanie leteckej dopravy?",
+      "answer": "Ministerstvo dopravy SR",
+      "wrongAnswers": [
+        "Dopravný úrad",
+        "Letecké prevádzkové služby SR",
+        "Ministerstvo vnútra SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358459,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "27ddb1e7-99dd-47c0-9af5-9020849f1476",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktoré delenie MO je založené na charaktere členov?",
+      "answer": "vládne a mimovládne",
+      "wrongAnswers": [
+        "univerzálne a regionálne",
+        "všeobecné a špecializované",
+        "otvorené a uzavreté"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358460,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "3a986de2-0df5-4f29-b6b0-6f0b92375aa9",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vládne a mimovládne organizácie patria medzi delenie rôznych kritérií MO:",
+      "answer": "podľa charakteru členov",
+      "wrongAnswers": [
+        "podľa územného rozsahu",
+        "podľa predmetu činnosti",
+        "podľa spôsobu členstva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358461,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "c80c0cd0-e740-4683-a142-13856902f8c9",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vyšetrovanie leteckých nehôd sa vykonáva za účelom:",
+      "answer": "zvýšenia bezpečnosti letectva",
+      "wrongAnswers": [
+        "určenia viny a zodpovednosti",
+        "vymáhania náhrady škody",
+        "potrestania zodpovedných osôb"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358462,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "05853197-b6ca-42e7-bba4-f0e399c8236d",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Čo znamená skratka IATA?",
+      "answer": "International Air Transport Association",
+      "wrongAnswers": [
+        "International Airport Transport Authority",
+        "International Aviation Travel Agency",
+        "International Air Traffic Association"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358463,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "1320b541-34bc-4e2e-95e0-d13462e90d7b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vedenie registra lietadiel je úlohou pre divíziu civilného letectva:",
+      "answer": "letová prevádzka a letová spôsobilosť",
+      "wrongAnswers": [
+        "letiská a stavby",
+        "letecká doprava",
+        "ochrana civilného letectva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358464,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "1fcf0676-d5c5-4c09-9d75-ca6046be6c8b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Divízia civilného letectva zabezpečuje:",
+      "answer": "štátny odborný dozor v civilnom letectve",
+      "wrongAnswers": [
+        "riadenie letovej prevádzky",
+        "prevádzku letísk",
+        "vyšetrovanie leteckých nehôd"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358465,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "5ceae072-d482-421c-ab8d-f8c69c5da287",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Čo je hlavným cieľom organizácie ERA?",
+      "answer": "Podpora regionálnych leteckých dopravcov",
+      "wrongAnswers": [
+        "Zastupovanie európskych letísk",
+        "Bezpečnosť železničnej dopravy",
+        "Riadenie letovej prevádzky v Európe"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358466,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "e963cd02-b85b-4655-86ce-dda9e216384b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "ECA je:",
+      "answer": "Európske združenie pilotov",
+      "wrongAnswers": [
+        "Európska konferencia civilného letectva",
+        "Európska agentúra pre bezpečnosť letectva",
+        "Európske združenie letísk"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358467,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "302dcb79-863b-4c9f-94f2-ba0e89efa3f9",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Prvé letiská boli charakteristické:",
+      "answer": "lúkou s veterným rukávom",
+      "wrongAnswers": [
+        "betónovou vzletovou dráhou",
+        "svetelným približovacím systémom",
+        "riadiacou vežou s radarom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358468,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "a36a4b9d-a5d4-4475-b0c4-5e5f4f1b5333",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Povinnosť prepravcov poskytnúť úhradu kompenzácie vopred, predložiť dôkaz o adekvátnom poistení a v prípade smrti alebo zranenia možnosť začatia a vedenia konania v krajine trvalého pobytu poškodeného hovorí zmluva, ktorá sa volá:",
+      "answer": "Montreálska",
+      "wrongAnswers": [
+        "Varšavská",
+        "Chicagská",
+        "Tokijská"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358469,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "eac3ffc6-b8e3-4121-ae51-8dd12115478c",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Podľa Montreálskeho dohovoru:",
+      "answer": "prepravca musí mať adekvátne poistenie",
+      "wrongAnswers": [
+        "prepravca nezodpovedá za zranenie cestujúcich",
+        "kompenzácia sa vypláca až po skončení súdneho konania",
+        "konanie možno viesť len v krajine sídla prepravcu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358470,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "28b40276-e33a-4911-a19a-2529aa0925f7",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Letisková riadiaca veža (TWR) zabezpečuje:",
+      "answer": "riadenie pohybu lietadiel na letisku",
+      "wrongAnswers": [
+        "riadenie letovej prevádzky na trati",
+        "plánovanie letových poriadkov",
+        "pozemnú obsluhu lietadiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358471,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "62d93dcc-1923-4882-9d95-f825ccffd7b3",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Posudzovanie projektov civilného letectva, ktoré by mohli ovplyvniť misie a kapacity NATO je úlohou pre:",
+      "answer": "Komisiu pre letectvo",
+      "wrongAnswers": [
+        "Severoatlantickú radu",
+        "Vojenský výbor",
+        "Výbor pre jadrové plánovanie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358472,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "d0d48b12-af0d-40b1-9c0f-cdd42996689d",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzinárodná zmluva hovoriaca o trestných a niektorých iných činoch spáchaných na palube lietadla, sa nazýva:",
+      "answer": "Tokijská",
+      "wrongAnswers": [
+        "Haagská",
+        "Montreálska",
+        "Varšavská"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358473,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "ff4eeddd-0989-4cf8-8150-a7d087f2fb29",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Oznámenie MZV 544/2003 Z.z. hovorí o:",
+      "answer": "zodpovednosti dopravcu za leteckú prepravu a rozsah náhrady škody",
+      "wrongAnswers": [
+        "vyšetrovaní leteckých nehôd",
+        "bezpečnostnej ochrane letísk",
+        "registri lietadiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358474,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "2838e3c3-9599-4213-aa84-197dbfe99bf8",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzi činnosti pozemnej obsluhy lietadiel nepatrí:",
+      "answer": "riadenie letovej prevádzky",
+      "wrongAnswers": [
+        "nakladanie a vykladanie batožiny",
+        "plnenie lietadla palivom",
+        "odbavenie cestujúcich"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358475,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "6031ac57-d713-41ea-a04c-cd22fae2c522",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Hlavný prínos členstva SR v medzinárodných organizáciách je:",
+      "answer": "Bezpečnosť, spolupráca a prístup k normám",
+      "wrongAnswers": [
+        "Výlučne finančná pomoc",
+        "Oslobodenie od medzinárodných predpisov",
+        "Zníženie daní pre letecké spoločnosti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358476,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9478bdba-8604-4d74-b952-4657dd2a8033",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "ICAO kód LZIB označuje:",
+      "answer": "letisko M. R. Štefánika Bratislava",
+      "wrongAnswers": [
+        "letisko Košice",
+        "letisko Poprad-Tatry",
+        "letisko Piešťany"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358477,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "8479f894-fffe-48a6-afaa-8827df2d590c",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Uzatváranie dohôd o leteckých službách, resp. o leteckej doprave (Air Services Agreement, Air Transport Agreement) je:",
+      "answer": "bilaterálna spolupráca",
+      "wrongAnswers": [
+        "multilaterálna spolupráca",
+        "regionálna spolupráca",
+        "unilaterálne opatrenie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358478,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "03659f5f-50ba-434e-95ea-ea00c248b7b4",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktoré letisko má plánované železničné napojenie?",
+      "answer": "Košice",
+      "wrongAnswers": [
+        "Bratislava",
+        "Poprad-Tatry",
+        "Žilina"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358479,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "6c7a195e-dba3-4215-ba3b-f39ac7e9f156",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Aký je hlavný význam WTO pre oblasť letectva z hľadiska bezpečnosti, hoci nejde o bezpečnostnú organizáciu?",
+      "answer": "Upravuje obchodné aspekty leteckých služieb a podporuje férové konkurenčné prostredie",
+      "wrongAnswers": [
+        "Certifikuje letiská a letecké spoločnosti",
+        "Vyšetruje letecké nehody",
+        "Riadi letovú prevádzku v Európe"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358480,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "a5d0c5fb-90b0-4248-895c-4aa736f7d806",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Pravidelne komunikuje so svojimi členmi s cieľom šíriť povedomie o priemysle a význam bezcolného a cestovného ruchu pre letiská, letecké spoločnosti, trajekty, výletné lode, maloobchodníkov a majiteľov značiek, je úlohou pre:",
+      "answer": "The European Travel Retail Confederation",
+      "wrongAnswers": [
+        "Airports Council International",
+        "International Air Transport Association",
+        "European Regions Airline Association"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358481,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "bc943235-55a7-40f7-9728-b94b0a3ba5b8",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "V ktorom roku bola založená Európska organizácia pre bezpečnosť letovej prevádzky?",
+      "answer": "1960",
+      "wrongAnswers": [
+        "1944",
+        "1947",
+        "1993"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358482,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "28a35bb2-c941-4e3f-b652-0d0be5e63d46",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Prečo bola po prijatí Chicagskeho dohovoru dočasne zriadená organizácia PICAO?",
+      "answer": "Z dôvodu očakávaného zdržania ratifikácie Chicagskeho dohovoru",
+      "wrongAnswers": [
+        "Z dôvodu rozpustenia OSN",
+        "Z dôvodu nedostatku finančných prostriedkov ICAO",
+        "Z dôvodu sporu medzi USA a Veľkou Britániou"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358483,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "dd307f79-9728-4a42-9311-5b1c1d31b777",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vzdušný priestor Slovenskej republiky je definovaný:",
+      "answer": "do výšky, v ktorej možno vykonávať leteckú prevádzku",
+      "wrongAnswers": [
+        "do výšky 10 000 m",
+        "do výšky 100 km",
+        "do hranice troposféry"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358484,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "14d3abe3-9afd-475c-972b-dc319d7a0992",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Prevádzka lietadla zahŕňajúca dopravu cestujúcich, nákladu alebo pošty za úhradu je definícia pre:",
+      "answer": "obchodnú leteckú dopravu",
+      "wrongAnswers": [
+        "všeobecné letectvo",
+        "letecké práce",
+        "súkromné lietanie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358485,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "30ca918d-f66d-4137-b219-1a6436bf8cbf",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Zjednocovanie politiky a prevádzky európskej civilnej leteckej prevádzky jednotlivých členských krajín, je úlohou medzinárodnej organizácie, ktorá sa nazýva:",
+      "answer": "Európska konferencia pre civilné letectvo",
+      "wrongAnswers": [
+        "Európska agentúra pre bezpečnosť letectva",
+        "EUROCONTROL",
+        "Airports Council International"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358486,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "c5b8769e-1990-45b3-bd83-63505bd19101",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Vytvára fórum, na ktorom sa spoločne konzultujú problémy a prijímajú rozhodnutia k politickým a vojenským otázkam týkajúcich sa bezpečnosti, je definícia pre:",
+      "answer": "North Atlantic Treaty Organisation",
+      "wrongAnswers": [
+        "Organizácia Spojených národov",
+        "Organizácia pre bezpečnosť a spoluprácu v Európe",
+        "Európska únia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358487,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "5f9cd77f-93b0-4f5e-81e3-570163a2ab7b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Koncepcia rozvoja letectva sa nemá zamieňať s:",
+      "answer": "Obchodným plánom leteckej spoločnosti",
+      "wrongAnswers": [
+        "Strategickým plánom rozvoja dopravy",
+        "Národnou dopravnou politikou",
+        "Leteckým zákonom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358488,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "0c64d4d5-d7f2-4f80-a7d4-5d0f9733a6a3",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "ICAO kódy letísk sú:",
+      "answer": "štvorpísmenové",
+      "wrongAnswers": [
+        "trojpísmenové",
+        "dvojpísmenové",
+        "päťmiestne číselné"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358489,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "8986795c-271b-49a8-ae83-b94e0cf9001b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Hlavnou úlohou ETRC je:",
+      "answer": "Zastupovať travel retail sektor",
+      "wrongAnswers": [
+        "Riadiť letovú prevádzku",
+        "Certifikovať letiská",
+        "Vyšetrovať letecké nehody"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358490,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "bc485307-8e9c-4385-b5b3-065b5002f34b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktoré nariadenie upravuje ohlasovanie udalostí v civilnom letectve?",
+      "answer": "661/2005 Z. z.",
+      "wrongAnswers": [
+        "544/2003 Z. z.",
+        "462/2007 Z. z.",
+        "143/1998 Z. z."
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358491,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "fb6f88ee-dfd6-4c16-8c1c-1b6481a55eac",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý orgán zabezpečuje koordináciu civilných a vojenských zložiek?",
+      "answer": "Ministerstvo dopravy v spolupráci s MO SR",
+      "wrongAnswers": [
+        "Dopravný úrad",
+        "Letecké prevádzkové služby SR",
+        "Ministerstvo vnútra SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358492,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "7be4863f-a595-4f80-a8df-496584635110",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Aký je zásadný rozdiel medzi EUROCONTROL a regionálnymi organizáciami typu ASECNA alebo COCESNA?",
+      "answer": "ASECNA a COCESNA fungujú ako jednotní regionálni poskytovatelia ATS pre viacero štátov",
+      "wrongAnswers": [
+        "EUROCONTROL je mimovládna organizácia, ASECNA a COCESNA sú vládne",
+        "ASECNA a COCESNA certifikujú lietadlá, EUROCONTROL nie",
+        "EUROCONTROL pôsobí celosvetovo, ASECNA a COCESNA len v Európe"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358493,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "895e7407-6843-4940-86c8-2ffbae935ada",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorá inštitúcia zabezpečuje leteckú meteorológiu?",
+      "answer": "SHMÚ",
+      "wrongAnswers": [
+        "Dopravný úrad",
+        "Letecké prevádzkové služby SR",
+        "Ministerstvo obrany SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358494,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "b90f99ea-d99d-4fd3-8b8e-cbee2a7d886b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "IATA kód letiska M. R. Štefánika je:",
+      "answer": "BTS",
+      "wrongAnswers": [
+        "BTL",
+        "LZIB",
+        "BRA"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358495,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "51773a27-7209-426e-8e21-cf2902632a03",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "WTO rieši:",
+      "answer": "Obchodné spory medzi štátmi",
+      "wrongAnswers": [
+        "Vyšetrovanie leteckých nehôd",
+        "Kolektívnu obranu štátov",
+        "Štandardy civilného letectva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358496,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "9dd2d761-358d-4fcf-8a84-c423fd432bdf",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Podľa prepravovanej komodity delíme dopravu na:",
+      "answer": "nákladnú a osobnú",
+      "wrongAnswers": [
+        "vnútroštátnu a medzinárodnú",
+        "pravidelnú a nepravidelnú",
+        "verejnú a neverejnú"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358497,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "d21deaf0-e287-41ec-894c-410ce1f247d2",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzi vládne organizácie nepatrí:",
+      "answer": "International Air Transport Association",
+      "wrongAnswers": [
+        "International Civil Aviation Organization",
+        "European Civil Aviation Conference",
+        "EUROCONTROL"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358498,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "2d05c934-e40c-4406-b2d5-35421b92cac7",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Letecký zákon neobsahuje časť:",
+      "answer": "letecké spoločnosti",
+      "wrongAnswers": [
+        "letiská a letecké stavby",
+        "lietadlá",
+        "letecký personál"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358499,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "2bda9ce9-8e30-4420-b677-c83c28637bbc",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "LPS SR je:",
+      "answer": "štátny podnik",
+      "wrongAnswers": [
+        "akciová spoločnosť",
+        "rozpočtová organizácia",
+        "nezisková organizácia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358500,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "c237b065-bb28-4dbb-afab-ff346ef9379c",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Kompetencie Ministerstva dopravy a výstavby SR sú zahrnuté v:",
+      "answer": "Leteckom zákone",
+      "wrongAnswers": [
+        "Zákone o dráhach",
+        "Obchodnom zákonníku",
+        "Chicagskom dohovore"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358501,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "1c460d8e-38a4-4726-8122-d5f8df6d2627",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Zmluva, ktorá prísne vymedzila čin protiprávneho zmocnenia sa lietadla a definovala ho ako trestný čin, sa nazýva:",
+      "answer": "Haagská",
+      "wrongAnswers": [
+        "Tokijská",
+        "Montreálska",
+        "Varšavská"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358502,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "71e85e62-bee0-4680-a16c-4a2e19fd478b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Hlavným cieľom strategického plánu do roku 2030 je:",
+      "answer": "Zefektívniť rozvoj dopravného sektora",
+      "wrongAnswers": [
+        "Privatizovať letiská",
+        "Zrušiť regionálne letiská",
+        "Zvýšiť ceny leteniek"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358503,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "a41e2488-cfb4-4e11-be95-4386474e20a0",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Po druhej svetovej vojne vznikla potreba:",
+      "answer": "spevnených dráh a zabezpečovacích zariadení",
+      "wrongAnswers": [
+        "balónových letísk",
+        "vodných letísk",
+        "trávnatých plôch s veterným rukávom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358504,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "29e526dd-a74d-49b2-b53f-acb824ea156f",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý z nasledujúcich faktorov bol rozhodujúci pre zánik ICAN (CINA) a následný vznik ICAO?",
+      "answer": "Prerušenie činnosti počas 2. svetovej vojny a prijatie Chicagskeho dohovoru",
+      "wrongAnswers": [
+        "Nedostatok finančných prostriedkov členských štátov",
+        "Rozpad Spoločnosti národov v roku 1925",
+        "Vznik IATA v roku 1919"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358505,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "d60aa2f8-18cc-45e0-b544-94dbdcb4d4e8",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorá organizácia dohliada na svetový obchod?",
+      "answer": "WTO",
+      "wrongAnswers": [
+        "OSN",
+        "OECD",
+        "ICAO"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358506,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "54936384-aa3e-48bd-9d9c-21c7ca235305",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "V ktorom roku bola podpísaná Chicagská zmluva?",
+      "answer": "1944",
+      "wrongAnswers": [
+        "1919",
+        "1929",
+        "1947"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358507,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "03cf9f1b-1860-40e1-ba3b-9a55c9932ccb",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzinárodná organizácia vzniká na základe:",
+      "answer": "mnohostrannej medzinárodnej zmluvy",
+      "wrongAnswers": [
+        "dvojstrannej obchodnej zmluvy",
+        "rozhodnutia jedného štátu",
+        "súkromnej dohody spoločností"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358508,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "8836e218-1466-422d-a627-740f7872483b",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Medzi služby LPS SR patrí:",
+      "answer": "riadenie letovej prevádzky",
+      "wrongAnswers": [
+        "vyšetrovanie leteckých nehôd",
+        "vydávanie licencií pilotom",
+        "pozemná obsluha lietadiel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358509,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "8e7249e1-9b83-4a25-9bf7-7a05ac16ee83",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý orgán vedie databázu leteckých udalostí?",
+      "answer": "Letecký a námorný vyšetrovací útvar",
+      "wrongAnswers": [
+        "Dopravný úrad",
+        "Ministerstvo vnútra SR",
+        "Letecké prevádzkové služby SR"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358510,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "4a021cb3-af21-4e74-b1fb-0c8c0124bba1",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "IATA kódy letísk sa používajú najmä:",
+      "answer": "v letových poriadkoch a rezervačných systémoch",
+      "wrongAnswers": [
+        "v leteckej navigácii a riadení letovej prevádzky",
+        "v meteorologických správach",
+        "v plánoch letov ICAO"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358511,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "33391227-6e75-41c4-857d-b1bc774f3b1c",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Kde sa nachádza hlavné sídlo OSN?",
+      "answer": "New York",
+      "wrongAnswers": [
+        "Ženeva",
+        "Paríž",
+        "Viedeň"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358512,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "88d336b3-bebe-4265-9793-0245a7b6a5b6",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Koľko častí obsahuje Letecký zákon?",
+      "answer": "12",
+      "wrongAnswers": [
+        "8",
+        "10",
+        "15"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358513,
+      "updatedAt": 1796499358433
+    },
+    {
+      "id": "5ebcb3b7-5328-46f0-9017-2705039b7603",
+      "groupId": "9fab8f2b-5ef6-4170-98bf-97b94b476653",
+      "question": "Ktorý problém bol identifikovaný v rámci strategického plánu rozvoja dopravy SR do roku 2030 v oblasti plánovania letectva?",
+      "answer": "Nedostatok kvalitných dát",
+      "wrongAnswers": [
+        "Nadbytok letísk",
+        "Nízka kapacita vzdušného priestoru",
+        "Nedostatok pilotov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796499358514,
+      "updatedAt": 1796499358433
     }
   ]
 }
