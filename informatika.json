@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-05T20:07:46.513Z",
+  "publishedAt": "2026-12-05T22:07:29.136Z",
   "subjects": [
     {
       "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
@@ -469,6 +469,102 @@
       "updatedAt": 1796491292485
     },
     {
+      "id": "e8f627ff-8da1-44aa-b70a-1f34e4f9a1d7",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "111. Kedy sa najčastejšie používa pätkové písmo (serif)?",
+      "answer": "Na dlhé tlačené texty, kde zlepšuje čitateľnosť riadkov",
+      "wrongAnswers": [
+        "Len na nadpisy a reklamné plagáty",
+        "Na zobrazenie zdrojového kódu",
+        "Výhradne na obrazovkách mobilných telefónov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449136,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "2e7037d9-bc2a-4fdf-bd98-dff43a12a67b",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "112. Kedy je vhodné použiť bezpätkové písmo (sans-serif)?",
+      "answer": "Na obrazovkách a v modernom webdizajne kvôli lepšej čitateľnosti",
+      "wrongAnswers": [
+        "Na dlhé tlačené romány",
+        "Iba na ručne písané pozvánky",
+        "Len na zápis matematických vzorcov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449137,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "8e47bb5e-fcd3-4259-bd84-069ce1134f96",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "113. Čo je písmová osnova?",
+      "answer": "Súbor myslenej sústavy línií určujúci rozmery a proporcie znakov",
+      "wrongAnswers": [
+        "Zoznam všetkých písiem nainštalovaných v počítači",
+        "Medzera medzi dvoma riadkami textu",
+        "Variant písma, napríklad tučný alebo kurzíva"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449138,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "ad2e1420-39cc-40d2-bc26-8783a730d167",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "114. Ktorá možnosť označuje typografické miery?",
+      "answer": "Body, cicera, didoty používané na meranie textu",
+      "wrongAnswers": [
+        "Pixely, megabajty a herce",
+        "Riadky, stĺpce a bunky",
+        "Kilogramy, litre a sekundy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449139,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "2ce82e66-a79a-4b88-947f-b5ccf49fb3ea",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "115. Ktorá možnosť správne opisuje medzery v typografii?",
+      "answer": "Prázdne priestory medzi znakmi, slovami alebo riadkami",
+      "wrongAnswers": [
+        "Okraje papiera pri tlači",
+        "Chyby v sadzbe, ktoré treba odstrániť",
+        "Symboly, ktoré nahrádzajú chýbajúce písmená"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449140,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "37349203-1dfa-4be2-92fa-903ad063ab26",
+      "groupId": "820c9811-a69b-4464-9b6d-7119164b14cb",
+      "question": "116. Ktorá možnosť označuje spôsob sadzby textu?",
+      "answer": "Zarovnanie naľavo, napravo, na stred alebo do bloku",
+      "wrongAnswers": [
+        "Tučné písmo, kurzíva a podčiarknutie",
+        "Body, cicera a didoty",
+        "Regular, Bold, Italic a Light"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449141,
+      "updatedAt": 1796508449136
+    },
+    {
       "id": "e17bf6de-abd8-42f9-81d2-f77a03b43192",
       "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
       "question": "27. Algoritmus je:",
@@ -821,6 +917,22 @@
       "updatedAt": 1796491292485
     },
     {
+      "id": "7e3ec4f4-1faf-4025-957c-d9780f1fc98d",
+      "groupId": "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
+      "question": "117. Kedy dochádza vo vetvení programu?",
+      "answer": "Keď program vyberá jednu z možností podľa splnenia podmienky",
+      "wrongAnswers": [
+        "Keď program opakuje rovnaké príkazy, kým platí podmienka",
+        "Keď program vykonáva kroky jeden po druhom v pevnom poradí",
+        "Keď program skončí po konečnom počte krokov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449142,
+      "updatedAt": 1796508449136
+    },
+    {
       "id": "f346f643-fd30-43fc-b232-c4b7a0cb0142",
       "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
       "question": "49. Číselné sústavy môžu byť:",
@@ -915,6 +1027,22 @@
       "note": "",
       "createdAt": 1796491292541,
       "updatedAt": 1796491292485
+    },
+    {
+      "id": "06dc3825-48a7-4fe4-af40-adbb91c57302",
+      "groupId": "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
+      "question": "118. V ktorej číselnej sústave sa používajú iba číslice 0 a 1?",
+      "answer": "Binárna sústava",
+      "wrongAnswers": [
+        "Osmičková sústava",
+        "Desiatková sústava",
+        "Šestnástková sústava"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449143,
+      "updatedAt": 1796508449136
     },
     {
       "id": "95484f16-e215-43df-8771-79ab7a509120",
@@ -1397,6 +1525,278 @@
       "updatedAt": 1796491292485
     },
     {
+      "id": "70a263aa-be83-407a-a5b9-9e672ab34690",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "119. Čo znamená topológia siete?",
+      "answer": "Fyzické alebo logické usporiadanie zariadení v sieti",
+      "wrongAnswers": [
+        "Rýchlosť prenosu dát v sieti",
+        "Zoznam používateľov pripojených k sieti",
+        "Typ kábla použitého v sieti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449144,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "2cf0a9c0-6b1b-4067-bd39-3997ebc9ccf0",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "120. Čo je sieť PAN?",
+      "answer": "Osobná sieť s malým dosahom (napr. Bluetooth)",
+      "wrongAnswers": [
+        "Lokálna sieť v budove alebo menšom areáli",
+        "Metropolitná sieť pokrývajúca veľké mesto",
+        "Sieť pokrývajúca celé krajiny alebo kontinenty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449145,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "7b9d5b6a-5d93-4e6b-ac41-ba05d89abcd9",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "121. LAN je sieť:",
+      "answer": "Lokálna sieť v budove alebo menšom areáli",
+      "wrongAnswers": [
+        "Osobná sieť s dosahom niekoľkých metrov",
+        "Metropolitná sieť pokrývajúca veľké mesto",
+        "Sieť pokrývajúca celé krajiny alebo kontinenty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449146,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "f095a73f-2e2b-4b7c-83d6-88a214747e27",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "122. Čo je MAN?",
+      "answer": "Metropolitná sieť pokrývajúca veľké mesto",
+      "wrongAnswers": [
+        "Osobná sieť s malým dosahom",
+        "Lokálna sieť v jednej miestnosti",
+        "Celosvetová sieť medzi kontinentmi"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449147,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "727076c9-7b48-4bf9-ac2e-f5188c3fc96e",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "123. WAN je sieť, ktorá:",
+      "answer": "Pokrýva veľké geografické oblasti, často krajiny alebo kontinenty",
+      "wrongAnswers": [
+        "Spája zariadenia jedného používateľa cez Bluetooth",
+        "Pokrýva len jednu budovu",
+        "Funguje iba bez káblov v rámci domácnosti"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449148,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "d33fbb92-f79a-4796-84f0-936ff20f0eb6",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "124. Čo je Baseband prenos?",
+      "answer": "Prenos, pri ktorom celé pásmo slúži jednému signálu",
+      "wrongAnswers": [
+        "Prenos, pri ktorom sa pásmo delí na viac kanálov",
+        "Prenos iba cez bezdrôtové siete",
+        "Prenos, pri ktorom sa dáta šifrujú"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449149,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "f696a040-02b2-400f-9f64-e2ccd69e7714",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "125. Ako sa označuje sieť, v ktorej sú všetky počítače rovnocenné?",
+      "answer": "Peer-to-peer sieť",
+      "wrongAnswers": [
+        "Sieť server-klient",
+        "Hviezdicová sieť",
+        "Metropolitná sieť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449150,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "22b34928-1809-4844-9ad9-c85006084e90",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "126. Čo je pracovná stanica v sieti?",
+      "answer": "Počítač používaný koncovým používateľom na prácu",
+      "wrongAnswers": [
+        "Počítač poskytujúci služby ostatným zariadeniam",
+        "Zariadenie, ktoré smeruje dáta medzi sieťami",
+        "Miestnosť, v ktorej sú umiestnené servery"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449151,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "93a8e37b-59e3-45c3-9438-baab011d46a3",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "127. Čo je podstatou modelu server-klient?",
+      "answer": "Klienti využívajú služby centrálneho servera",
+      "wrongAnswers": [
+        "Všetky počítače sú rovnocenné a nemajú server",
+        "Server využíva služby klientov",
+        "Klienti si navzájom poskytujú služby bez servera"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449152,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "835da96b-0192-473c-9f32-09ecbfdb7c39",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "128. Ktorý z nasledovných je typ servera?",
+      "answer": "Webový server",
+      "wrongAnswers": [
+        "Sieťová karta",
+        "Konektor RJ-45",
+        "Optický kábel"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449153,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "2de7ee99-b1cf-40eb-9a00-82793bd779b8",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "129. Čo je paket?",
+      "answer": "Malá častica dát prenášaná v sieti",
+      "wrongAnswers": [
+        "Kábel spájajúci dva počítače",
+        "Program na odosielanie e-mailov",
+        "Zariadenie, ktoré zosilňuje signál"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449154,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "b75fe58a-8c8e-43c7-8d5d-11973a556a7c",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "130. Na čo slúži emailový server?",
+      "answer": "Na odosielanie, prijímanie a ukladanie emailov",
+      "wrongAnswers": [
+        "Na prekladanie doménových mien na IP adresy",
+        "Na zdieľanie sieťových tlačiarní",
+        "Na zobrazovanie webových stránok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449155,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "ff156871-1122-4bdf-9a42-e582938bec56",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "131. POP protokol slúži na:",
+      "answer": "Stiahnutie e-mailov zo servera do zariadenia",
+      "wrongAnswers": [
+        "Odosielanie e-mailov",
+        "Prácu s e-mailami priamo na serveri bez sťahovania",
+        "Prenos webových stránok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449156,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "9dfd0ecd-d2ac-4108-96b8-aa3e5e172b0c",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "132. IMAP protokol umožňuje:",
+      "answer": "Pracovať s e-mailami priamo na serveri bez ich sťahovania",
+      "wrongAnswers": [
+        "Iba odosielať e-maily",
+        "Prenášať súbory medzi počítačmi",
+        "Prekladať doménové mená na IP adresy"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449157,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "ebbf314e-2022-467f-81c2-cb70c703db41",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "133. Switch v sieti:",
+      "answer": "Prepína dáta medzi zariadeniami v rovnakej sieti (na úrovni MAC)",
+      "wrongAnswers": [
+        "Smeruje dáta medzi rôznymi sieťami",
+        "Iba zosilňuje signál bez akejkoľvek inteligencie",
+        "Mení typ prenosového média"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449158,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "31f7ced3-efb3-4b88-91a8-c4738f52fb2d",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "134. Čo robí media converter?",
+      "answer": "Mení typ prenosového média (napr. optika ↔ metalika)",
+      "wrongAnswers": [
+        "Prevádza obrázky do iného formátu",
+        "Smeruje pakety medzi sieťami",
+        "Šifruje prenášané dáta"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449159,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "f8e72aa0-711f-4705-baeb-3fc99506e2c9",
+      "groupId": "5da338c9-d149-432a-b705-e383ba32c3c5",
+      "question": "135. Ktorá možnosť je prenosové médium v sieti?",
+      "answer": "Optický kábel",
+      "wrongAnswers": [
+        "Router",
+        "Webový server",
+        "Protokol SMTP"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449160,
+      "updatedAt": 1796508449136
+    },
+    {
       "id": "b01849d0-2fbd-404f-b598-c050e1710d3e",
       "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
       "question": "85. HTML znamená:",
@@ -1811,6 +2211,166 @@
       "note": "",
       "createdAt": 1796491292599,
       "updatedAt": 1796491292485
+    },
+    {
+      "id": "e773bdd2-857c-4fde-bcea-d21407cb5b77",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "136. Ako nazývame dokument umiestnený v rámci (frame)?",
+      "answer": "Obsah zobrazený v samostatnom okne v rámci stránky",
+      "wrongAnswers": [
+        "Hlavička HTML dokumentu",
+        "Komentár v HTML",
+        "Externý súbor so štýlmi CSS"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449161,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "be774fcd-2c11-4349-8309-a6f06c63d30e",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "137. V čom sú uzatvorené HTML značky?",
+      "answer": "V lomených zátvorkách (špicaté zátvorky)",
+      "wrongAnswers": [
+        "V okrúhlych zátvorkách",
+        "V zložených zátvorkách",
+        "V hranatých zátvorkách"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449162,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "eb464f98-6df7-4753-b20b-325a30f5f8ce",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "138. Ktorá z možností opisuje párové HTML značky?",
+      "answer": "Majú začiatočnú aj koncovú značku (napr. <p>...</p>)",
+      "wrongAnswers": [
+        "Majú iba začiatočnú značku (napr. <br>)",
+        "Vždy sa píšu dvakrát za sebou",
+        "Musia obsahovať dva atribúty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449163,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "b1106b6b-a114-4b51-9ff2-b8640be7a33d",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "139. Čo ohraničuje príkaz HTML v dokumente?",
+      "answer": "Označenie začiatku a prípadne konca značky",
+      "wrongAnswers": [
+        "Bodkočiarka na konci riadku",
+        "Úvodzovky okolo celého príkazu",
+        "Prázdny riadok pred a za príkazom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449164,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "12006f0c-6ff7-43a6-8448-27b4019c3ec2",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "140. Na čo slúži horizontálny oddeľovač <hr>?",
+      "answer": "Vytvára vodorovnú čiaru na oddelenie obsahu",
+      "wrongAnswers": [
+        "Vytvára zvislú čiaru medzi stĺpcami",
+        "Zalomí riadok bez čiary",
+        "Vloží hypertextový odkaz"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449165,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "9f78e24d-58e1-4f07-99bf-5435293532da",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "141. Čo znamená pojem hypertext?",
+      "answer": "Text obsahujúci odkazy na iné dokumenty alebo miesta",
+      "wrongAnswers": [
+        "Text napísaný veľkými písmenami",
+        "Text s veľmi veľkou veľkosťou písma",
+        "Text, ktorý sa nedá upravovať"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449166,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "0ac38605-2bc0-4074-b59d-a83692c83ab0",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "142. Ktoré z uvedených sú bežné obrazové formáty v HTML?",
+      "answer": "bmp, gif, jpg, png",
+      "wrongAnswers": [
+        "doc, xls, ppt, pdf",
+        "mp3, wav, ogg, flac",
+        "exe, zip, rar, iso"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449167,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "a78ce437-f696-4e9d-830a-c4f55a459285",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "143. Čo centrujeme pomocou príkazu <center>?",
+      "answer": "Zarovná obsah na stred stránky",
+      "wrongAnswers": [
+        "Zarovná obsah na pravý okraj",
+        "Zväčší písmo textu",
+        "Vytvorí tabuľku so stredným stĺpcom"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449168,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "f997f9f6-985e-486f-8d17-82fc706ae456",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "144. Akými písmenami píšeme príkazy HTML?",
+      "answer": "Môžu byť malými aj veľkými, ale štandard je malé písmo",
+      "wrongAnswers": [
+        "Iba veľkými písmenami",
+        "Iba malými, veľké písmená spôsobia chybu",
+        "Prvé písmeno musí byť vždy veľké"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449169,
+      "updatedAt": 1796508449136
+    },
+    {
+      "id": "ecc13c16-2642-46df-b598-adf16897de73",
+      "groupId": "1378b8c5-c2bd-4369-b267-34c272c021fe",
+      "question": "145. V čom sa udáva veľkosť rámcov (frames)?",
+      "answer": "V pixeloch alebo percentách",
+      "wrongAnswers": [
+        "V bodoch a cicerách",
+        "V kilobajtoch",
+        "V počte riadkov textu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796508449170,
+      "updatedAt": 1796508449136
     }
   ]
 }
