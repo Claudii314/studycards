@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-07T16:25:33.139Z",
+  "publishedAt": "2026-12-07T16:30:00.018Z",
   "subjects": [
     {
       "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
@@ -16,7 +16,7 @@
         ],
         "sections": [
           {
-            "name": "Základné otázky",
+            "name": "Základný test",
             "groups": [
               "820c9811-a69b-4464-9b6d-7119164b14cb",
               "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
@@ -26,24 +26,14 @@
             ]
           },
           {
-            "name": "Doplnkový test – overené otázky",
+            "name": "Doplnkový test",
             "groups": [
-              "6b6a7a6c-84f2-4eff-a341-919c6fb952d3"
-            ]
-          },
-          {
-            "name": "Doplnkový test – témy P01–P05",
-            "groups": [
+              "6b6a7a6c-84f2-4eff-a341-919c6fb952d3",
               "34a5ae7b-a62e-426c-9b03-0975c6042af2",
               "273604be-3874-42fc-9c25-9929f69d73ce",
               "4b7397dd-856d-4b01-ac8a-193d3f83ec84",
               "81afeab3-c396-4f7a-972f-e020b8ce53dd",
-              "63d24081-ce35-4ca8-917d-85c6fb2753d8"
-            ]
-          },
-          {
-            "name": "Doplnkový test – ostatné prednášky",
-            "groups": [
+              "63d24081-ce35-4ca8-917d-85c6fb2753d8",
               "c31a0bdc-a1a0-4bfc-b907-9efcc830345e",
               "43245880-f3c1-4e31-9223-4c3bbd5fb6e3",
               "d2579df1-beec-44ad-b09b-a682ffa8ec1b",
