@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-07T16:30:00.018Z",
+  "publishedAt": "2026-12-08T17:05:05.600Z",
   "subjects": [
     {
       "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
@@ -15,16 +15,6 @@
           30
         ],
         "sections": [
-          {
-            "name": "Základný test",
-            "groups": [
-              "820c9811-a69b-4464-9b6d-7119164b14cb",
-              "5ee9775d-9ae1-44ec-8202-c7bbaf0217a1",
-              "a5b5609e-3fa3-4be8-aba7-2ece4bb2f5c6",
-              "5da338c9-d149-432a-b705-e383ba32c3c5",
-              "1378b8c5-c2bd-4369-b267-34c272c021fe"
-            ]
-          },
           {
             "name": "Doplnkový test",
             "groups": [
