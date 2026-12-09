@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-09T15:39:44.722Z",
+  "publishedAt": "2026-12-09T20:16:19.000Z",
   "subjects": [
     {
       "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
@@ -157,9 +157,9 @@
     {
       "id": "9c0f86df-bb31-4864-85f0-92f9a5596751",
       "subjectId": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
-      "name": "Ďalší test – otázky z testu",
+      "name": "Ďalší test – otázky z Moodle",
       "createdAt": 1796829505115,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796847379913
     }
   ],
   "cards": [
@@ -6653,9 +6653,9 @@
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
-      "createdAt": 1796829505116,
-      "updatedAt": 1796830512025,
+      "note": "Duktus = pomer hrúbky ťahu k výške a šírke písma (tmavosť), nie vzdialenosť odsekov.",
+      "createdAt": 1796847279913,
+      "updatedAt": 1796847379913,
       "answers": [
         "Driek – hlavný priamy ťah",
         "Bruško – oválny ťah",
@@ -6668,15 +6668,15 @@
       "question": "Čo v písmovej osnove určuje stredná doťažnica?",
       "answer": "Strednú výšku písma",
       "wrongAnswers": [
-        "Výšku dolných dotiahov",
+        "Výšku dolných doťahov",
         "Základnú horizontálnu linku",
         "Výšku akcentov verzáliek"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505117,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279914,
+      "updatedAt": 1796847379913
     },
     {
       "id": "b5eb5c9f-fd69-4ec7-a5fb-0819bea10211",
@@ -6691,13 +6691,13 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505118,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279915,
+      "updatedAt": 1796847379913
     },
     {
       "id": "f548bf0c-20f9-498b-9029-836702bcfac5",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktorá konštrukcia je vhodná, ak počet opakovaní nie je vopred známy a podmienka sa overuje pred vykonaním tela?",
+      "question": "Ktorá konštrukcia je vhodná, ak počet opakovaní nie je vopred známy a podmienka sa kontroluje pred telom?",
       "answer": "POKIAĽ",
       "wrongAnswers": [
         "Jednoduché IF bez opakovania",
@@ -6707,8 +6707,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505119,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279916,
+      "updatedAt": 1796847379913
     },
     {
       "id": "c198257f-3c07-4ac1-a275-6a3a677efa56",
@@ -6723,8 +6723,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505120,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279917,
+      "updatedAt": 1796847379913
     },
     {
       "id": "6a703d54-1f73-4610-8b02-da41ea844687",
@@ -6739,8 +6739,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505121,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279918,
+      "updatedAt": 1796847379913
     },
     {
       "id": "338d83e5-0090-422a-a5ed-dc08a32f7210",
@@ -6753,8 +6753,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505122,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279919,
+      "updatedAt": 1796847379913,
       "answers": [
         "Pamäťový tlak a stránkovanie",
         "Aktivita a odozva úložiska",
@@ -6768,13 +6768,14 @@
       "answer": "objekt ktorý má počas celej realizácie algoritmu jedinú konkrétnu hodnotu",
       "wrongAnswers": [
         "objekt ktorého hodnota sa môže počas vykonávania príkazov meniť",
-        "predpis, ktorý prostredníctvom rôznych operácií a funkcií spracováva premenné a konštanty"
+        "predpis, ktorý prostredníctvom rôznych operácií a funkcií spracováva premenné a konštanty",
+        "predpis, ktorý prostredníctvom rôznych operácií a funkcií vytvára podmienky a cykly"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505123,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279920,
+      "updatedAt": 1796847379913
     },
     {
       "id": "07d4ba78-2c0b-4706-a536-f67c785644da",
@@ -6787,8 +6788,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505124,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279921,
+      "updatedAt": 1796847379913,
       "answers": [
         "Pravidelné aktualizácie",
         "Princíp najmenších oprávnení",
@@ -6807,8 +6808,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505125,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279922,
+      "updatedAt": 1796847379913,
       "answers": [
         "Výsledok závisí od modelu, dát a kontextu",
         "Vytvára nový obsah na základe naučených modelov"
@@ -6827,8 +6828,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505126,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279923,
+      "updatedAt": 1796847379913
     },
     {
       "id": "68ee246e-6fa9-457e-8601-62eaa8a5b3e4",
@@ -6842,8 +6843,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505127,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279924,
+      "updatedAt": 1796847379913,
       "answers": [
         "Dáta sú zaznamenané hodnoty",
         "Informácia vzniká interpretáciou dát v kontexte"
@@ -6862,8 +6863,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505128,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279925,
+      "updatedAt": 1796847379913
     },
     {
       "id": "b8cee277-1b67-42b4-9c77-064154a6e235",
@@ -6879,8 +6880,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505129,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279926,
+      "updatedAt": 1796847379913
     },
     {
       "id": "9c00eccb-3cb1-43df-86de-ccf43025624d",
@@ -6895,8 +6896,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505130,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279927,
+      "updatedAt": 1796847379913
     },
     {
       "id": "a8cadeb0-e037-40b8-8dae-2a1c4a38991c",
@@ -6909,8 +6910,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505131,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279928,
+      "updatedAt": 1796847379913,
       "answers": [
         "GPU je vhodný na rozsiahle paralelné výpočty",
         "CPU je univerzálny výpočtový prvok",
@@ -6930,8 +6931,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505132,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279929,
+      "updatedAt": 1796847379913
     },
     {
       "id": "9e359f16-e317-4634-827f-b081491f5356",
@@ -6946,8 +6947,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505133,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279930,
+      "updatedAt": 1796847379913
     },
     {
       "id": "e277b6d3-654e-426a-ad78-42eb85aefa08",
@@ -6962,8 +6963,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505134,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279931,
+      "updatedAt": 1796847379913
     },
     {
       "id": "949a9bc0-0804-4064-b629-c6f7a234163a",
@@ -6978,8 +6979,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505135,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279932,
+      "updatedAt": 1796847379913
     },
     {
       "id": "9c805d50-6797-4c98-9173-84ec957bb327",
@@ -6993,8 +6994,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505136,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279933,
+      "updatedAt": 1796847379913,
       "answers": [
         "Abstrakcia potláča nepodstatné detaily",
         "Dekompozícia rozdeľuje problém na časti"
@@ -7012,8 +7013,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505137,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279934,
+      "updatedAt": 1796847379913,
       "answers": [
         "Premenná môže počas vykonávania meniť hodnotu",
         "Konštanta reprezentuje hodnotu, ktorá sa nemá meniť"
@@ -7032,8 +7033,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505138,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279935,
+      "updatedAt": 1796847379913
     },
     {
       "id": "56a71f3b-dc94-4403-9624-b667749f2702",
@@ -7048,8 +7049,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505139,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279936,
+      "updatedAt": 1796847379913
     },
     {
       "id": "4abbdc47-3863-42c6-9cc4-f7db43cebdf8",
@@ -7064,9 +7065,9 @@
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
-      "createdAt": 1796829505140,
-      "updatedAt": 1796830512025
+      "note": "Pozor: možnosť „po každom kroku… dokážeme určiť“ je determinovanosť, nie rezultatívnosť.",
+      "createdAt": 1796847279937,
+      "updatedAt": 1796847379913
     },
     {
       "id": "68e19677-80e1-4246-b95b-7a5044bd17fa",
@@ -7079,8 +7080,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505141,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279938,
+      "updatedAt": 1796847379913,
       "answers": [
         "Sekvencia",
         "Cyklus",
@@ -7099,8 +7100,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505142,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279939,
+      "updatedAt": 1796847379913,
       "answers": [
         "Autorizácia určuje oprávnenia",
         "Autentifikácia overuje identitu"
@@ -7117,8 +7118,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505143,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279940,
+      "updatedAt": 1796847379913,
       "answers": [
         "Výber vhodného digitálneho nástroja",
         "Overovanie dôveryhodnosti informácií",
@@ -7138,8 +7139,8 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505144,
-      "updatedAt": 1796830512025
+      "createdAt": 1796847279941,
+      "updatedAt": 1796847379913
     },
     {
       "id": "cfdbf0bb-bd53-47b0-b81a-372005e53adc",
@@ -7153,12 +7154,915 @@
       "questionRu": "",
       "answerRu": "",
       "note": "",
-      "createdAt": 1796829505145,
-      "updatedAt": 1796830512025,
+      "createdAt": 1796847279942,
+      "updatedAt": 1796847379913,
       "answers": [
         "Podmienka ukončenia je nedosiahnuteľná",
         "Riadiaca premenná sa nemení smerom k ukončeniu"
       ]
+    },
+    {
+      "id": "83608544-1239-4236-9e61-5cf33bc3d43f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Vlastnosť algoritmu hromadnosť znamená že",
+      "answer": "algoritmus vieme použiť na riešenie veľkej skupiny podobných úloh",
+      "wrongAnswers": [
+        "algoritmus sa skladá z konečného počtu jednoduchých a ľahko realizovateľných činností (krokov)",
+        "po každom kroku v algoritme dokážeme určiť, či sledovaný proces skončil a ak neskončil, je jasne určené, ktorým krokom bude algoritmus pokračovať",
+        "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku",
+        "počet opakovaní jednotlivých krokov algoritmu musí byť vždy konečný, tzn. po konečnom počte krokov sa algoritmus musí skončiť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279943,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "5e280c43-1e65-49b6-9acb-a87d8fc3f906",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ak je podmienka cyklu POKIAĽ nepravdivá už pri prvom vyhodnotení, koľkokrát sa vykoná telo?",
+      "answer": "0",
+      "wrongAnswers": [
+        "2",
+        "1",
+        "Závisí od počtu príkazov v tele"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "POKIAĽ kontroluje podmienku pred telom → pri nepravdivej podmienke 0 opakovaní.",
+      "createdAt": 1796847279944,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "8b81e85c-03f7-48f2-8ae6-b4e233ce6f29",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré druhy výrazov sú podľa prednášky kľúčové pri rozhodovaní a riadení cyklov?",
+      "answer": "Relačné; Logické",
+      "wrongAnswers": [
+        "Výhradne konštanty bez porovnania",
+        "Výhradne textové názvy premenných"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279945,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Relačné",
+        "Logické"
+      ]
+    },
+    {
+      "id": "8f912ab4-c1b2-4196-95f4-77a290b3c81f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo je učarie?",
+      "answer": "Pomyselná línia, na ktorej spočíva väčšina znakov",
+      "wrongAnswers": [
+        "Šírka najväčšieho znaku",
+        "Vzdialenosť medzi odsekmi",
+        "Horná hranica všetkých diakritických znamienok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279946,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "2a8a348e-fdfa-468b-bf3e-332eeef74d1b",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čím sa podľa prednášky odlišujú SATA SSD a NVMe SSD?",
+      "answer": "Prenosovými rýchlosťami",
+      "wrongAnswers": [
+        "Volatilnosťou pracovnej pamäte",
+        "Prítomnosťou magnetických platní",
+        "Schopnosťou vykonávať programové inštrukcie"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279947,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "456838bc-5e2f-470d-a342-ab55a9a1074b",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktorý stav procesu znamená, že čaká na pridelenie CPU, ale je pripravený vykonávať sa?",
+      "answer": "Ready",
+      "wrongAnswers": [
+        "Running",
+        "Blocked",
+        "Terminated"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279948,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "ee889aa2-0d7d-465f-9154-7eec9d475c42",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ako môže jednojadrový CPU zabezpečiť multitasking?",
+      "answer": "Striedaním vykonávania úloh v čase",
+      "wrongAnswers": [
+        "Vypnutím plánovača",
+        "Pridelením samostatného SSD každému procesu",
+        "Súčasným fyzickým vykonaním všetkých procesov bez striedania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279949,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "eb980b89-4191-4d28-a697-b858a77773b0",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Vlastnosť algoritmu determinovanosť znamená že",
+      "answer": "po každom kroku v algoritme dokážeme určiť, či sledovaný proces skončil a ak neskončil, je jasne určené, ktorým krokom bude algoritmus pokračovať",
+      "wrongAnswers": [
+        "počet opakovaní jednotlivých krokov algoritmu musí byť vždy konečný, tzn. po konečnom počte krokov sa algoritmus musí skončiť",
+        "algoritmus sa skladá z konečného počtu jednoduchých a ľahko realizovateľných činností (krokov)",
+        "algoritmus vieme použiť na riešenie veľkej skupiny podobných úloh",
+        "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279950,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "4ba1e164-8a34-42a3-8d4b-0e80a4b7a13a",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o ovládačoch zariadení platia?",
+      "answer": "Nekompatibilný ovládač môže narušiť funkčnosť zariadenia; Sprostredkujú komunikáciu OS s hardvérom",
+      "wrongAnswers": [
+        "Každý ovládač je používateľský textový editor",
+        "Ovládač nahrádza celý operačný systém"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279951,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Nekompatibilný ovládač môže narušiť funkčnosť zariadenia",
+        "Sprostredkujú komunikáciu OS s hardvérom"
+      ]
+    },
+    {
+      "id": "47b3357e-7e58-4de2-966a-ccb36cadb90c",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré zariadenia poskytujú počítaču vstupné údaje?",
+      "answer": "Skener; Klávesnica; Mikrofón",
+      "wrongAnswers": [
+        "Reproduktor",
+        "Bežný nedotykový monitor"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279952,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Skener",
+        "Klávesnica",
+        "Mikrofón"
+      ]
+    },
+    {
+      "id": "c8e3b5c3-754f-45e3-a865-dec58a63fa99",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré dvojice skupín písiem a príkladov sú správne?",
+      "answer": "Grotesk – Arial; Egyptienka – Rockwell; Antikva – Georgia",
+      "wrongAnswers": [
+        "Grotesk – Times New Roman"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Times New Roman je antikva (pätkové), nie grotesk.",
+      "createdAt": 1796847279953,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Grotesk – Arial",
+        "Egyptienka – Rockwell",
+        "Antikva – Georgia"
+      ]
+    },
+    {
+      "id": "92b476ec-1c5b-4917-8436-fbb138c9b7b8",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré komponenty sú typicky súčasťou hardvéru?",
+      "answer": "Základná doska; Procesor; Pamäťový modul",
+      "wrongAnswers": [
+        "Ovládač zariadenia",
+        "Operačný systém"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279954,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Základná doska",
+        "Procesor",
+        "Pamäťový modul"
+      ]
+    },
+    {
+      "id": "3de475b2-67a1-4580-aeaa-ade25b4af415",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Kedy je vhodná nezalomiteľná medzera?",
+      "answer": "Medzi číselnou hodnotou a jednotkou",
+      "wrongAnswers": [
+        "Medzi každými dvoma vetami",
+        "Namiesto všetkých bežných medzier",
+        "Na konci každého odseku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279955,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "d03419c5-9467-4661-9924-ce1abfd2176c",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo sa typicky deje pri hibernácii?",
+      "answer": "Stav systému sa uloží do nevolatilného úložiska",
+      "wrongAnswers": [
+        "Všetky používateľské súbory sa odstránia",
+        "Systém sa vždy vráti do továrenského nastavenia",
+        "Stav zostáva výhradne v napájanej RAM"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279956,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "6bd54b47-4f80-463e-8513-42a95628dad6",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o vývojových diagramoch sú správne?",
+      "answer": "Obdĺžnik reprezentuje spracovanie; Šípky vyjadrujú tok riadenia; Rovnobežník sa používa pre vstup alebo výstup",
+      "wrongAnswers": [
+        "Kosoštvorec označuje výhradne koniec algoritmu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279957,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Obdĺžnik reprezentuje spracovanie",
+        "Šípky vyjadrujú tok riadenia",
+        "Rovnobežník sa používa pre vstup alebo výstup"
+      ]
+    },
+    {
+      "id": "3faaf80f-42da-4a5a-860a-4a24bd770ef8",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo odlišuje algoritmus od programu?",
+      "answer": "Algoritmus opisuje logiku riešenia nezávisle od konkrétneho jazyka",
+      "wrongAnswers": [
+        "Algoritmus musí byť strojový kód",
+        "Program nemôže obsahovať viac algoritmov",
+        "Algoritmus musí mať grafickú podobu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279958,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "025aae22-16a0-4195-b683-e0b853063a5f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o efektívnosti algoritmov platia?",
+      "answer": "Možno hodnotiť pamäťové nároky; Možno hodnotiť časové nároky",
+      "wrongAnswers": [
+        "Správne algoritmy majú vždy rovnakú zložitosť",
+        "Kratší zdrojový kód vždy znamená nižšiu zložitosť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279959,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Možno hodnotiť pamäťové nároky",
+        "Možno hodnotiť časové nároky"
+      ]
+    },
+    {
+      "id": "df857bb9-3602-4eca-be26-7dc9efce506c",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ako aplikácia typicky žiada jadro o privilegovanú operáciu?",
+      "answer": "Systémovým volaním",
+      "wrongAnswers": [
+        "Zmenou prípony súboru",
+        "Priamym zápisom do ľubovoľnej fyzickej pamäte",
+        "Vytvorením ďalšieho používateľského účtu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279960,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "b7322235-9b05-471e-9226-138f7f35c0a6",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Vlastnosť algoritmu elementárnosť znamená že",
+      "answer": "algoritmus sa skladá z konečného počtu jednoduchých a ľahko realizovateľných činností (krokov)",
+      "wrongAnswers": [
+        "algoritmus vieme použiť na riešenie veľkej skupiny podobných úloh",
+        "po každom kroku v algoritme dokážeme určiť, či sledovaný proces skončil a ak neskončil, je jasne určené, ktorým krokom bude algoritmus pokračovať",
+        "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku",
+        "počet opakovaní jednotlivých krokov algoritmu musí byť vždy konečný, tzn. po konečnom počte krokov sa algoritmus musí skončiť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279961,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "7d01f1aa-6292-42e3-b20c-9cca95fc6344",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o súbežnosti a paralelizme sú správne?",
+      "answer": "Súbežnosť je možná aj na jednom jadre; Paralelizmus znamená súčasné vykonávanie operácií",
+      "wrongAnswers": [
+        "Každá súbežnosť vyžaduje viac jadier",
+        "Multitasking vždy znamená fyzický paralelizmus"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279962,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Súbežnosť je možná aj na jednom jadre",
+        "Paralelizmus znamená súčasné vykonávanie operácií"
+      ]
+    },
+    {
+      "id": "a34fb50d-2736-47e0-be82-c6f095a19b4f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Cyklus ...",
+      "answer": "umožňuje opakovanie nejakej činnosti (príkazu)",
+      "wrongAnswers": [
+        "reprezentuje rozhodovaciu alebo prepínaciu funkciu podľa výsledku rozhodovacej podmienky",
+        "určuje poradie príkazov vykonávaných v takom poradí, v akom sú jednotlivé časti zapísané",
+        "umožňuje opakovanie nejakej činnosti (príkazu) s následným vetvením"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Starý ťahák: cyklus = „umožňuje opakovanie nejakej činnosti (príkazu)“. Variant „s následným vetvením“ je zavádzajúca možnosť.",
+      "createdAt": 1796847279963,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "71b14139-28e6-4ee3-8134-2462784a0b5f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktorá pamäť slúži na zníženie oneskorenia prístupu CPU k často používaným údajom?",
+      "answer": "Cache",
+      "wrongAnswers": [
+        "HDD",
+        "Virtuálny disk",
+        "SSD"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279964,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "1e655357-faf8-4041-aafe-4f2f3f0cb680",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré písma patria medzi pätkové?",
+      "answer": "Georgia; Times New Roman",
+      "wrongAnswers": [
+        "Arial",
+        "Helvetica"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279965,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Georgia",
+        "Times New Roman"
+      ]
+    },
+    {
+      "id": "760888f4-0960-4301-8ff9-0ea3c691f339",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o RAM sú správne?",
+      "answer": "Bežná RAM po vypnutí napájania stráca obsah; Uchováva pracovné dáta bežiacich programov",
+      "wrongAnswers": [
+        "Je vždy pomalšia než SSD",
+        "Je určená predovšetkým na trvalú archiváciu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279966,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Bežná RAM po vypnutí napájania stráca obsah",
+        "Uchováva pracovné dáta bežiacich programov"
+      ]
+    },
+    {
+      "id": "d7e666cb-c9e7-425a-96a4-2c5d5913d008",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré prejavy môžu signalizovať pamäťový tlak?",
+      "answer": "Spomalenie pri prepínaní aplikácií sprevádzané stránkovaním; Intenzívne presúvanie stránok na úložisko",
+      "wrongAnswers": [
+        "Samotná existencia cache v RAM",
+        "Samotná prítomnosť viacerých používateľských účtov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279967,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Spomalenie pri prepínaní aplikácií sprevádzané stránkovaním",
+        "Intenzívne presúvanie stránok na úložisko"
+      ]
+    },
+    {
+      "id": "e87c26fd-b8e3-4661-a1d4-460a2dddd5db",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Aký je hlavný účel NPU?",
+      "answer": "Akcelerácia vybraných výpočtov neurónových sietí",
+      "wrongAnswers": [
+        "Riadenie prenosu Ethernet",
+        "Správa súborového systému",
+        "Preklad virtuálnych adries diskových blokov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279968,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "5a0e9583-9677-4597-8a54-c7561206db1b",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré rozhrania sú podľa prednášky určené na prenos obrazu a zvuku na displej?",
+      "answer": "HDMI; DisplayPort",
+      "wrongAnswers": [
+        "Bluetooth",
+        "Ethernet"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279969,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "HDMI",
+        "DisplayPort"
+      ]
+    },
+    {
+      "id": "9c4b5c55-3ac2-453a-99d8-2a9ee5ca9c1a",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Výraz je",
+      "answer": "predpis, ktorý prostredníctvom rôznych operácií a funkcií spracováva premenné a konštanty",
+      "wrongAnswers": [
+        "objekt ktorý má počas celej realizácie algoritmu jedinú konkrétnu hodnotu",
+        "predpis, ktorý prostredníctvom rôznych operácií a funkcií vytvára podmienky a cykly",
+        "objekt ktorého hodnota sa môže počas vykonávania príkazov meniť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279970,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "cca2cebe-1a4c-47fb-807e-acadbceb982a",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Aký je výsledok s po cykle pre i = 1, 2, 3, 4, ak s začína na 0 a v každom kroku s := s + i?",
+      "answer": "10",
+      "wrongAnswers": [
+        "4",
+        "15",
+        "6"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "s = 0+1+2+3+4 = 10.",
+      "createdAt": 1796847279971,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "d49d8f30-2a9f-471c-90b8-f6dafa54adb1",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o virtuálnej pamäti platia?",
+      "answer": "Využíva mapovanie virtuálnych adries; Podporuje izoláciu adresných priestorov",
+      "wrongAnswers": [
+        "Je totožná výhradne so swapom",
+        "Odstraňuje všetky kapacitné obmedzenia pamäte"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279972,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Využíva mapovanie virtuálnych adries",
+        "Podporuje izoláciu adresných priestorov"
+      ]
+    },
+    {
+      "id": "6f1b4a17-8b06-45c6-88b5-c3d6c404cd66",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré vlastnosti odlišujú SSD od HDD?",
+      "answer": "SSD typicky dosahuje rýchlejší prístup k dátam; SSD nemá mechanicky pohyblivé čítacie hlavy",
+      "wrongAnswers": [
+        "SSD je volatilná pamäť",
+        "HDD používa výhradne flash pamäť"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279973,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "SSD typicky dosahuje rýchlejší prístup k dátam",
+        "SSD nemá mechanicky pohyblivé čítacie hlavy"
+      ]
+    },
+    {
+      "id": "30ef5d18-8628-4095-8fea-4d712af9bf02",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo je proces?",
+      "answer": "Vykonávaná inštancia programu s pridelenými zdrojmi",
+      "wrongAnswers": [
+        "Výhradne súbor programu na disku",
+        "Jedna fyzická časť CPU",
+        "Samostatný súborový systém"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279974,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "6a1afe4e-5f56-4980-99db-95e6cd8c07e6",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo je autorizácia?",
+      "answer": "Rozhodovanie o tom, ku ktorým zdrojom má subjekt prístup",
+      "wrongAnswers": [
+        "Vytvorenie záložnej kópie",
+        "Overenie identity subjektu",
+        "Šifrovanie všetkých súborov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279975,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "7d55ef06-0b66-43f4-a38e-3fa109fb4f7f",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré vlastnosti sa vyžadujú od správne navrhnutého algoritmu?",
+      "answer": "Konečnosť pre prípustné vstupy; Jednoznačnosť krokov; Správnosť výsledku",
+      "wrongAnswers": [
+        "Povinná implementácia v Pythone"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279976,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Konečnosť pre prípustné vstupy",
+        "Jednoznačnosť krokov",
+        "Správnosť výsledku"
+      ]
+    },
+    {
+      "id": "df366cfa-0d37-4417-881c-9f69297cb03b",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré funkcie podľa prednášky poskytuje textový procesor?",
+      "answer": "Hromadná korešpondencia; Export PDF; Automatický obsah",
+      "wrongAnswers": [
+        "Výhradne úprava prostého textu bez formátovania"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Slajd: obsah, poznámky, citácie, registre, hromadná korešpondencia, makrá, export PDF.",
+      "createdAt": 1796847279977,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Hromadná korešpondencia",
+        "Export PDF",
+        "Automatický obsah"
+      ]
+    },
+    {
+      "id": "f10c8391-142f-4f5d-968c-4df0f784af8a",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktorý symbol vývojového diagramu sa používa na rozhodovanie?",
+      "answer": "Kosoštvorec",
+      "wrongAnswers": [
+        "Rovnobežník",
+        "Ovál",
+        "Obdĺžnik"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279978,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "61571bf3-e028-4c21-9f0e-f6ac2225413d",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo najlepšie vysvetľuje spomalenie pri nedostatku RAM?",
+      "answer": "Systém môže využívať pomalšie úložisko ako virtuálnu pamäť",
+      "wrongAnswers": [
+        "CPU automaticky stratí polovicu jadier",
+        "Cache sa zmení na trvalé úložisko",
+        "SSD zmení svoje rozhranie na SATA"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279979,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "31c6579b-92d1-4d86-9251-2dad959dd2ad",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré formy možno použiť na zápis algoritmu?",
+      "answer": "Pseudokód; Vývojový diagram; Presný slovný opis",
+      "wrongAnswers": [
+        "Výhradne binárny strojový kód"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279980,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Pseudokód",
+        "Vývojový diagram",
+        "Presný slovný opis"
+      ]
+    },
+    {
+      "id": "b4b15865-20ea-4196-8046-a02dd368a462",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o testovaní algoritmu sú správne?",
+      "answer": "Treba preveriť rôzne vetvy rozhodovania; Treba preveriť hraničné hodnoty; Jeden úspešný test nedokazuje všeobecnú správnosť",
+      "wrongAnswers": [
+        "Stačí overiť výhradne najbežnejší vstup"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279981,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Treba preveriť rôzne vetvy rozhodovania",
+        "Treba preveriť hraničné hodnoty",
+        "Jeden úspešný test nedokazuje všeobecnú správnosť"
+      ]
+    },
+    {
+      "id": "58924491-1aab-492b-b80e-c1faa24ad561",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o kódovaní znakov platia?",
+      "answer": "ASCII obsahuje 128 znakov; Latin 2 je stredoeurópske kódovanie",
+      "wrongAnswers": [
+        "Unicode označuje spôsob zarovnania odsekov",
+        "Windows-1250 je druh pätkového písma"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279982,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "ASCII obsahuje 128 znakov",
+        "Latin 2 je stredoeurópske kódovanie"
+      ]
+    },
+    {
+      "id": "beeab91f-cedf-4aee-b738-781228b3d4ff",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo vyjadruje robustnosť algoritmu?",
+      "answer": "Schopnosť primerane reagovať na neočakávané alebo neplatné vstupy",
+      "wrongAnswers": [
+        "Minimálny počet riadkov pseudokódu",
+        "Rovnaký čas vykonania pre všetky vstupy",
+        "Nezávislosť od akýchkoľvek vstupov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279983,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "2e55f87d-b5ce-4e42-a00b-95dda674c4ee",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo znamená WYSIWYG?",
+      "answer": "Pracovné zobrazenie sa približuje výslednému výstupu",
+      "wrongAnswers": [
+        "Výstup nemá definované rozloženie",
+        "Dokument je uložený výhradne ako bitmapa",
+        "Obsah sa vytvára iba pomocou značkovacieho jazyka"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279984,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "d0fb5186-af1a-44b4-8a5c-791b5deca59e",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o vláknach jedného procesu platia?",
+      "answer": "Môžu zdieľať adresný priestor procesu; Majú vlastný vykonávací stav",
+      "wrongAnswers": [
+        "Každé musí mať samostatný fyzický počítač",
+        "Nemôžu vykonávať odlišné časti programu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279985,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Môžu zdieľať adresný priestor procesu",
+        "Majú vlastný vykonávací stav"
+      ]
+    },
+    {
+      "id": "b8c9b119-f44e-43e4-8245-f55a4129e810",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo odlišuje informáciu od samotných dát?",
+      "answer": "Interpretácia dát v kontexte príjemcu",
+      "wrongAnswers": [
+        "Prenos dát cez sieť",
+        "Veľkosť dátového súboru",
+        "Binárny spôsob uloženia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279986,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "fd4b32cf-125b-4f48-9315-cdab81b969a4",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo je hlavnou úlohou súborového systému?",
+      "answer": "Organizácia a evidencia súborov a ich metadát na úložisku",
+      "wrongAnswers": [
+        "Plánovanie procesorového času",
+        "Preklad sieťových domén",
+        "Riadenie frekvencie procesora"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279987,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "2a7d7f6a-d1bf-438f-8b42-06f9b6deebfb",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktorý komponent typicky urýchľuje masívne paralelné grafické výpočty?",
+      "answer": "GPU",
+      "wrongAnswers": [
+        "Radič SATA",
+        "RAM",
+        "Sieťový adaptér"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279988,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "90d5746f-937d-46c2-9b1b-27d799245e61",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré zarovnanie vytvára riadky rovnakej šírky a používa sa v knihách a novinách?",
+      "answer": "Do bloku",
+      "wrongAnswers": [
+        "Na ľavý okraj",
+        "Na stred",
+        "Na pravý okraj"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279989,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "d65aa7b6-5312-48a7-bef3-dfe4b8cef83e",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré tvrdenia o režimoch vykonávania sú správne?",
+      "answer": "Jadro má prístup k privilegovaným operáciám; Používateľský režim obmedzuje priamy prístup aplikácií k zdrojom",
+      "wrongAnswers": [
+        "Každá aplikácia musí trvalo bežať v režime jadra",
+        "Používateľský režim ruší ochranu pamäte"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279990,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "Jadro má prístup k privilegovaným operáciám",
+        "Používateľský režim obmedzuje priamy prístup aplikácií k zdrojom"
+      ]
+    },
+    {
+      "id": "a9a9181c-0fa7-4ef5-ba12-503f764a8f08",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktoré vstupy sú vhodné na testovanie podmienky x >= 18?",
+      "answer": "18; 17; 19",
+      "wrongAnswers": [
+        "Text bez definovaného prevodu na číslo ako jediný test"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "Testujú sa hraničné hodnoty: 17 (pod), 18 (hranica), 19 (nad).",
+      "createdAt": 1796847279991,
+      "updatedAt": 1796847379913,
+      "answers": [
+        "18",
+        "17",
+        "19"
+      ]
+    },
+    {
+      "id": "1c5a6e68-d64c-4107-b3ac-7252dc24cb2c",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Koľkokrát sa vykoná telo cyklu: i := 1; POKIAĽ i < 5: i := i + 1?",
+      "answer": "4",
+      "wrongAnswers": [
+        "3",
+        "6",
+        "5"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "i = 1→2→3→4→5; pri i = 5 podmienka i < 5 neplatí → telo prebehne 4×.",
+      "createdAt": 1796847279992,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "e0544b0f-ec20-4889-8aec-fdf352830733",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Čo je virtuálny adresný priestor?",
+      "answer": "Logický priestor adries procesu mapovaný na fyzickú pamäť a ďalšie mechanizmy",
+      "wrongAnswers": [
+        "Fyzická kapacita cache CPU",
+        "Výhradne oblasť swap na disku",
+        "Zoznam súborov v priečinku"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279993,
+      "updatedAt": 1796847379913
+    },
+    {
+      "id": "ff13996d-e4a5-4e95-81e3-3b6931433f93",
+      "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
+      "question": "Ktorý príklad patrí medzi systémový softvér?",
+      "answer": "Ovládač grafickej karty",
+      "wrongAnswers": [
+        "Editor fotografií",
+        "Tabuľkový procesor",
+        "Webový prehliadač"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1796847279994,
+      "updatedAt": 1796847379913
     }
   ]
 }
