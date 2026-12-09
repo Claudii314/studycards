@@ -159,7 +159,7 @@ App.repo = function() {
     return String(card.answer || "").split(/\r?\n/).filter(l => l.trim()).length >= 2;
   }
   function isQuizCard(card) {
-    return Array.isArray(card.wrongAnswers) && card.wrongAnswers.length >= 1 && card.wrongAnswers.length <= 3 && card.wrongAnswers.every(w => normalizeText(w) !== "");
+    return Array.isArray(card.wrongAnswers) && card.wrongAnswers.length >= 1 && card.wrongAnswers.length <= 5 && card.wrongAnswers.every(w => normalizeText(w) !== "");
   }
   function validateCard(input) {
     const errors = {};
@@ -227,6 +227,7 @@ App.repo = function() {
       const card = await p(s.cards.get(id));
       if (!card) throw new ValidationError("Карточка не найдена.");
       assertCanModify(card);
+      if (card.answers && data.answer !== card.answer) delete card.answers;
       Object.assign(card, data, {
         updatedAt: Date.now()
       });

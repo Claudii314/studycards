@@ -102,9 +102,10 @@ App.backup = function() {
       if (!isStr(x.question)) return add(where + ": пустой вопрос.");
       if (!isStr(x.answer)) return add(where + ": пустой ответ.");
       let wrong = x.wrongAnswers == null ? [] : x.wrongAnswers;
-      if (!Array.isArray(wrong) || !(wrong.length <= 3 && wrong.every(isStr))) {
-        return add(where + ": неправильных вариантов должно быть не больше 3, все непустые.");
+      if (!Array.isArray(wrong) || !(wrong.length <= 5 && wrong.every(isStr))) {
+        return add(where + ": неправильных вариантов должно быть не больше 5, все непустые.");
       }
+      const many = Array.isArray(x.answers) && x.answers.length >= 2 && x.answers.every(isStr) ? x.answers.map(normalizeText) : null;
       ids.add(x.id);
       cards.push({
         id: x.id,
@@ -118,6 +119,7 @@ App.backup = function() {
         createdAt: ts(x.createdAt),
         updatedAt: ts(x.updatedAt)
       });
+      if (many) cards[cards.length - 1].answers = many;
     });
     if (errors.length) return {
       ok: false,

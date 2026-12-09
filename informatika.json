@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-09T15:18:25.115Z",
+  "publishedAt": "2026-12-09T15:39:44.722Z",
   "subjects": [
     {
       "id": "9a21fd05-1420-40a0-9bb9-d7356dc3f9c2",
@@ -6646,18 +6646,21 @@
     {
       "id": "afb70073-61e9-41c9-8816-65be5a33a52a",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré dvojice typografických pojmov a významov sú správne? (viac odpovedí)",
-      "answer": "driek – hlavný priamy ťah; bruško – oválny ťah; serif – priečne zakončenie ťahu",
+      "question": "Ktoré dvojice typografických pojmov a významov sú správne?",
+      "answer": "Driek – hlavný priamy ťah; Bruško – oválny ťah; Serif – priečne zakončenie ťahu",
       "wrongAnswers": [
-        "kerning – vzdialenosť medzi riadkami; driek – hlavný priamy ťah; bruško – oválny ťah",
-        "kerning – vzdialenosť medzi riadkami; serif – priečne zakončenie ťahu",
-        "driek – hlavný priamy ťah; kerning – vzdialenosť medzi riadkami"
+        "Duktus – vzdialenosť medzi odsekmi"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505116,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Driek – hlavný priamy ťah",
+        "Bruško – oválny ťah",
+        "Serif – priečne zakončenie ťahu"
+      ]
     },
     {
       "id": "81703b83-7e92-4eda-b783-db41ab6859d8",
@@ -6665,15 +6668,15 @@
       "question": "Čo v písmovej osnove určuje stredná doťažnica?",
       "answer": "Strednú výšku písma",
       "wrongAnswers": [
-        "Výšku verzálok",
-        "Dĺžku dolných dotiahov",
-        "Šírku medzery medzi slovami"
+        "Výšku dolných dotiahov",
+        "Základnú horizontálnu linku",
+        "Výšku akcentov verzáliek"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505117,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "b5eb5c9f-fd69-4ec7-a5fb-0819bea10211",
@@ -6681,31 +6684,31 @@
       "question": "Algoritmus je",
       "answer": "návod ako uskutočniť nejakú činnosť a dosiahnuť výsledok",
       "wrongAnswers": [
-        "program napísaný v konkrétnom programovacom jazyku",
-        "zoznam všetkých premenných v programe",
-        "grafické znázornenie dát v tabuľke"
+        "postup ako zo zadania dosiahneme implementáciu výsledkov",
+        "postup vytvorenia grafického zadania úlohy",
+        "uskutočnenie návodu z reálneho života do imaginárneho na počítači"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505118,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "f548bf0c-20f9-498b-9029-836702bcfac5",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktorá konštrukcia je vhodná, ak počet opakovaní nie je vopred známy?",
+      "question": "Ktorá konštrukcia je vhodná, ak počet opakovaní nie je vopred známy a podmienka sa overuje pred vykonaním tela?",
       "answer": "POKIAĽ",
       "wrongAnswers": [
-        "OPAKUJ N-KRÁT",
-        "AK – TAK – INAK",
-        "Postupnosť (sekvencia)"
+        "Jednoduché IF bez opakovania",
+        "Sekvencia",
+        "Priradenie"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505119,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "c198257f-3c07-4ac1-a275-6a3a677efa56",
@@ -6713,15 +6716,15 @@
       "question": "Ktorá situácia najlepšie vystihuje digitálnu transformáciu?",
       "answer": "Prepracovanie procesu odbavenia pomocou prepojených digitálnych služieb",
       "wrongAnswers": [
-        "Naskenovanie papierového formulára do PDF",
-        "Kúpa výkonnejších počítačov do kancelárie",
-        "Presunutie súborov z disku na USB kľúč"
+        "Naskenovanie papierového formulára bez zmeny procesu",
+        "Výmena monitora za väčší",
+        "Prevod dokumentu z DOCX na PDF"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505120,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "6a703d54-1f73-4610-8b02-da41ea844687",
@@ -6729,31 +6732,34 @@
       "question": "Čo označuje dekompozícia problému?",
       "answer": "Rozdelenie problému na menšie riešiteľné časti",
       "wrongAnswers": [
-        "Vynechanie nepodstatných detailov problému",
-        "Spojenie viacerých problémov do jedného",
-        "Odstránenie chýb z hotového programu"
+        "Zlúčenie všetkých krokov do jednej inštrukcie",
+        "Odstránenie všetkých vstupných údajov",
+        "Prevod programu do strojového kódu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505121,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "338d83e5-0090-422a-a5ed-dc08a32f7210",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré údaje sú relevantné pri diagnostike pomalého počítača? (viac odpovedí)",
-      "answer": "pamäťový tlak a stránkovanie; aktivita a odozva úložiska; využitie CPU jednotlivými procesmi",
+      "question": "Ktoré údaje sú relevantné pri diagnostike pomalého počítača?",
+      "answer": "Pamäťový tlak a stránkovanie; Aktivita a odozva úložiska; Využitie CPU jednotlivými procesmi",
       "wrongAnswers": [
-        "farba tapety na pracovnej ploche; pamäťový tlak a stránkovanie; využitie CPU jednotlivými procesmi",
-        "farba tapety na pracovnej ploche; aktivita a odozva úložiska",
-        "pamäťový tlak a stránkovanie; farba tapety na pracovnej ploche"
+        "Výhradne názov používateľského účtu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505122,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Pamäťový tlak a stránkovanie",
+        "Aktivita a odozva úložiska",
+        "Využitie CPU jednotlivými procesmi"
+      ]
     },
     {
       "id": "36ddbd7e-ac4c-40f5-898b-cda6206e80d8",
@@ -6761,47 +6767,52 @@
       "question": "Konštanta je",
       "answer": "objekt ktorý má počas celej realizácie algoritmu jedinú konkrétnu hodnotu",
       "wrongAnswers": [
-        "objekt, ktorý môže počas realizácie algoritmu meniť svoju hodnotu",
-        "predpis na výpočet hodnoty z operandov a operátorov",
-        "pomenované miesto v pamäti bez hodnoty"
+        "objekt ktorého hodnota sa môže počas vykonávania príkazov meniť",
+        "predpis, ktorý prostredníctvom rôznych operácií a funkcií spracováva premenné a konštanty"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505123,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "07d4ba78-2c0b-4706-a536-f67c785644da",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré opatrenia zvyšujú bezpečnosť OS? (viac odpovedí)",
-      "answer": "pravidelné aktualizácie; princíp najmenších oprávnení; izolácia procesov",
+      "question": "Ktoré opatrenia zvyšujú bezpečnosť OS?",
+      "answer": "Pravidelné aktualizácie; Princíp najmenších oprávnení; Izolácia procesov",
       "wrongAnswers": [
-        "používanie účtu správcu na bežnú prácu; pravidelné aktualizácie; izolácia procesov",
-        "používanie účtu správcu na bežnú prácu; princíp najmenších oprávnení",
-        "pravidelné aktualizácie; používanie účtu správcu na bežnú prácu"
+        "Trvalé používanie administrátorského účtu na všetky činnosti"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505124,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Pravidelné aktualizácie",
+        "Princíp najmenších oprávnení",
+        "Izolácia procesov"
+      ]
     },
     {
       "id": "cab98d1d-0af7-440f-b7ce-7ac734ae2b23",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o generatívnej AI platia? (viac odpovedí)",
-      "answer": "výsledok závisí od modelu, dát a kontextu; vytvára nový obsah na základe naučených modelov",
+      "question": "Ktoré tvrdenia o generatívnej AI platia?",
+      "answer": "Výsledok závisí od modelu, dát a kontextu; Vytvára nový obsah na základe naučených modelov",
       "wrongAnswers": [
-        "vždy dáva fakticky správne odpovede; vytvára nový obsah na základe naučených modelov",
-        "vždy dáva fakticky správne odpovede; nepotrebuje žiadne trénovacie dáta",
-        "výsledok závisí od modelu, dát a kontextu; nepotrebuje žiadne trénovacie dáta"
+        "Každý výstup je bezchybný",
+        "Dokáže vytvárať výhradne číselné údaje"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505125,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Výsledok závisí od modelu, dát a kontextu",
+        "Vytvára nový obsah na základe naučených modelov"
+      ]
     },
     {
       "id": "60df821c-c0f3-49de-9aa5-124ef4c0570f",
@@ -6809,31 +6820,34 @@
       "question": "Čo je prepnutie kontextu?",
       "answer": "Uloženie stavu jednej vykonávanej úlohy a obnovenie stavu inej",
       "wrongAnswers": [
-        "Zmena jazyka používateľského rozhrania",
-        "Prepnutie medzi oknami aplikácií myšou",
-        "Reštart operačného systému"
+        "Presun celého OS do cache",
+        "Zmena používateľského hesla",
+        "Prevod súboru do iného formátu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505126,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "68ee246e-6fa9-457e-8601-62eaa8a5b3e4",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o dátach a informáciách sú správne? (viac odpovedí)",
-      "answer": "dáta sú zaznamenané hodnoty; informácia vzniká interpretáciou dát v kontexte",
+      "question": "Ktoré tvrdenia o dátach a informáciách sú správne?",
+      "answer": "Dáta sú zaznamenané hodnoty; Informácia vzniká interpretáciou dát v kontexte",
       "wrongAnswers": [
-        "dáta a informácie sú presne to isté; informácia vzniká interpretáciou dát v kontexte",
-        "informácia je vždy číselná hodnota; dáta sú zaznamenané hodnoty",
-        "dáta a informácie sú presne to isté; informácia je vždy číselná hodnota"
+        "Informácia vzniká výhradne uložením dát na SSD",
+        "Izolovaná hodnota vždy poskytuje úplný význam"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505127,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Dáta sú zaznamenané hodnoty",
+        "Informácia vzniká interpretáciou dát v kontexte"
+      ]
     },
     {
       "id": "7da09298-23fe-4cf9-86fe-798f4d92cd84",
@@ -6841,15 +6855,15 @@
       "question": "Ktorý nástroj je najvhodnejší na komplexnú sadzbu viacstranového časopisu?",
       "answer": "DTP aplikácia",
       "wrongAnswers": [
-        "Jednoduchý textový editor (Poznámkový blok)",
-        "Tabuľkový procesor",
-        "Webový prehliadač"
+        "Editor čistého textu",
+        "Terminálový emulátor",
+        "Tabuľkový procesor"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505128,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "b8cee277-1b67-42b4-9c77-064154a6e235",
@@ -6857,15 +6871,16 @@
       "question": "Vlastnosť algoritmu konečnosť znamená že",
       "answer": "počet opakovaní jednotlivých krokov algoritmu musí byť vždy konečný, tzn. po konečnom počte krokov sa algoritmus musí skončiť",
       "wrongAnswers": [
-        "algoritmus musí byť použiteľný na celú triedu úloh",
-        "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku",
-        "každý krok algoritmu musí byť jednoznačne určený"
+        "algoritmus sa skladá z konečného počtu jednoduchých a ľahko realizovateľných činností (krokov)",
+        "po každom kroku v algoritme dokážeme určiť, či sledovaný proces skončil a ak neskončil, je jasne určené, ktorým krokom bude algoritmus pokračovať",
+        "algoritmus vieme použiť na riešenie veľkej skupiny podobných úloh",
+        "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505129,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "9c00eccb-3cb1-43df-86de-ccf43025624d",
@@ -6873,31 +6888,34 @@
       "question": "Čo označuje prestrkávanie písma?",
       "answer": "Rovnomernú zmenu veľkosti medzier medzi písmenami",
       "wrongAnswers": [
-        "Úpravu medzery medzi konkrétnou dvojicou znakov",
+        "Odsadenie prvého riadka",
         "Zmenu vzdialenosti medzi riadkami",
-        "Zmenu veľkosti písma v celom texte"
+        "Zmenu pätkového písma na bezpätkové"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505130,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "a8cadeb0-e037-40b8-8dae-2a1c4a38991c",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o CPU, GPU a NPU sú správne? (viac odpovedí)",
+      "question": "Ktoré tvrdenia o CPU, GPU a NPU sú správne?",
       "answer": "GPU je vhodný na rozsiahle paralelné výpočty; CPU je univerzálny výpočtový prvok; NPU je špecializovaný na vybrané AI operácie",
       "wrongAnswers": [
-        "NPU nahrádza operačnú pamäť; GPU je vhodný na rozsiahle paralelné výpočty; CPU je univerzálny výpočtový prvok",
-        "NPU nahrádza operačnú pamäť; NPU je špecializovaný na vybrané AI operácie",
-        "CPU je univerzálny výpočtový prvok; NPU nahrádza operačnú pamäť"
+        "NPU úplne nahrádza CPU pri všetkých úlohách"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505131,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "GPU je vhodný na rozsiahle paralelné výpočty",
+        "CPU je univerzálny výpočtový prvok",
+        "NPU je špecializovaný na vybrané AI operácie"
+      ]
     },
     {
       "id": "b4f0f068-3ec3-4b3b-ba43-600f859a0815",
@@ -6905,15 +6923,15 @@
       "question": "Vetvenie",
       "answer": "reprezentuje rozhodovaciu alebo prepínaciu funkciu podľa výsledku rozhodovacej podmienky",
       "wrongAnswers": [
-        "určuje poradie príkazov vykonávaných v takom poradí, v akom sú zapísané",
-        "opakuje skupinu príkazov, kým platí podmienka",
-        "ukladá hodnotu do premennej"
+        "umožňuje opakovanie nejakej činnosti (príkazu) s následným vetvením",
+        "určuje poradie príkazov vykonávaných v takom poradí, v akom sú jednotlivé časti zapísané",
+        "umožňuje opakovanie nejakej činnosti (príkazu)"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505132,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "9e359f16-e317-4634-827f-b081491f5356",
@@ -6921,15 +6939,15 @@
       "question": "Prečo nemožno porovnávať výkon CPU iba podľa frekvencie?",
       "answer": "Výkon závisí aj od architektúry a typu záťaže",
       "wrongAnswers": [
-        "Frekvencia sa udáva v bajtoch",
-        "Frekvencia procesora sa počas práce nikdy nemení",
-        "Výkon závisí iba od veľkosti pevného disku"
+        "Frekvencia je mierou prenosovej rýchlosti SSD",
+        "Všetky procesory vykonajú za takt rovnaký počet inštrukcií",
+        "Frekvencia určuje iba kapacitu cache"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505133,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "e277b6d3-654e-426a-ad78-42eb85aefa08",
@@ -6937,15 +6955,15 @@
       "question": "Postupnosť (sekvencia)",
       "answer": "určuje poradie príkazov vykonávaných v takom poradí, v akom sú jednotlivé časti zapísané",
       "wrongAnswers": [
-        "reprezentuje rozhodovaciu funkciu podľa podmienky",
-        "opakuje časť algoritmu viackrát",
-        "náhodne vyberá poradie príkazov"
+        "reprezentuje rozhodovaciu alebo prepínaciu funkciu podľa výsledku rozhodovacej podmienky",
+        "umožňuje opakovanie nejakej činnosti (príkazu)",
+        "umožňuje opakovanie nejakej činnosti (príkazu) s následným vetvením"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505134,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "949a9bc0-0804-4064-b629-c6f7a234163a",
@@ -6953,47 +6971,53 @@
       "question": "Čo je deadlock?",
       "answer": "Stav, keď úlohy navzájom čakajú na zdroje a nemôžu pokračovať",
       "wrongAnswers": [
-        "Úplné vypnutie počítača",
-        "Chyba pri čítaní súboru z disku",
-        "Stav, keď jedna úloha beží rýchlejšie ako ostatné"
+        "Každé krátke čakanie na disk",
+        "Bežné prepnutie kontextu",
+        "Automatické ukončenie procesu po splnení úlohy"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505135,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "9c805d50-6797-4c98-9173-84ec957bb327",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o abstrakcii a dekompozícii sú správne? (viac odpovedí)",
-      "answer": "abstrakcia potláča nepodstatné detaily; dekompozícia rozdeľuje problém na časti",
+      "question": "Ktoré tvrdenia o abstrakcii a dekompozícii sú správne?",
+      "answer": "Abstrakcia potláča nepodstatné detaily; Dekompozícia rozdeľuje problém na časti",
       "wrongAnswers": [
-        "abstrakcia rozdeľuje problém na časti; dekompozícia potláča nepodstatné detaily",
-        "abstrakcia pridáva do problému ďalšie detaily; dekompozícia rozdeľuje problém na časti",
-        "abstrakcia potláča nepodstatné detaily; dekompozícia spája časti do jedného celku"
+        "Dekompozícia zakazuje opätovné použitie riešení",
+        "Abstrakcia vyžaduje odstránenie všetkých podmienok"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505136,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Abstrakcia potláča nepodstatné detaily",
+        "Dekompozícia rozdeľuje problém na časti"
+      ]
     },
     {
       "id": "6767af99-df4d-41d7-929c-64d9b7a26062",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o premenných a konštantách platia? (viac odpovedí)",
-      "answer": "premenná môže počas vykonávania meniť hodnotu; konštanta reprezentuje hodnotu, ktorá sa nemá meniť",
+      "question": "Ktoré tvrdenia o premenných a konštantách platia?",
+      "answer": "Premenná môže počas vykonávania meniť hodnotu; Konštanta reprezentuje hodnotu, ktorá sa nemá meniť",
       "wrongAnswers": [
-        "premenná nikdy nemení hodnotu; konštanta reprezentuje hodnotu, ktorá sa nemá meniť",
-        "premenná môže počas vykonávania meniť hodnotu; konštanta sa mení pri každom kroku",
-        "premenná nikdy nemení hodnotu; konštanta sa mení pri každom kroku"
+        "Každá premenná musí obsahovať celé číslo",
+        "Konštanta sa musí meniť pri každom cykle"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505137,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Premenná môže počas vykonávania meniť hodnotu",
+        "Konštanta reprezentuje hodnotu, ktorá sa nemá meniť"
+      ]
     },
     {
       "id": "6ed4c565-d309-4be3-9ca1-74c1a444c814",
@@ -7001,15 +7025,15 @@
       "question": "Čo skúma časová zložitosť algoritmu?",
       "answer": "Ako rastie počet operácií so zväčšujúcim sa vstupom",
       "wrongAnswers": [
-        "Koľko riadkov má zdrojový kód",
-        "Aký dátum a čas bol algoritmus napísaný",
-        "Koľko pamäte zaberá program na disku"
+        "Počet dátových typov v programe",
+        "Ako rastie výlučne kapacita úložiska",
+        "Počet symbolov v názve algoritmu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505138,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "56a71f3b-dc94-4403-9624-b667749f2702",
@@ -7017,15 +7041,15 @@
       "question": "Čo znamená konečnosť algoritmu?",
       "answer": "Pre prípustný vstup skončí po konečnom počte krokov",
       "wrongAnswers": [
-        "Algoritmus má iba jeden krok",
-        "Algoritmus beží neustále, kým ho používateľ nezastaví",
-        "Algoritmus funguje iba pre jeden konkrétny vstup"
+        "Má pevný počet krokov pre všetky vstupy",
+        "Nepoužíva cykly",
+        "Má najviac jednu výstupnú hodnotu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505139,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "4abbdc47-3863-42c6-9cc4-f7db43cebdf8",
@@ -7033,63 +7057,73 @@
       "question": "Vlastnosť algoritmu rezultatívnosť znamená že",
       "answer": "riešenie úlohy pomocou algoritmu vedie k správnemu výsledku",
       "wrongAnswers": [
-        "po konečnom počte krokov sa algoritmus musí skončiť",
-        "algoritmus je použiteľný na celú triedu podobných úloh",
-        "každý krok je presne a jednoznačne určený"
+        "algoritmus sa skladá z konečného počtu jednoduchých a ľahko realizovateľných činností (krokov)",
+        "počet opakovaní jednotlivých krokov algoritmu musí byť vždy konečný, tzn. po konečnom počte krokov sa algoritmus musí skončiť",
+        "po každom kroku v algoritme dokážeme určiť, či sledovaný proces skončil a ak neskončil, je jasne určené, ktorým krokom bude algoritmus pokračovať",
+        "algoritmus vieme použiť na riešenie veľkej skupiny podobných úloh"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505140,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "68e19677-80e1-4246-b95b-7a5044bd17fa",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré konštrukcie patria medzi základné riadiace štruktúry? (viac odpovedí)",
-      "answer": "sekvencia; cyklus; vetvenie",
+      "question": "Ktoré konštrukcie patria medzi základné riadiace štruktúry?",
+      "answer": "Sekvencia; Cyklus; Vetvenie",
       "wrongAnswers": [
-        "sekvencia; cyklus; kompilácia",
-        "kompilácia; vetvenie",
-        "sekvencia; kompilácia; vetvenie"
+        "Deklarácia dátového typu"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505141,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Sekvencia",
+        "Cyklus",
+        "Vetvenie"
+      ]
     },
     {
       "id": "374a5a65-35a0-4d80-b8ec-e720440d94ca",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré tvrdenia o autentifikácii a autorizácii sú správne? (viac odpovedí)",
-      "answer": "autorizácia určuje oprávnenia; autentifikácia overuje identitu",
+      "question": "Ktoré tvrdenia o autentifikácii a autorizácii sú správne?",
+      "answer": "Autorizácia určuje oprávnenia; Autentifikácia overuje identitu",
       "wrongAnswers": [
-        "autorizácia overuje identitu; autentifikácia určuje oprávnenia",
-        "autentifikácia a autorizácia znamenajú to isté; autentifikácia overuje identitu",
-        "autorizácia určuje oprávnenia; autentifikácia šifruje disk"
+        "Úspešná autentifikácia automaticky udeľuje všetky oprávnenia",
+        "Autorizácia je synonymum kompresie súborov"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505142,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Autorizácia určuje oprávnenia",
+        "Autentifikácia overuje identitu"
+      ]
     },
     {
       "id": "561dad5e-618a-40c7-ab12-a3419df541ac",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré činnosti patria k digitálnej gramotnosti? (viac odpovedí)",
-      "answer": "výber vhodného nástroja; overovanie dôveryhodnosti; ochrana osobných údajov",
+      "question": "Ktoré činnosti patria k digitálnej gramotnosti?",
+      "answer": "Výber vhodného digitálneho nástroja; Overovanie dôveryhodnosti informácií; Ochrana osobných údajov",
       "wrongAnswers": [
-        "zdieľanie hesiel s kolegami; výber vhodného nástroja; ochrana osobných údajov",
-        "zdieľanie hesiel s kolegami; overovanie dôveryhodnosti",
-        "výber vhodného nástroja; zdieľanie hesiel s kolegami"
+        "Automatické prijímanie každého výstupu AI"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505143,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Výber vhodného digitálneho nástroja",
+        "Overovanie dôveryhodnosti informácií",
+        "Ochrana osobných údajov"
+      ]
     },
     {
       "id": "15cc0f33-7d20-4925-95ba-b24f1664272b",
@@ -7097,31 +7131,34 @@
       "question": "Čo odlišuje RTOS od bežného desktopového OS?",
       "answer": "Dôraz na predvídateľné časové správanie a dodržanie termínov",
       "wrongAnswers": [
-        "Bohaté grafické používateľské rozhranie",
-        "Podpora výhradne jedného používateľa",
-        "Nemožnosť spúšťať viac úloh"
+        "Povinná absencia súborového systému",
+        "Absencia plánovania úloh",
+        "Povinná vyššia priemerná rýchlosť CPU"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505144,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025
     },
     {
       "id": "cfdbf0bb-bd53-47b0-b81a-372005e53adc",
       "groupId": "9c0f86df-bb31-4864-85f0-92f9a5596751",
-      "question": "Ktoré chyby môžu spôsobiť nekonečný cyklus? (viac odpovedí)",
-      "answer": "podmienka ukončenia je nedosiahnuteľná; riadiaca premenná sa nemení smerom k ukončeniu",
+      "question": "Ktoré chyby môžu spôsobiť nekonečný cyklus?",
+      "answer": "Podmienka ukončenia je nedosiahnuteľná; Riadiaca premenná sa nemení smerom k ukončeniu",
       "wrongAnswers": [
-        "príliš krátky názov premennej; podmienka ukončenia je nedosiahnuteľná",
-        "príliš krátky názov premennej; komentár v tele cyklu",
-        "riadiaca premenná sa nemení smerom k ukončeniu; komentár v tele cyklu"
+        "Použitie konečného rozsahu štyroch hodnôt",
+        "Inicializácia súčtu na nulu pred cyklom"
       ],
       "questionRu": "",
       "answerRu": "",
       "note": "",
       "createdAt": 1796829505145,
-      "updatedAt": 1796829505115
+      "updatedAt": 1796830512025,
+      "answers": [
+        "Podmienka ukončenia je nedosiahnuteľná",
+        "Riadiaca premenná sa nemení smerom k ukončeniu"
+      ]
     }
   ]
 }
