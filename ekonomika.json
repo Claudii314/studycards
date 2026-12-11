@@ -1,7 +1,7 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-11T14:40:41.932Z",
+  "publishedAt": "2026-12-11T14:47:46.893Z",
   "subjects": [
     {
       "id": "460c41b4-7393-4658-b374-17a91c9fa3d9",
@@ -59,17 +59,17 @@
       "id": "43cd3e7d-59d1-4b59-8774-0156751c0ef3",
       "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
       "question": "Medzi závislé znaky podniku nepatri",
-      "answer": "nadriadený orgán",
+      "answer": "kombinacia výrobných faktorov",
       "wrongAnswers": [
-        "kombinacia výrobných faktorov",
         "autonómia",
-        "ziskovosť"
+        "ziskovosť",
+        "nadriadený orgán"
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Opravené podľa skrípt VET (Tobisová – Podoľáková): kombinácia výrobných faktorov je všeobecný znak podniku, nezávislý od hospodárskeho systému. Autonómia, ziskovosť (trhové hospodárstvo) aj nadriadený orgán (centrálne plánované) sú znaky závislé od systému.",
       "createdAt": 1796336902201,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000466893
     },
     {
       "id": "960184fe-d976-4fda-8991-fcfa16c70e93",
@@ -209,9 +209,9 @@
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Podľa platného Obchodného zákonníka je minimum 25 000 €. Skriptá z roku 2013 uvádzajú staršiu hodnotu 33 193,92 €.",
       "createdAt": 1796336902210,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000466893
     },
     {
       "id": "f2e8b8fa-6ff5-4915-bec3-28ff49326933",
