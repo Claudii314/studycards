@@ -1,15 +1,33 @@
 {
   "format": "studycards-subject",
   "version": 1,
-  "publishedAt": "2026-12-05T20:07:46.513Z",
+  "publishedAt": "2026-12-11T14:40:41.932Z",
   "subjects": [
     {
       "id": "460c41b4-7393-4658-b374-17a91c9fa3d9",
       "name": "Ekonomika",
       "createdAt": 1796336902093,
-      "updatedAt": 1796336902093,
+      "updatedAt": 1797000041932,
       "options": {
-        "randomQuiz": 30
+        "randomQuiz": [
+          20,
+          30
+        ],
+        "sections": [
+          {
+            "name": "Moodle test",
+            "groups": [
+              "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
+              "ba950e77-4a77-4b92-bb55-782a568de5ea"
+            ]
+          },
+          {
+            "name": "Doplnkové z prednášok",
+            "groups": [
+              "804bc564-64eb-48b3-845b-78dac79b9a75"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -27,6 +45,13 @@
       "name": "Testové otázky 25–47",
       "createdAt": 1796336902225,
       "updatedAt": 1796336902093
+    },
+    {
+      "id": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "subjectId": "460c41b4-7393-4658-b374-17a91c9fa3d9",
+      "name": "Doplnkové otázky z prednášok",
+      "createdAt": 1797000041932,
+      "updatedAt": 1797000041932
     }
   ],
   "cards": [
@@ -97,7 +122,7 @@
       "id": "c181a461-145c-4933-9f4d-2e3993c9cd70",
       "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
       "question": "Medzi kapitálové spoločnosti, ktoré musia vložiť pri začatí podnikania základné imanie, patria:",
-      "answer": "akciová spoločnosť s ručením obmedzeným",
+      "answer": "akciová spoločnosť a spoločnosť s ručením obmedzeným",
       "wrongAnswers": [
         "družstvá",
         "komanditná spoločnosť a verejná obchodná spoločnosť",
@@ -107,7 +132,7 @@
       "answerRu": "",
       "note": "",
       "createdAt": 1796336902205,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "ece79d4e-e17b-4cca-ace3-60065767877d",
@@ -271,32 +296,32 @@
       "id": "0fc04d58-2120-43c7-9a15-8002f4a67ade",
       "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
       "question": "Medzi vonkajšie faktory konkurencie schopnosti NEPATRÍ:",
-      "answer": "podpora štátnych orgánov",
+      "answer": "kvalifikácia pracovníkov",
       "wrongAnswers": [
         "vyjednávacia sila dodávateľov",
-        "kvalifikácia pracovníkov",
+        "podpora štátnych orgánov",
         "trhy produktov"
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Opravené: kvalifikácia pracovníkov je vnútorný faktor, podpora štátnych orgánov je vonkajší.",
       "createdAt": 1796336902216,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "29ab061c-a247-44f5-9b3b-910dc5e9f217",
       "groupId": "9fd68dff-7bfe-4ccf-ac72-f9ad3ea12f3c",
       "question": "Pokiaľ ceny rastú dvojcifernou alebo trojcifernou mierou hovoríme o inflácii:",
-      "answer": "hyperinflacii",
+      "answer": "cválajúcej",
       "wrongAnswers": [
-        "miernej",
-        "cválajúcej"
+        "hyperinflácii",
+        "miernej"
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Opravené: dvoj- a trojciferný rast cien je cválajúca inflácia; hyperinflácia je ešte vyššia.",
       "createdAt": 1796336902217,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "8b16ace4-694f-42da-bd37-2ddaed490e90",
@@ -414,7 +439,7 @@
       "id": "7ebad874-a567-4c2e-a39a-0ef1f3fb7b81",
       "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
       "question": "Medzi orgány akciovej spoločnosti nepatrí:",
-      "answer": "konatiela",
+      "answer": "konatelia",
       "wrongAnswers": [
         "valné zhromaždenie",
         "predstavenstvo",
@@ -424,7 +449,7 @@
       "answerRu": "",
       "note": "",
       "createdAt": 1796336902226,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "39cbef5a-f29a-473a-8877-f2649ae6d555",
@@ -445,17 +470,17 @@
       "id": "a90b5254-89c1-421b-a7c0-d93d94340818",
       "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
       "question": "Medzi orgány družstva nepatrí:",
-      "answer": "kontrolna komisia",
+      "answer": "valné zhromaždenie",
       "wrongAnswers": [
-        "valné zhromaždenie",
+        "kontrolná komisia",
         "členská schôdza",
         "predstavenstvo"
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Opravené: orgánmi družstva sú členská schôdza, predstavenstvo a kontrolná komisia; valné zhromaždenie má akciová spoločnosť.",
       "createdAt": 1796336902228,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "30de36cf-ae90-421d-b30f-9b392ee83f14",
@@ -556,17 +581,17 @@
       "id": "8e6e2ef6-457d-43f2-8b56-a014a1c7e78b",
       "groupId": "ba950e77-4a77-4b92-bb55-782a568de5ea",
       "question": "Nominálny časový fond vypočítame:",
-      "answer": "ako súčin kalendárneho počtu dní v roku a 24 hodín",
+      "answer": "z kalendárneho časového fondu odpočítaním nepracovných dní",
       "wrongAnswers": [
         "z využiteľného časového fondu odpočítaním plánovaných prestojov.",
         "z nominálneho časového fondu odpočítaním plánovaných prestojov.",
-        "z kalendárneho časového fondu odpočítaním nepracovných dní"
+        "ako súčin kalendárneho počtu dní v roku a 24 hodín"
       ],
       "questionRu": "",
       "answerRu": "",
-      "note": "",
+      "note": "Opravené: dni × 24 h je kalendárny fond; nominálny = kalendárny mínus nepracovné dni.",
       "createdAt": 1796336902235,
-      "updatedAt": 1796336902093
+      "updatedAt": 1797000041932
     },
     {
       "id": "071a1fe2-a2eb-4ec5-99cd-038baeaabd0b",
@@ -773,6 +798,470 @@
       "note": "",
       "createdAt": 1796336902248,
       "updatedAt": 1796336902093
+    },
+    {
+      "id": "e76aeff8-a563-4eb6-bb0d-6bea4212612c",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Ktoré výrobné faktory rozlišuje klasická ekonómia?",
+      "answer": "práca, pôda, kapitál",
+      "wrongAnswers": [
+        "práca, peniaze, trh",
+        "pôda, technológie, informácie",
+        "kapitál, zisk, mzda"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041933,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "12407275-8878-4a6e-a46e-c754afbc1c14",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Ktorý ekonóm sformuloval koncepciu „spravodlivej ceny“?",
+      "answer": "Tomáš Akvinský",
+      "wrongAnswers": [
+        "Aristoteles",
+        "Platón",
+        "Adam Smith"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041934,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "1b9ec33c-db81-4e09-91ec-93657b59d9f0",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "„Čistý produkt“ (prebytok z úrody po zaplatení výrobných faktorov) je pojem:",
+      "answer": "fyziokratov",
+      "wrongAnswers": [
+        "merkantilistov",
+        "monetaristov",
+        "keynesiáncov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041935,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "42f27867-e923-4516-800f-99b666d07737",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Kto je autorom výroku „Práca je otcom bohatstva a príroda je jeho matkou“?",
+      "answer": "William Petty",
+      "wrongAnswers": [
+        "David Ricardo",
+        "Francois Quesnay",
+        "Thomas Mun"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041936,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "7306f1bc-e72e-4c3e-840b-02ef23cf03f9",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Autorom diela „Bohatstvo národov“ je:",
+      "answer": "Adam Smith",
+      "wrongAnswers": [
+        "Karl Marx",
+        "David Ricardo",
+        "Alfred Marshall"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041937,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "9709f27d-d3c1-4bb0-9d83-d483cf08b4a8",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Autorom diela „Zásady politickej ekonómie a zdaňovania“ je:",
+      "answer": "David Ricardo",
+      "wrongAnswers": [
+        "Adam Smith",
+        "Jean Baptiste Say",
+        "William Petty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041938,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "c34bbfeb-6480-499b-b121-20537a036cb7",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Ktorý ekonóm zdôvodnil nevyhnutnosť štátnych zásahov do ekonomiky?",
+      "answer": "John Maynard Keynes",
+      "wrongAnswers": [
+        "Milton Friedman",
+        "Adam Smith",
+        "Francois Quesnay"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041939,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "1f8ab2d3-ead4-4a69-9f8a-6b1fc983be82",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Hlavným predstaviteľom monetarizmu je:",
+      "answer": "Milton Friedman",
+      "wrongAnswers": [
+        "J. A. Schumpeter",
+        "Alfred Marshall",
+        "Karl Marx"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041940,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "4afec2b9-0af4-4565-adbc-d398de86f0c0",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Kto zaviedol názov „Economics“ namiesto „politická ekonómia“?",
+      "answer": "Alfred Marshall",
+      "wrongAnswers": [
+        "Adam Smith",
+        "J. M. Keynes",
+        "William Petty"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041941,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "18537f3a-f506-4d35-8b05-f454dfb9218e",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Thomas Mun, predstaviteľ merkantilizmu, videl zdroj bohatstva krajiny v:",
+      "answer": "zahraničnom obchode",
+      "wrongAnswers": [
+        "poľnohospodárstve",
+        "práci robotníkov",
+        "štátnych zásahoch"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041942,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "e3454e83-d4dc-40c6-9c10-c4e4cd3184c4",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Zakladateľom fyziokratizmu je:",
+      "answer": "Francois Quesnay",
+      "wrongAnswers": [
+        "Thomas Mun",
+        "David Ricardo",
+        "Platón"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041943,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "056cc711-f824-4225-9dca-560b095c073c",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Aristoteles rozlišoval ekonomiku (uspokojovanie potrieb) a neobmedzenú túžbu po bohatstve, ktorú nazval:",
+      "answer": "chrematistika",
+      "wrongAnswers": [
+        "oikonomikus",
+        "merkantilizmus",
+        "fyziokracia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041944,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "8225a28b-6fa8-4237-b76c-fce73f3efe63",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Dielo „O štáte“, v ktorom autor odmietal súkromné vlastníctvo a opísal tri triedy spoločnosti, napísal:",
+      "answer": "Platón",
+      "wrongAnswers": [
+        "Xenofón",
+        "Sokrates",
+        "Aristoteles"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041945,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "1c1a3807-7cbc-4208-aea0-d211a1ede8c2",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Podľa J. B. Saya je tvorcom bohatstva národa:",
+      "answer": "práca, pôda aj kapitál",
+      "wrongAnswers": [
+        "iba práca",
+        "iba zahraničný obchod",
+        "iba pôda"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041946,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "64993d39-6646-4249-b5b7-7a41ce1a1d00",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Kitchinove cykly trvajú približne:",
+      "answer": "40 mesiacov",
+      "wrongAnswers": [
+        "9–10 rokov",
+        "54–60 rokov",
+        "1 rok"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041947,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "ae3132d2-2ad4-40de-908b-ce85f450deb0",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Juglarove (stredné) cykly trvajú podľa Schumpetera približne:",
+      "answer": "9–10 rokov",
+      "wrongAnswers": [
+        "40 mesiacov",
+        "54–60 rokov",
+        "3 mesiace"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041948,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "7a959f14-00a6-4021-91e8-1cc170501bf8",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Dlhé ekonomické cykly sa nazývajú:",
+      "answer": "Kondratievove",
+      "wrongAnswers": [
+        "Kitchinove",
+        "Juglarove",
+        "Keynesove"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041949,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "5bd79a6e-84f4-4cef-9715-4daf1d1dcc74",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Cobbova-Douglasova produkčná funkcia má tvar:",
+      "answer": "Q = λ · K^α · L^β",
+      "wrongAnswers": [
+        "Q = K + L",
+        "Q = P · Q",
+        "Q = C + I + G + X"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041950,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "89ae84aa-8415-414a-ae30-e14addec4420",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Krivka, ktorej body predstavujú rovnaký objem výstupu pri rôznych kombináciách vstupov, sa nazýva:",
+      "answer": "izokvanta",
+      "wrongAnswers": [
+        "izokosta",
+        "krivka ponuky",
+        "krivka dopytu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041951,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "85cbe969-da37-4f1f-9017-b886f9537a0e",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Ktorá podmienka NEPLATÍ pre dokonalú konkurenciu?",
+      "answer": "jeden výrobca bez blízkych substitútov",
+      "wrongAnswers": [
+        "veľa kupujúcich a predávajúcich",
+        "homogénny výrobok",
+        "voľný vstup a výstup z odvetvia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041952,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "11e49d11-4f21-4f85-9db6-5d084010ec1f",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Malý počet veľkých firiem, ktoré si uvedomujú vzájomnú závislosť svojich stratégií, charakterizuje:",
+      "answer": "oligopol",
+      "wrongAnswers": [
+        "monopol",
+        "dokonalú konkurenciu",
+        "monopolistickú konkurenciu"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041953,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "3418df63-7333-41d8-9388-0163d24f5d0e",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Porterov model piatich síl NEZAHŔŇA:",
+      "answer": "kvalifikáciu pracovníkov",
+      "wrongAnswers": [
+        "potenciálnych konkurentov",
+        "dodávateľov",
+        "kupujúcich"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041954,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "92284d82-258d-497b-8165-55e636a5008b",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Metodika QCDM hodnotí:",
+      "answer": "kvalitu, náklady, dodávku, motiváciu",
+      "wrongAnswers": [
+        "kvantitu, cenu, dopyt, trh",
+        "kapitál, náklady, dlh, majetok",
+        "kvalitu, cenu, dizajn, marketing"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041955,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "cee3a11a-db57-4f33-b8f0-271abd342e86",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Kvalifikácia pracovníkov patrí medzi faktory konkurencieschopnosti:",
+      "answer": "vnútorné",
+      "wrongAnswers": [
+        "vonkajšie",
+        "makroekonomické",
+        "legislatívne"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041956,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "93014d45-6c02-410f-87dc-b145fabb353e",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Štátovky sú peniaze:",
+      "answer": "emitované štátom, nekryté zlatom a nevymeniteľné za zlato",
+      "wrongAnswers": [
+        "emitované bankou a kryté zlatom",
+        "kryté obchodnými zmenkami",
+        "mince z drahých kovov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041957,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "00d51008-1264-49e3-b29b-8c7c1513a4ec",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Dopyt, pri ktorom platí ED > 1, nazývame:",
+      "answer": "elastický",
+      "wrongAnswers": [
+        "neelastický",
+        "jednotkovo elastický",
+        "dokonale neelastický"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041958,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "8c53988f-9488-41b8-a50c-8815f1bdf872",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Využiteľný (efektívny) časový fond vypočítame:",
+      "answer": "z nominálneho časového fondu odpočítaním plánovaných prestojov",
+      "wrongAnswers": [
+        "z kalendárneho fondu odpočítaním nepracovných dní",
+        "ako súčin dní v roku a 24 hodín",
+        "z kapitálu odpočítaním nákladov"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041959,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "dd211d77-930d-481f-b002-55005e3322c4",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Rast cien jednocifernou mierou ročne sa označuje ako inflácia:",
+      "answer": "mierna",
+      "wrongAnswers": [
+        "cválajúca",
+        "hyperinflácia",
+        "štruktúrna"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041960,
+      "updatedAt": 1797000041932
+    },
+    {
+      "id": "77a661bc-8fd6-474d-8450-77ec93f409c6",
+      "groupId": "804bc564-64eb-48b3-845b-78dac79b9a75",
+      "question": "Medzi orgány družstva patrí:",
+      "answer": "kontrolná komisia",
+      "wrongAnswers": [
+        "valné zhromaždenie",
+        "dozorná rada",
+        "konatelia"
+      ],
+      "questionRu": "",
+      "answerRu": "",
+      "note": "",
+      "createdAt": 1797000041961,
+      "updatedAt": 1797000041932
     }
   ]
 }
